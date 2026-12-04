@@ -1,102 +1,16 @@
 {
-  "aggiornato": "2026-12-04T16:02:01+01:00",
+  "aggiornato": "2026-12-04T21:04:16+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 141,
+  "totale": 140,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 14,
+      "totale": 11,
       "eventi": [
-        {
-          "titolo": "[Calcio] Saudi League: Al Khaleej-Al Ittihad",
-          "categoria": "Calcio",
-          "sottocartella": "Saudi League",
-          "sport": "Calcio",
-          "competizione": "Saudi League",
-          "evento": "Al Khaleej-Al Ittihad",
-          "inizio": "2026-12-04T13:55:00+01:00",
-          "data": "04/12/2026",
-          "ora": "13:55",
-          "canali": [
-            {
-              "nome": "Sportitalia",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T13:55",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Motori] Formula 1: Abu Dhabi Grand Prix - FP2",
-          "categoria": "Motori",
-          "sottocartella": "Formula 1",
-          "sport": "Motori",
-          "competizione": "Formula 1",
-          "evento": "Abu Dhabi Grand Prix - FP2",
-          "sessione": "prove",
-          "circuito": "Yas Marina Circuit, Abu Dhabi, UAE",
-          "inizio": "2026-12-04T14:00:00+01:00",
-          "data": "04/12/2026",
-          "ora": "14:00",
-          "canali": [
-            {
-              "nome": "Sky Sport F1",
-              "numero": "207",
-              "tipo": "diretta",
-              "orario": "2026-12-04T14:00",
-              "fonte": "dizzle+config"
-            },
-            {
-              "nome": "NOW",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-04T14:00",
-              "fonte": "dizzle+config"
-            },
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-04T14:00",
-              "fonte": "config"
-            },
-            {
-              "nome": "Sky Sport 4K",
-              "numero": "213",
-              "tipo": "diretta",
-              "orario": "2026-12-04T14:00",
-              "fonte": "config"
-            }
-          ],
-          "fonte": "Dizzle0987/motorsport-calendar"
-        },
-        {
-          "titolo": "[Calcio] Primavera 1: Roma-Bologna",
-          "categoria": "Calcio",
-          "sottocartella": "Primavera 1",
-          "sport": "Calcio",
-          "competizione": "Primavera 1",
-          "evento": "Roma-Bologna",
-          "inizio": "2026-12-04T16:00:00+01:00",
-          "data": "04/12/2026",
-          "ora": "16:00",
-          "canali": [
-            {
-              "nome": "Sportitalia",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T16:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Calcio] Saudi League: Al Nassr-Al Qadsiah",
           "categoria": "Calcio",
@@ -865,6 +779,7 @@
             {
               "paese": "Georgia",
               "canali": [
+                "Silk Sport HD 1",
                 "Q Sport 1 League"
               ]
             },
@@ -1614,56 +1529,12 @@
     },
     {
       "nome": "Motori",
-      "totale": 6,
+      "totale": 5,
       "sottocartelle": [
         {
           "nome": "Formula 1",
-          "totale": 4,
+          "totale": 3,
           "eventi": [
-            {
-              "titolo": "Formula 1: Abu Dhabi Grand Prix - FP2",
-              "categoria": "Motori",
-              "sottocartella": "Formula 1",
-              "sport": "Motori",
-              "competizione": "Formula 1",
-              "evento": "Abu Dhabi Grand Prix - FP2",
-              "sessione": "prove",
-              "circuito": "Yas Marina Circuit, Abu Dhabi, UAE",
-              "inizio": "2026-12-04T14:00:00+01:00",
-              "data": "04/12/2026",
-              "ora": "14:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport F1",
-                  "numero": "207",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T14:00",
-                  "fonte": "dizzle+config"
-                },
-                {
-                  "nome": "NOW",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-04T14:00",
-                  "fonte": "dizzle+config"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T14:00",
-                  "fonte": "config"
-                },
-                {
-                  "nome": "Sky Sport 4K",
-                  "numero": "213",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T14:00",
-                  "fonte": "config"
-                }
-              ],
-              "fonte": "Dizzle0987/motorsport-calendar"
-            },
             {
               "titolo": "Formula 1: Abu Dhabi Grand Prix - FP3",
               "categoria": "Motori",
@@ -1753,7 +1624,7 @@
                   "nome": "TV8",
                   "numero": "8",
                   "tipo": "differita",
-                  "orario": "2026-12-05T17:30",
+                  "orario": "2026-12-05T17:25",
                   "fonte": "config+tv8"
                 }
               ],
@@ -2228,6 +2099,7 @@
                 {
                   "paese": "Georgia",
                   "canali": [
+                    "Silk Sport HD 1",
                     "Q Sport 1 League"
                   ]
                 },
@@ -6916,12 +6788,12 @@
               "fonte": "LiveSoccerTV"
             },
             {
-              "titolo": "Serie A: Lazio-Atalanta",
+              "titolo": "Serie A: Lazio vs Atalanta",
               "categoria": "Calcio",
               "sottocartella": "Serie A",
               "sport": "Calcio",
               "competizione": "Serie A",
-              "evento": "Lazio-Atalanta",
+              "evento": "Lazio vs Atalanta",
               "inizio": "2026-12-06T15:00:00+01:00",
               "data": "06/12/2026",
               "ora": "15:00",
@@ -6934,7 +6806,8 @@
                   "fonte": "virgilio"
                 }
               ],
-              "fonte": "Virgilio Sport"
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
             },
             {
               "titolo": "Serie A: Juventus-Udinese",
@@ -8344,16 +8217,30 @@
               "fonte": "LiveSoccerTV"
             },
             {
-              "titolo": "Serie B: Juve Stabia-Benevento",
+              "titolo": "Serie B: Juve Stabia vs Benevento",
               "categoria": "Calcio",
               "sottocartella": "Serie B",
               "sport": "Calcio",
               "competizione": "Serie B",
-              "evento": "Juve Stabia-Benevento",
+              "evento": "Juve Stabia vs Benevento",
               "inizio": "2026-12-05T19:30:00+01:00",
               "data": "05/12/2026",
               "ora": "19:30",
               "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-05T19:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T19:30",
+                  "fonte": "livesoccer"
+                },
                 {
                   "nome": "DAZN",
                   "numero": "",
@@ -8362,7 +8249,23 @@
                   "fonte": "virgilio"
                 }
               ],
-              "fonte": "Virgilio Sport"
+              "canali_mondo": [
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                }
+              ],
+              "fonte": "LiveSoccerTV"
             },
             {
               "titolo": "Serie B: Avellino-Sudtirol",
@@ -8650,35 +8553,6 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Vicenza vs Mantova",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Vicenza vs Mantova",
-              "inizio": "2026-12-09T05:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "05:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-09T05:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T05:00",
-                  "fonte": "livesoccer"
-                }
-              ],
               "canali_mondo": [
                 {
                   "paese": "Gran Bretagna",
@@ -8722,6 +8596,35 @@
                   ]
                 }
               ],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Vicenza vs Mantova",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Vicenza vs Mantova",
+              "inizio": "2026-12-09T05:00:00+01:00",
+              "data": "09/12/2026",
+              "ora": "05:00",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-09T05:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-09T05:00",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -8833,7 +8736,7 @@
         },
         {
           "nome": "Serie C",
-          "totale": 15,
+          "totale": 17,
           "eventi": [
             {
               "titolo": "Serie C: Audace Cerignola vs Sorrento",
@@ -9077,16 +8980,74 @@
               "fonte": "LiveSoccerTV"
             },
             {
-              "titolo": "Serie C: Inter U23-Bari",
+              "titolo": "Serie C: Dolomiti Bellunesi vs Cittadella",
               "categoria": "Calcio",
               "sottocartella": "Serie C",
               "sport": "Calcio",
               "competizione": "Serie C",
-              "evento": "Inter U23-Bari",
+              "evento": "Dolomiti Bellunesi vs Cittadella",
               "inizio": "2026-12-05T14:30:00+01:00",
               "data": "05/12/2026",
               "ora": "14:30",
               "canali": [
+                {
+                  "nome": "SKY Go Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-05T14:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "NOW TV",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-05T14:30",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "SKY Go Italia",
+                    "NOW TV"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "SKY Go Italia",
+                    "NOW TV"
+                  ]
+                }
+              ],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie C: Inter II vs Bari 1908",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Inter II vs Bari 1908",
+              "inizio": "2026-12-05T14:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "14:30",
+              "canali": [
+                {
+                  "nome": "SKY Go Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-05T14:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "NOW TV",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-05T14:30",
+                  "fonte": "livesoccer"
+                },
                 {
                   "nome": "Sky Sport Calcio",
                   "numero": "",
@@ -9095,7 +9056,67 @@
                   "fonte": "virgilio"
                 }
               ],
-              "fonte": "Virgilio Sport"
+              "canali_mondo": [
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "SKY Go Italia",
+                    "NOW TV"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "SKY Go Italia",
+                    "NOW TV"
+                  ]
+                }
+              ],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie C: Sambenedettese vs Ravenna",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Sambenedettese vs Ravenna",
+              "inizio": "2026-12-05T14:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "14:30",
+              "canali": [
+                {
+                  "nome": "SKY Go Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-05T14:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "NOW TV",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-05T14:30",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "SKY Go Italia",
+                    "NOW TV"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "SKY Go Italia",
+                    "NOW TV"
+                  ]
+                }
+              ],
+              "fonte": "LiveSoccerTV"
             },
             {
               "titolo": "Serie C: Casertana-Potenza",
@@ -9290,29 +9311,8 @@
         },
         {
           "nome": "Saudi League",
-          "totale": 2,
+          "totale": 1,
           "eventi": [
-            {
-              "titolo": "Saudi League: Al Khaleej-Al Ittihad",
-              "categoria": "Calcio",
-              "sottocartella": "Saudi League",
-              "sport": "Calcio",
-              "competizione": "Saudi League",
-              "evento": "Al Khaleej-Al Ittihad",
-              "inizio": "2026-12-04T13:55:00+01:00",
-              "data": "04/12/2026",
-              "ora": "13:55",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T13:55",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Saudi League: Al Nassr-Al Qadsiah",
               "categoria": "Calcio",
@@ -9329,138 +9329,6 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-04T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Primavera 1",
-          "totale": 6,
-          "eventi": [
-            {
-              "titolo": "Primavera 1: Roma-Bologna",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Roma-Bologna",
-              "inizio": "2026-12-04T16:00:00+01:00",
-              "data": "04/12/2026",
-              "ora": "16:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T16:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Fiorentina-Cagliari",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Fiorentina-Cagliari",
-              "inizio": "2026-12-05T10:30:00+01:00",
-              "data": "05/12/2026",
-              "ora": "10:30",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-05T10:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Torino-Inter",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Torino-Inter",
-              "inizio": "2026-12-05T13:00:00+01:00",
-              "data": "05/12/2026",
-              "ora": "13:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-05T13:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Milan-Genoa",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Milan-Genoa",
-              "inizio": "2026-12-06T11:00:00+01:00",
-              "data": "06/12/2026",
-              "ora": "11:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-06T11:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Atalanta-Sassuolo",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Atalanta-Sassuolo",
-              "inizio": "2026-12-06T13:00:00+01:00",
-              "data": "06/12/2026",
-              "ora": "13:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-06T13:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Cesena-Juventus",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Cesena-Juventus",
-              "inizio": "2026-12-07T15:00:00+01:00",
-              "data": "07/12/2026",
-              "ora": "15:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-07T15:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -9572,6 +9440,117 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-06T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Primavera 1",
+          "totale": 5,
+          "eventi": [
+            {
+              "titolo": "Primavera 1: Fiorentina-Cagliari",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Fiorentina-Cagliari",
+              "inizio": "2026-12-05T10:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "10:30",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T10:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Torino-Inter",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Torino-Inter",
+              "inizio": "2026-12-05T13:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Milan-Genoa",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Milan-Genoa",
+              "inizio": "2026-12-06T11:00:00+01:00",
+              "data": "06/12/2026",
+              "ora": "11:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-06T11:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Atalanta-Sassuolo",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Atalanta-Sassuolo",
+              "inizio": "2026-12-06T13:00:00+01:00",
+              "data": "06/12/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-06T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Cesena-Juventus",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Cesena-Juventus",
+              "inizio": "2026-12-07T15:00:00+01:00",
+              "data": "07/12/2026",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-07T15:00",
                   "fonte": "virgilio"
                 }
               ],
