@@ -1,415 +1,16 @@
 {
-  "aggiornato": "2026-12-04T21:04:16+01:00",
+  "aggiornato": "2026-12-04T23:35:53+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 140,
+  "totale": 131,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 11,
+      "totale": 2,
       "eventi": [
-        {
-          "titolo": "[Calcio] Saudi League: Al Nassr-Al Qadsiah",
-          "categoria": "Calcio",
-          "sottocartella": "Saudi League",
-          "sport": "Calcio",
-          "competizione": "Saudi League",
-          "evento": "Al Nassr-Al Qadsiah",
-          "inizio": "2026-12-04T18:30:00+01:00",
-          "data": "04/12/2026",
-          "ora": "18:30",
-          "canali": [
-            {
-              "nome": "Sportitalia",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T18:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Altri sport] Coppa del Mondo: Beaver Creek. Discesa Libera M",
-          "categoria": "Altri sport",
-          "sottocartella": "Sci alpino",
-          "sport": "Sci alpino",
-          "competizione": "Coppa del Mondo",
-          "evento": "Beaver Creek. Discesa Libera M",
-          "inizio": "2026-12-04T19:00:00+01:00",
-          "data": "04/12/2026",
-          "ora": "19:00",
-          "canali": [
-            {
-              "nome": "Eurosport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T19:00",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Rai 2",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T19:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Altri sport] Serie A1: Roma-Ortigia",
-          "categoria": "Altri sport",
-          "sottocartella": "Pallanuoto maschile",
-          "sport": "Pallanuoto maschile",
-          "competizione": "Serie A1",
-          "evento": "Roma-Ortigia",
-          "inizio": "2026-12-04T19:00:00+01:00",
-          "data": "04/12/2026",
-          "ora": "19:00",
-          "canali": [
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T19:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] Eurolega: Zalgiris-Dubai Basketball",
-          "categoria": "Basket",
-          "sottocartella": "Eurolega",
-          "sport": "Basket",
-          "competizione": "Eurolega",
-          "evento": "Zalgiris-Dubai Basketball",
-          "inizio": "2026-12-04T19:00:00+01:00",
-          "data": "04/12/2026",
-          "ora": "19:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T19:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Bundesliga: Bayern Monaco-Paderborn",
-          "categoria": "Calcio",
-          "sottocartella": "Bundesliga",
-          "sport": "Calcio",
-          "competizione": "Bundesliga",
-          "evento": "Bayern Monaco-Paderborn",
-          "inizio": "2026-12-04T20:30:00+01:00",
-          "data": "04/12/2026",
-          "ora": "20:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Calcio",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T20:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Pisa vs Sampdoria",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Pisa vs Sampdoria",
-          "inizio": "2026-12-04T20:30:00+01:00",
-          "data": "04/12/2026",
-          "ora": "20:30",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-04T20:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T20:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T20:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Bosnia ed Erzegovina",
-              "canali": [
-                "Moja TV",
-                "Arena Sport 6",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Brasile",
-              "canali": [
-                "SportyNet"
-              ]
-            },
-            {
-              "paese": "Gran Bretagna",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Irlanda",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Israele",
-              "canali": [
-                "5Stars"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Liechtenstein",
-              "canali": [
-                "Blue Sport",
-                "Blue Sport 1 Live"
-              ]
-            },
-            {
-              "paese": "Macedonia",
-              "canali": [
-                "Arena Sport 4 Serbia",
-                "MaxTV Go",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Montenegro",
-              "canali": [
-                "Arena Sport 4 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Russia",
-              "canali": [
-                "Телеканал Футбол"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Serbia",
-              "canali": [
-                "Arena Sport 4 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Svizzera",
-              "canali": [
-                "Blue Sport",
-                "Blue Sport 1 Live"
-              ]
-            },
-            {
-              "paese": "USA",
-              "canali": [
-                "Fox Soccer Plus",
-                "fuboTV",
-                "DCTV",
-                "FOX One"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Calcio] Serie C: Audace Cerignola vs Sorrento",
-          "categoria": "Calcio",
-          "sottocartella": "Serie C",
-          "sport": "Calcio",
-          "competizione": "Serie C",
-          "evento": "Audace Cerignola vs Sorrento",
-          "inizio": "2026-12-04T20:30:00+01:00",
-          "data": "04/12/2026",
-          "ora": "20:30",
-          "canali": [
-            {
-              "nome": "SKY Go Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-04T20:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "NOW TV",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-04T20:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "Sky Sport Max",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T20:30",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Sky Sport Arena",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-04T20:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Italia",
-              "canali": [
-                "SKY Go Italia",
-                "NOW TV"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "SKY Go Italia",
-                "NOW TV"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Calcio] Serie C: Livorno vs Vis Pesaro",
-          "categoria": "Calcio",
-          "sottocartella": "Serie C",
-          "sport": "Calcio",
-          "competizione": "Serie C",
-          "evento": "Livorno vs Vis Pesaro",
-          "inizio": "2026-12-04T20:30:00+01:00",
-          "data": "04/12/2026",
-          "ora": "20:30",
-          "canali": [
-            {
-              "nome": "SKY Go Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-04T20:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "NOW TV",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-04T20:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-04T20:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Italia",
-              "canali": [
-                "SKY Go Italia",
-                "NOW TV"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "SKY Go Italia",
-                "NOW TV"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Calcio] Serie C: Pro Vercelli vs Lumezzane",
-          "categoria": "Calcio",
-          "sottocartella": "Serie C",
-          "sport": "Calcio",
-          "competizione": "Serie C",
-          "evento": "Pro Vercelli vs Lumezzane",
-          "inizio": "2026-12-04T20:30:00+01:00",
-          "data": "04/12/2026",
-          "ora": "20:30",
-          "canali": [
-            {
-              "nome": "SKY Go Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-04T20:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "NOW TV",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-04T20:30",
-              "fonte": "livesoccer"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Italia",
-              "canali": [
-                "SKY Go Italia",
-                "NOW TV"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "SKY Go Italia",
-                "NOW TV"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
         {
           "titolo": "[Calcio] Serie A: Bologna vs Roma",
           "categoria": "Calcio",
@@ -1724,7 +1325,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 114,
+      "totale": 108,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -7835,142 +7436,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 23,
+          "totale": 22,
           "eventi": [
-            {
-              "titolo": "Serie B: Pisa vs Sampdoria",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Pisa vs Sampdoria",
-              "inizio": "2026-12-04T20:30:00+01:00",
-              "data": "04/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 6",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Brasile",
-                  "canali": [
-                    "SportyNet"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 1 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 4 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 4 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 4 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 1 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Cesena vs Carrarese",
               "categoria": "Calcio",
@@ -8736,161 +8203,8 @@
         },
         {
           "nome": "Serie C",
-          "totale": 17,
+          "totale": 14,
           "eventi": [
-            {
-              "titolo": "Serie C: Audace Cerignola vs Sorrento",
-              "categoria": "Calcio",
-              "sottocartella": "Serie C",
-              "sport": "Calcio",
-              "competizione": "Serie C",
-              "evento": "Audace Cerignola vs Sorrento",
-              "inizio": "2026-12-04T20:30:00+01:00",
-              "data": "04/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "SKY Go Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "NOW TV",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "SKY Go Italia",
-                    "NOW TV"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "SKY Go Italia",
-                    "NOW TV"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie C: Livorno vs Vis Pesaro",
-              "categoria": "Calcio",
-              "sottocartella": "Serie C",
-              "sport": "Calcio",
-              "competizione": "Serie C",
-              "evento": "Livorno vs Vis Pesaro",
-              "inizio": "2026-12-04T20:30:00+01:00",
-              "data": "04/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "SKY Go Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "NOW TV",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "SKY Go Italia",
-                    "NOW TV"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "SKY Go Italia",
-                    "NOW TV"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie C: Pro Vercelli vs Lumezzane",
-              "categoria": "Calcio",
-              "sottocartella": "Serie C",
-              "sport": "Calcio",
-              "competizione": "Serie C",
-              "evento": "Pro Vercelli vs Lumezzane",
-              "inizio": "2026-12-04T20:30:00+01:00",
-              "data": "04/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "SKY Go Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "NOW TV",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "SKY Go Italia",
-                    "NOW TV"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "SKY Go Italia",
-                    "NOW TV"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie C: Campobasso vs Pescara",
               "categoria": "Calcio",
@@ -9310,144 +8624,6 @@
           ]
         },
         {
-          "nome": "Saudi League",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Saudi League: Al Nassr-Al Qadsiah",
-              "categoria": "Calcio",
-              "sottocartella": "Saudi League",
-              "sport": "Calcio",
-              "competizione": "Saudi League",
-              "evento": "Al Nassr-Al Qadsiah",
-              "inizio": "2026-12-04T18:30:00+01:00",
-              "data": "04/12/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Bundesliga",
-          "totale": 5,
-          "eventi": [
-            {
-              "titolo": "Bundesliga: Bayern Monaco-Paderborn",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Bayern Monaco-Paderborn",
-              "inizio": "2026-12-04T20:30:00+01:00",
-              "data": "04/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Calcio",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: Bayer Leverkusen-Borussia Moenchengladbach",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Bayer Leverkusen-Borussia Moenchengladbach",
-              "inizio": "2026-12-05T15:30:00+01:00",
-              "data": "05/12/2026",
-              "ora": "15:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-05T15:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: Eintracht Francoforte-Werder Brema",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Eintracht Francoforte-Werder Brema",
-              "inizio": "2026-12-05T18:30:00+01:00",
-              "data": "05/12/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-05T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: Schalke-Borussia Dortmund",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Schalke-Borussia Dortmund",
-              "inizio": "2026-12-06T15:30:00+01:00",
-              "data": "06/12/2026",
-              "ora": "15:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-06T15:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: SV 07 Elversberg-VfB Stoccarda",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "SV 07 Elversberg-VfB Stoccarda",
-              "inizio": "2026-12-06T17:30:00+01:00",
-              "data": "06/12/2026",
-              "ora": "17:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-06T17:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Primavera 1",
           "totale": 5,
           "eventi": [
@@ -9771,6 +8947,96 @@
                 {
                   "nome": "Sky Sport 1",
                   "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-06T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Bundesliga",
+          "totale": 4,
+          "eventi": [
+            {
+              "titolo": "Bundesliga: Bayer Leverkusen-Borussia Moenchengladbach",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Bayer Leverkusen-Borussia Moenchengladbach",
+              "inizio": "2026-12-05T15:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "15:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T15:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: Eintracht Francoforte-Werder Brema",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Eintracht Francoforte-Werder Brema",
+              "inizio": "2026-12-05T18:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: Schalke-Borussia Dortmund",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Schalke-Borussia Dortmund",
+              "inizio": "2026-12-06T15:30:00+01:00",
+              "data": "06/12/2026",
+              "ora": "15:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-06T15:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: SV 07 Elversberg-VfB Stoccarda",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "SV 07 Elversberg-VfB Stoccarda",
+              "inizio": "2026-12-06T17:30:00+01:00",
+              "data": "06/12/2026",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-06T17:30",
                   "fonte": "virgilio"
@@ -10785,35 +10051,8 @@
     },
     {
       "nome": "Basket",
-      "totale": 4,
+      "totale": 3,
       "sottocartelle": [
-        {
-          "nome": "Eurolega",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Eurolega: Zalgiris-Dubai Basketball",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Zalgiris-Dubai Basketball",
-              "inizio": "2026-12-04T19:00:00+01:00",
-              "data": "04/12/2026",
-              "ora": "19:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T19:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
         {
           "nome": "Serie A",
           "totale": 2,
@@ -11043,40 +10282,12 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 11,
+      "totale": 9,
       "sottocartelle": [
         {
           "nome": "Sci alpino",
-          "totale": 6,
+          "totale": 5,
           "eventi": [
-            {
-              "titolo": "Coppa del Mondo: Beaver Creek. Discesa Libera M",
-              "categoria": "Altri sport",
-              "sottocartella": "Sci alpino",
-              "sport": "Sci alpino",
-              "competizione": "Coppa del Mondo",
-              "evento": "Beaver Creek. Discesa Libera M",
-              "inizio": "2026-12-04T19:00:00+01:00",
-              "data": "04/12/2026",
-              "ora": "19:00",
-              "canali": [
-                {
-                  "nome": "Eurosport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T19:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Rai 2",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T19:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Coppa del Mondo: Beaver Creek. Super G M",
               "categoria": "Altri sport",
@@ -11198,33 +10409,6 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-06T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Pallanuoto maschile",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Serie A1: Roma-Ortigia",
-              "categoria": "Altri sport",
-              "sottocartella": "Pallanuoto maschile",
-              "sport": "Pallanuoto maschile",
-              "competizione": "Serie A1",
-              "evento": "Roma-Ortigia",
-              "inizio": "2026-12-04T19:00:00+01:00",
-              "data": "04/12/2026",
-              "ora": "19:00",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-04T19:00",
                   "fonte": "virgilio"
                 }
               ],
