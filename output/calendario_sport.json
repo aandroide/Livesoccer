@@ -1,68 +1,16 @@
 {
-  "aggiornato": "2026-12-09T06:54:27+01:00",
+  "aggiornato": "2026-12-09T07:11:20+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 116,
+  "totale": 115,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 21,
+      "totale": 20,
       "eventi": [
-        {
-          "titolo": "[Calcio] Serie B: Lr Vicenza vs Mantova",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Lr Vicenza vs Mantova",
-          "inizio": "2026-12-09T05:00:00+01:00",
-          "data": "09/12/2026",
-          "ora": "05:00",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-09T05:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T05:00",
-              "fonte": "livesoccer"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "USA",
-              "canali": [
-                "Fox Soccer Plus",
-                "fuboTV",
-                "FOX One"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
         {
           "titolo": "[Basket] Eurocup: Lietkabelis-BC Roma",
           "categoria": "Basket",
@@ -328,6 +276,7 @@
             {
               "paese": "Brasile",
               "canali": [
+                "TNT Brasil",
                 "Max Brazil"
               ]
             },
@@ -736,7 +685,8 @@
               "paese": "Ungheria",
               "canali": [
                 "Sport 1 Hungary",
-                "RTL+"
+                "RTL+",
+                "Selekt"
               ]
             },
             {
@@ -768,7 +718,8 @@
                 "IRIB Varzesh",
                 "beIN Sports HD 4",
                 "beIN Sports English",
-                "beIN SPORTS CONNECT"
+                "beIN SPORTS CONNECT",
+                "Persiana Sports"
               ]
             },
             {
@@ -852,8 +803,10 @@
               "paese": "Kosovo",
               "canali": [
                 "Tring Sport 1",
+                "ART Sport 1",
                 "ArtMotion",
-                "Arena 1 Premium"
+                "Arena 1 Premium",
+                "TV Vala Kosovo Telecom"
               ]
             },
             {
@@ -945,7 +898,8 @@
               "paese": "Macedonia",
               "canali": [
                 "Arena 1 Premium",
-                "Arena Cloud"
+                "Arena Cloud",
+                "Arena M1 Premium"
               ]
             },
             {
@@ -996,7 +950,8 @@
             {
               "paese": "Malta",
               "canali": [
-                "TSN6 Malta"
+                "TSN6 Malta",
+                "GO TV Anywhere"
               ]
             },
             {
@@ -1475,6 +1430,12 @@
               ]
             },
             {
+              "paese": "Tajikistan",
+              "canali": [
+                "Varzish Sport"
+              ]
+            },
+            {
               "paese": "Tanzania",
               "canali": [
                 "SuperSport MaXimo 1",
@@ -1584,7 +1545,8 @@
               "paese": "Venezuela",
               "canali": [
                 "ESPN Colombia",
-                "Disney+ Premium Sur"
+                "Disney+ Premium Sur",
+                "inter"
               ]
             },
             {
@@ -1856,6 +1818,7 @@
             {
               "paese": "Brasile",
               "canali": [
+                "Space Brazil",
                 "Max Brazil"
               ]
             },
@@ -2246,7 +2209,8 @@
               "paese": "Ungheria",
               "canali": [
                 "Sport 2 Hungary",
-                "RTL+"
+                "RTL+",
+                "Selekt"
               ]
             },
             {
@@ -2277,7 +2241,8 @@
               "canali": [
                 "beIN Sports HD 5",
                 "beIN Sports English 2",
-                "beIN SPORTS CONNECT"
+                "beIN SPORTS CONNECT",
+                "Persiana Sports 2"
               ]
             },
             {
@@ -2352,8 +2317,10 @@
               "paese": "Kosovo",
               "canali": [
                 "Tring Sport 2",
+                "ART Sport 2",
                 "ArtMotion",
-                "Arena 2 Premium"
+                "Arena 2 Premium",
+                "TV Vala Kosovo Telecom"
               ]
             },
             {
@@ -2448,7 +2415,8 @@
               "paese": "Macedonia",
               "canali": [
                 "Arena 2 Premium",
-                "Arena Cloud"
+                "Arena Cloud",
+                "Arena M2 Premium"
               ]
             },
             {
@@ -2496,7 +2464,8 @@
             {
               "paese": "Malta",
               "canali": [
-                "TSN7 Malta"
+                "TSN7 Malta",
+                "GO TV Anywhere"
               ]
             },
             {
@@ -3062,7 +3031,8 @@
               "paese": "Venezuela",
               "canali": [
                 "ESPN2 Colombia",
-                "Disney+ Premium Sur"
+                "Disney+ Premium Sur",
+                "inter"
               ]
             },
             {
@@ -3131,6 +3101,12 @@
             }
           ],
           "canali_mondo": [
+            {
+              "paese": "Internazionale",
+              "canali": [
+                "Onefootball"
+              ]
+            },
             {
               "paese": "Italia",
               "canali": [
@@ -3269,6 +3245,12 @@
           ],
           "canali_mondo": [
             {
+              "paese": "Internazionale",
+              "canali": [
+                "Onefootball"
+              ]
+            },
+            {
               "paese": "Italia",
               "canali": [
                 "DAZN Italia",
@@ -3319,6 +3301,12 @@
             }
           ],
           "canali_mondo": [
+            {
+              "paese": "Internazionale",
+              "canali": [
+                "Onefootball"
+              ]
+            },
             {
               "paese": "Italia",
               "canali": [
@@ -4197,10 +4185,12 @@
             {
               "paese": "Iran",
               "canali": [
+                "Shabake 3",
                 "beIN Sports HD 1",
                 "beIN Sports English",
                 "beIN Sports French",
-                "beIN SPORTS CONNECT"
+                "beIN SPORTS CONNECT",
+                "Persiana Sports"
               ]
             },
             {
@@ -4291,7 +4281,8 @@
               "canali": [
                 "Tring Sport 1",
                 "ArtMotion",
-                "Arena 1 Premium"
+                "Arena 1 Premium",
+                "TV Vala Kosovo Telecom"
               ]
             },
             {
@@ -4383,7 +4374,8 @@
               "paese": "Macedonia",
               "canali": [
                 "Arena 1 Premium",
-                "Arena Cloud"
+                "Arena Cloud",
+                "Arena M1 Premium"
               ]
             },
             {
@@ -4435,6 +4427,7 @@
             {
               "paese": "Malta",
               "canali": [
+                "GO TV Anywhere",
                 "TSN2 Malta"
               ]
             },
@@ -4919,6 +4912,12 @@
               ]
             },
             {
+              "paese": "Tajikistan",
+              "canali": [
+                "Varzish Sport"
+              ]
+            },
+            {
               "paese": "Tanzania",
               "canali": [
                 "SuperSport MaXimo 1",
@@ -5023,7 +5022,8 @@
               "paese": "Venezuela",
               "canali": [
                 "ESPN Colombia",
-                "Disney+ Premium Sur"
+                "Disney+ Premium Sur",
+                "inter"
               ]
             },
             {
@@ -5663,7 +5663,8 @@
               "paese": "Ungheria",
               "canali": [
                 "Sport 2 Hungary",
-                "RTL+"
+                "RTL+",
+                "Selekt"
               ]
             },
             {
@@ -5694,7 +5695,8 @@
               "canali": [
                 "IRIB Varzesh",
                 "beIN Sports HD 4",
-                "beIN SPORTS CONNECT"
+                "beIN SPORTS CONNECT",
+                "Persiana Sports 3"
               ]
             },
             {
@@ -5770,8 +5772,10 @@
               "paese": "Kosovo",
               "canali": [
                 "Tring Sport 2",
+                "ART Sport 1",
                 "ArtMotion",
-                "Arena 3 Premium"
+                "Arena 3 Premium",
+                "TV Vala Kosovo Telecom"
               ]
             },
             {
@@ -5871,7 +5875,8 @@
               "paese": "Macedonia",
               "canali": [
                 "Arena 3 Premium",
-                "Arena Cloud"
+                "Arena Cloud",
+                "Arena M3 Premium"
               ]
             },
             {
@@ -5922,6 +5927,7 @@
             {
               "paese": "Malta",
               "canali": [
+                "GO TV Anywhere",
                 "TSN3 Malta"
               ]
             },
@@ -6510,7 +6516,8 @@
               "paese": "Venezuela",
               "canali": [
                 "ESPN3 Colombia",
-                "Disney+ Premium Sur"
+                "Disney+ Premium Sur",
+                "inter"
               ]
             },
             {
@@ -7969,7 +7976,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 88,
+      "totale": 87,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -8553,6 +8560,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -8690,7 +8698,8 @@
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV2"
+                    "Sport TV2",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -8715,7 +8724,9 @@
                   "canali": [
                     "Digi Online",
                     "Prima Sport 2",
-                    "Digi Sport 4 Romania"
+                    "Digi Sport 4 Romania",
+                    "Orange TV Go",
+                    "Prima Play"
                   ]
                 },
                 {
@@ -9441,6 +9452,12 @@
                   ]
                 },
                 {
+                  "paese": "Kosovo",
+                  "canali": [
+                    "Arena 4 Premium"
+                  ]
+                },
+                {
                   "paese": "Kuwait",
                   "canali": [
                     "STARZPLAY",
@@ -9476,6 +9493,12 @@
                   ]
                 },
                 {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena 4 Premium"
+                  ]
+                },
+                {
                   "paese": "Malawi",
                   "canali": [
                     "Azam Sports 5 HD"
@@ -9498,6 +9521,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -9530,6 +9554,12 @@
                   "paese": "Monaco",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena 4 Premium"
                   ]
                 },
                 {
@@ -9620,7 +9650,8 @@
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV2"
+                    "Sport TV2",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -9641,7 +9672,9 @@
                 {
                   "paese": "Romania",
                   "canali": [
-                    "Prima Sport 4"
+                    "Orange TV Go",
+                    "Prima Sport 4",
+                    "Prima Play"
                   ]
                 },
                 {
@@ -9696,6 +9729,12 @@
                     "Shasha",
                     "STC TV",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena 4 Premium"
                   ]
                 },
                 {
@@ -10348,6 +10387,12 @@
                   ]
                 },
                 {
+                  "paese": "Kosovo",
+                  "canali": [
+                    "Arena 3 Premium"
+                  ]
+                },
+                {
                   "paese": "Kuwait",
                   "canali": [
                     "STARZPLAY",
@@ -10389,6 +10434,12 @@
                   ]
                 },
                 {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena 3 Premium"
+                  ]
+                },
+                {
                   "paese": "Malawi",
                   "canali": [
                     "Azam Sports 3 HD"
@@ -10403,6 +10454,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -10441,6 +10493,12 @@
                   "paese": "Monaco",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena 3 Premium"
                   ]
                 },
                 {
@@ -10543,6 +10601,7 @@
                   "canali": [
                     "Digi Sport 3 Romania",
                     "Digi Online",
+                    "Orange TV Go",
                     "Prima Sport 5"
                   ]
                 },
@@ -10598,6 +10657,12 @@
                     "Shasha",
                     "STC TV",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena 3 Premium"
                   ]
                 },
                 {
@@ -11320,6 +11385,12 @@
                   ]
                 },
                 {
+                  "paese": "Kosovo",
+                  "canali": [
+                    "Arena 1 Premium"
+                  ]
+                },
+                {
                   "paese": "Kuwait",
                   "canali": [
                     "STARZPLAY",
@@ -11361,6 +11432,12 @@
                   ]
                 },
                 {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena 1 Premium"
+                  ]
+                },
+                {
                   "paese": "Malawi",
                   "canali": [
                     "Azam Sports 3 HD"
@@ -11383,6 +11460,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -11421,6 +11499,12 @@
                   "paese": "Monaco",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena 1 Premium"
                   ]
                 },
                 {
@@ -11517,7 +11601,8 @@
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV3"
+                    "Sport TV3",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -11542,7 +11627,9 @@
                   "canali": [
                     "Digi Sport 3 Romania",
                     "Digi Online",
-                    "Prima Sport 2"
+                    "Prima Sport 2",
+                    "Orange TV Go",
+                    "Prima Play"
                   ]
                 },
                 {
@@ -11599,6 +11686,12 @@
                     "Shasha",
                     "STC TV",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena 1 Premium"
                   ]
                 },
                 {
@@ -12290,6 +12383,12 @@
                   ]
                 },
                 {
+                  "paese": "Kosovo",
+                  "canali": [
+                    "Arena 1 Premium"
+                  ]
+                },
+                {
                   "paese": "Kuwait",
                   "canali": [
                     "STARZPLAY",
@@ -12331,6 +12430,12 @@
                   ]
                 },
                 {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena 1 Premium"
+                  ]
+                },
+                {
                   "paese": "Malawi",
                   "canali": [
                     "Azam Sports 5 HD"
@@ -12353,6 +12458,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -12391,6 +12497,12 @@
                   "paese": "Monaco",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena 1 Premium"
                   ]
                 },
                 {
@@ -12474,7 +12586,8 @@
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV2"
+                    "Sport TV2",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -12497,7 +12610,9 @@
                 {
                   "paese": "Romania",
                   "canali": [
-                    "Prima Sport 1"
+                    "Prima Sport 1",
+                    "Orange TV Go",
+                    "Prima Play"
                   ]
                 },
                 {
@@ -12552,6 +12667,12 @@
                     "Shasha",
                     "STC TV",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena 1 Premium"
                   ]
                 },
                 {
@@ -12883,60 +13004,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 16,
+          "totale": 15,
           "eventi": [
-            {
-              "titolo": "Serie B: Lr Vicenza vs Mantova",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Lr Vicenza vs Mantova",
-              "inizio": "2026-12-09T05:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "05:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-09T05:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T05:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "FOX One"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Verona vs Avellino",
               "categoria": "Calcio",
@@ -12971,6 +13040,12 @@
                 }
               ],
               "canali_mondo": [
+                {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "Onefootball"
+                  ]
+                },
                 {
                   "paese": "Italia",
                   "canali": [
@@ -13088,6 +13163,12 @@
               ],
               "canali_mondo": [
                 {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "Onefootball"
+                  ]
+                },
+                {
                   "paese": "Italia",
                   "canali": [
                     "DAZN Italia",
@@ -13138,6 +13219,12 @@
                 }
               ],
               "canali_mondo": [
+                {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "Onefootball"
+                  ]
+                },
                 {
                   "paese": "Italia",
                   "canali": [
@@ -13314,6 +13401,20 @@
               "ora": "20:30",
               "canali": [
                 {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-12T20:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T20:30",
+                  "fonte": "livesoccer"
+                },
+                {
                   "nome": "DAZN",
                   "numero": "",
                   "tipo": "diretta",
@@ -13321,7 +13422,53 @@
                   "fonte": "virgilio"
                 }
               ],
-              "canali_mondo": [],
+              "canali_mondo": [
+                {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Arena Sport 7",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Gran Bretagna",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Irlanda",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Israele",
+                  "canali": [
+                    "5Sport"
+                  ]
+                },
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "USA",
+                  "canali": [
+                    "DCTV"
+                  ]
+                }
+              ],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -13357,7 +13504,64 @@
                   "fonte": "virgilio"
                 }
               ],
-              "canali_mondo": [],
+              "canali_mondo": [
+                {
+                  "paese": "Gran Bretagna",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Irlanda",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Israele",
+                  "canali": [
+                    "5Stars"
+                  ]
+                },
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena Sport 9 Serbia"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena Sport 9 Serbia"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena Sport 9 Serbia"
+                  ]
+                },
+                {
+                  "paese": "USA",
+                  "canali": [
+                    "DCTV"
+                  ]
+                }
+              ],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -13477,7 +13681,43 @@
                   "fonte": "virgilio"
                 }
               ],
-              "canali_mondo": [],
+              "canali_mondo": [
+                {
+                  "paese": "Gran Bretagna",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Irlanda",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "USA",
+                  "canali": [
+                    "Fox Soccer Plus",
+                    "fuboTV",
+                    "DCTV",
+                    "FOX One"
+                  ]
+                }
+              ],
               "fonte": "LiveSoccerTV"
             }
           ]
@@ -14075,6 +14315,7 @@
                 {
                   "paese": "Brasile",
                   "canali": [
+                    "TNT Brasil",
                     "Max Brazil"
                   ]
                 },
@@ -14483,7 +14724,8 @@
                   "paese": "Ungheria",
                   "canali": [
                     "Sport 1 Hungary",
-                    "RTL+"
+                    "RTL+",
+                    "Selekt"
                   ]
                 },
                 {
@@ -14515,7 +14757,8 @@
                     "IRIB Varzesh",
                     "beIN Sports HD 4",
                     "beIN Sports English",
-                    "beIN SPORTS CONNECT"
+                    "beIN SPORTS CONNECT",
+                    "Persiana Sports"
                   ]
                 },
                 {
@@ -14599,8 +14842,10 @@
                   "paese": "Kosovo",
                   "canali": [
                     "Tring Sport 1",
+                    "ART Sport 1",
                     "ArtMotion",
-                    "Arena 1 Premium"
+                    "Arena 1 Premium",
+                    "TV Vala Kosovo Telecom"
                   ]
                 },
                 {
@@ -14692,7 +14937,8 @@
                   "paese": "Macedonia",
                   "canali": [
                     "Arena 1 Premium",
-                    "Arena Cloud"
+                    "Arena Cloud",
+                    "Arena M1 Premium"
                   ]
                 },
                 {
@@ -14743,7 +14989,8 @@
                 {
                   "paese": "Malta",
                   "canali": [
-                    "TSN6 Malta"
+                    "TSN6 Malta",
+                    "GO TV Anywhere"
                   ]
                 },
                 {
@@ -15222,6 +15469,12 @@
                   ]
                 },
                 {
+                  "paese": "Tajikistan",
+                  "canali": [
+                    "Varzish Sport"
+                  ]
+                },
+                {
                   "paese": "Tanzania",
                   "canali": [
                     "SuperSport MaXimo 1",
@@ -15331,7 +15584,8 @@
                   "paese": "Venezuela",
                   "canali": [
                     "ESPN Colombia",
-                    "Disney+ Premium Sur"
+                    "Disney+ Premium Sur",
+                    "inter"
                   ]
                 },
                 {
@@ -15603,6 +15857,7 @@
                 {
                   "paese": "Brasile",
                   "canali": [
+                    "Space Brazil",
                     "Max Brazil"
                   ]
                 },
@@ -15993,7 +16248,8 @@
                   "paese": "Ungheria",
                   "canali": [
                     "Sport 2 Hungary",
-                    "RTL+"
+                    "RTL+",
+                    "Selekt"
                   ]
                 },
                 {
@@ -16024,7 +16280,8 @@
                   "canali": [
                     "beIN Sports HD 5",
                     "beIN Sports English 2",
-                    "beIN SPORTS CONNECT"
+                    "beIN SPORTS CONNECT",
+                    "Persiana Sports 2"
                   ]
                 },
                 {
@@ -16099,8 +16356,10 @@
                   "paese": "Kosovo",
                   "canali": [
                     "Tring Sport 2",
+                    "ART Sport 2",
                     "ArtMotion",
-                    "Arena 2 Premium"
+                    "Arena 2 Premium",
+                    "TV Vala Kosovo Telecom"
                   ]
                 },
                 {
@@ -16195,7 +16454,8 @@
                   "paese": "Macedonia",
                   "canali": [
                     "Arena 2 Premium",
-                    "Arena Cloud"
+                    "Arena Cloud",
+                    "Arena M2 Premium"
                   ]
                 },
                 {
@@ -16243,7 +16503,8 @@
                 {
                   "paese": "Malta",
                   "canali": [
-                    "TSN7 Malta"
+                    "TSN7 Malta",
+                    "GO TV Anywhere"
                   ]
                 },
                 {
@@ -16809,7 +17070,8 @@
                   "paese": "Venezuela",
                   "canali": [
                     "ESPN2 Colombia",
-                    "Disney+ Premium Sur"
+                    "Disney+ Premium Sur",
+                    "inter"
                   ]
                 },
                 {
@@ -17537,10 +17799,12 @@
                 {
                   "paese": "Iran",
                   "canali": [
+                    "Shabake 3",
                     "beIN Sports HD 1",
                     "beIN Sports English",
                     "beIN Sports French",
-                    "beIN SPORTS CONNECT"
+                    "beIN SPORTS CONNECT",
+                    "Persiana Sports"
                   ]
                 },
                 {
@@ -17631,7 +17895,8 @@
                   "canali": [
                     "Tring Sport 1",
                     "ArtMotion",
-                    "Arena 1 Premium"
+                    "Arena 1 Premium",
+                    "TV Vala Kosovo Telecom"
                   ]
                 },
                 {
@@ -17723,7 +17988,8 @@
                   "paese": "Macedonia",
                   "canali": [
                     "Arena 1 Premium",
-                    "Arena Cloud"
+                    "Arena Cloud",
+                    "Arena M1 Premium"
                   ]
                 },
                 {
@@ -17775,6 +18041,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN2 Malta"
                   ]
                 },
@@ -18259,6 +18526,12 @@
                   ]
                 },
                 {
+                  "paese": "Tajikistan",
+                  "canali": [
+                    "Varzish Sport"
+                  ]
+                },
+                {
                   "paese": "Tanzania",
                   "canali": [
                     "SuperSport MaXimo 1",
@@ -18363,7 +18636,8 @@
                   "paese": "Venezuela",
                   "canali": [
                     "ESPN Colombia",
-                    "Disney+ Premium Sur"
+                    "Disney+ Premium Sur",
+                    "inter"
                   ]
                 },
                 {
@@ -19003,7 +19277,8 @@
                   "paese": "Ungheria",
                   "canali": [
                     "Sport 2 Hungary",
-                    "RTL+"
+                    "RTL+",
+                    "Selekt"
                   ]
                 },
                 {
@@ -19034,7 +19309,8 @@
                   "canali": [
                     "IRIB Varzesh",
                     "beIN Sports HD 4",
-                    "beIN SPORTS CONNECT"
+                    "beIN SPORTS CONNECT",
+                    "Persiana Sports 3"
                   ]
                 },
                 {
@@ -19110,8 +19386,10 @@
                   "paese": "Kosovo",
                   "canali": [
                     "Tring Sport 2",
+                    "ART Sport 1",
                     "ArtMotion",
-                    "Arena 3 Premium"
+                    "Arena 3 Premium",
+                    "TV Vala Kosovo Telecom"
                   ]
                 },
                 {
@@ -19211,7 +19489,8 @@
                   "paese": "Macedonia",
                   "canali": [
                     "Arena 3 Premium",
-                    "Arena Cloud"
+                    "Arena Cloud",
+                    "Arena M3 Premium"
                   ]
                 },
                 {
@@ -19262,6 +19541,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -19850,7 +20130,8 @@
                   "paese": "Venezuela",
                   "canali": [
                     "ESPN3 Colombia",
-                    "Disney+ Premium Sur"
+                    "Disney+ Premium Sur",
+                    "inter"
                   ]
                 },
                 {
@@ -21681,7 +21962,8 @@
                   "paese": "Macedonia",
                   "canali": [
                     "Arena 2 Premium",
-                    "Arena Cloud"
+                    "Arena Cloud",
+                    "Arena M2 Premium"
                   ]
                 },
                 {
@@ -22111,6 +22393,7 @@
                 {
                   "paese": "Argentina",
                   "canali": [
+                    "ESPN Argentina",
                     "Disney+ Premium Argentina"
                   ]
                 },
@@ -22187,6 +22470,7 @@
                 {
                   "paese": "Bolivia",
                   "canali": [
+                    "ESPN Colombia",
                     "Disney+ Premium Chile"
                   ]
                 },
@@ -22254,6 +22538,7 @@
                 {
                   "paese": "Cile",
                   "canali": [
+                    "ESPN Chile",
                     "Disney+ Premium Chile"
                   ]
                 },
@@ -22272,6 +22557,7 @@
                 {
                   "paese": "Colombia",
                   "canali": [
+                    "ESPN Colombia",
                     "Disney+ Premium Sur"
                   ]
                 },
@@ -22312,6 +22598,7 @@
                 {
                   "paese": "Ecuador",
                   "canali": [
+                    "ESPN Colombia",
                     "Disney+ Premium Sur"
                   ]
                 },
@@ -22345,6 +22632,7 @@
                 {
                   "paese": "Germania",
                   "canali": [
+                    "WOW",
                     "RTL+",
                     "Sky Sport Mix"
                   ]
@@ -22550,7 +22838,8 @@
                 {
                   "paese": "Malta",
                   "canali": [
-                    "TSN1 Malta"
+                    "TSN1 Malta",
+                    "GO TV Anywhere"
                   ]
                 },
                 {
@@ -22652,12 +22941,14 @@
                 {
                   "paese": "Paraguay",
                   "canali": [
+                    "ESPN Colombia",
                     "Disney+ Premium Argentina"
                   ]
                 },
                 {
                   "paese": "Perù",
                   "canali": [
+                    "ESPN Colombia",
                     "Disney+ Premium Chile"
                   ]
                 },
@@ -22908,6 +23199,7 @@
                 {
                   "paese": "Uruguay",
                   "canali": [
+                    "ESPN Colombia",
                     "Disney+ Premium Argentina"
                   ]
                 },
@@ -22927,13 +23219,16 @@
                 {
                   "paese": "Venezuela",
                   "canali": [
+                    "ESPN Colombia",
                     "Disney+ Premium Sur"
                   ]
                 },
                 {
                   "paese": "Vietnam",
                   "canali": [
-                    "ON Football"
+                    "ON Football",
+                    "VTVcab ON",
+                    "ON Plus"
                   ]
                 },
                 {
