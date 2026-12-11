@@ -1,58 +1,6 @@
 {
   "eventi": [
     {
-      "competizione": "Serie C",
-      "titolo": "Crotone vs Scafatese",
-      "data": "2026-12-11",
-      "ora": "20:30",
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "canali_mondo": [
-        {
-          "paese": "Italia",
-          "canali": [
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        }
-      ]
-    },
-    {
-      "competizione": "Serie C",
-      "titolo": "Salernitana vs Audace Cerignola",
-      "data": "2026-12-11",
-      "ora": "20:30",
-      "canali": [
-        "SKY Go Italia",
-        "NOW TV"
-      ],
-      "canali_mondo": [
-        {
-          "paese": "Italia",
-          "canali": [
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        }
-      ]
-    },
-    {
       "competizione": "Serie A",
       "titolo": "Udinese vs Frosinone",
       "data": "2026-12-11",
@@ -113,6 +61,7 @@
         {
           "paese": "Armenia",
           "canali": [
+            "Fast Sports 1",
             "Q Sport 1 League"
           ]
         },
@@ -364,6 +313,7 @@
         {
           "paese": "Finlandia",
           "canali": [
+            "MTV Urheilu 1",
             "MTV Katsomo"
           ]
         },
@@ -1096,21 +1046,27 @@
       "data": "2026-12-12",
       "ora": "14:30",
       "canali": [
+        "Sky Sport 251",
         "SKY Go Italia",
+        "Sky Sport Calcio",
         "NOW TV"
       ],
       "canali_mondo": [
         {
           "paese": "Italia",
           "canali": [
+            "Sky Sport 251",
             "SKY Go Italia",
+            "Sky Sport Calcio",
             "NOW TV"
           ]
         },
         {
           "paese": "San Marino",
           "canali": [
+            "Sky Sport 251",
             "SKY Go Italia",
+            "Sky Sport Calcio",
             "NOW TV"
           ]
         }
@@ -1122,6 +1078,7 @@
       "data": "2026-12-12",
       "ora": "14:30",
       "canali": [
+        "Sky Sport 254",
         "SKY Go Italia",
         "NOW TV"
       ],
@@ -1129,6 +1086,7 @@
         {
           "paese": "Italia",
           "canali": [
+            "Sky Sport 254",
             "SKY Go Italia",
             "NOW TV"
           ]
@@ -1136,6 +1094,65 @@
         {
           "paese": "San Marino",
           "canali": [
+            "Sky Sport 254",
+            "SKY Go Italia",
+            "NOW TV"
+          ]
+        }
+      ]
+    },
+    {
+      "competizione": "Serie C",
+      "titolo": "Lumezzane vs Treviso",
+      "data": "2026-12-12",
+      "ora": "14:30",
+      "canali": [
+        "Sky Sport 253",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "canali_mondo": [
+        {
+          "paese": "Italia",
+          "canali": [
+            "Sky Sport 253",
+            "SKY Go Italia",
+            "NOW TV"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "Sky Sport 253",
+            "SKY Go Italia",
+            "NOW TV"
+          ]
+        }
+      ]
+    },
+    {
+      "competizione": "Serie C",
+      "titolo": "Picerno vs Casertana",
+      "data": "2026-12-12",
+      "ora": "14:30",
+      "canali": [
+        "Sky Sport 255",
+        "SKY Go Italia",
+        "NOW TV"
+      ],
+      "canali_mondo": [
+        {
+          "paese": "Italia",
+          "canali": [
+            "Sky Sport 255",
+            "SKY Go Italia",
+            "NOW TV"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "Sky Sport 255",
             "SKY Go Italia",
             "NOW TV"
           ]
@@ -1194,7 +1211,14 @@
         {
           "paese": "Argentina",
           "canali": [
+            "ESPN3 Argentina",
             "Disney+ Premium Argentina"
+          ]
+        },
+        {
+          "paese": "Armenia",
+          "canali": [
+            "FAST TV"
           ]
         },
         {
@@ -1245,6 +1269,7 @@
         {
           "paese": "Belize",
           "canali": [
+            "ESPN Norte",
             "Nexgen"
           ]
         },
@@ -1257,6 +1282,7 @@
         {
           "paese": "Bolivia",
           "canali": [
+            "ESPN3 Colombia",
             "Disney+ Premium Chile"
           ]
         },
@@ -1271,6 +1297,7 @@
         {
           "paese": "Brasile",
           "canali": [
+            "ESPN2 Brazil",
             "Disney+ Premium Brazil"
           ]
         },
@@ -1316,7 +1343,8 @@
         {
           "paese": "Cile",
           "canali": [
-            "Disney+ Premium Chile"
+            "Disney+ Premium Chile",
+            "ESPN3 Chile"
           ]
         },
         {
@@ -1334,12 +1362,14 @@
         {
           "paese": "Colombia",
           "canali": [
+            "ESPN3 Colombia",
             "Disney+ Premium Sur"
           ]
         },
         {
           "paese": "Costa Rica",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -1394,12 +1424,14 @@
           "paese": "Repubblica Dominicana",
           "canali": [
             "Disney+ Premium Caribbean",
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
         {
           "paese": "Ecuador",
           "canali": [
+            "ESPN3 Colombia",
             "Disney+ Premium Sur"
           ]
         },
@@ -1414,6 +1446,7 @@
         {
           "paese": "El Salvador",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -1426,6 +1459,7 @@
         {
           "paese": "Finlandia",
           "canali": [
+            "MTV Urheilu 1",
             "MTV Katsomo"
           ]
         },
@@ -1468,6 +1502,7 @@
         {
           "paese": "Guatemala",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -1480,6 +1515,7 @@
         {
           "paese": "Honduras",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -1506,6 +1542,7 @@
         {
           "paese": "Indonesia",
           "canali": [
+            "ANTV",
             "Vidio"
           ]
         },
@@ -1682,6 +1719,7 @@
         {
           "paese": "Messico",
           "canali": [
+            "ESPN Mexico",
             "Disney+ Premium Mexico"
           ]
         },
@@ -1721,6 +1759,7 @@
         {
           "paese": "Paesi Bassi",
           "canali": [
+            "Ziggo Go",
             "Ziggo Sport 2"
           ]
         },
@@ -1733,6 +1772,7 @@
         {
           "paese": "Nicaragua",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -1767,18 +1807,21 @@
         {
           "paese": "Panama",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
         {
           "paese": "Paraguay",
           "canali": [
-            "Disney+ Premium Argentina"
+            "Disney+ Premium Argentina",
+            "ESPN3 Colombia"
           ]
         },
         {
           "paese": "Perù",
           "canali": [
+            "ESPN3 Colombia",
             "Disney+ Premium Chile"
           ]
         },
@@ -1976,6 +2019,7 @@
         {
           "paese": "Thailandia",
           "canali": [
+            "True ID",
             "True Premier Football HD 3"
           ]
         },
@@ -2032,7 +2076,8 @@
         {
           "paese": "Uruguay",
           "canali": [
-            "Disney+ Premium Argentina"
+            "Disney+ Premium Argentina",
+            "ESPN3 Colombia"
           ]
         },
         {
@@ -2045,6 +2090,7 @@
         {
           "paese": "Venezuela",
           "canali": [
+            "ESPN3 Colombia",
             "Disney+ Premium Sur"
           ]
         },
@@ -2171,6 +2217,12 @@
           ]
         },
         {
+          "paese": "Liechtenstein",
+          "canali": [
+            "Blue Sport 2 Live"
+          ]
+        },
+        {
           "paese": "Russia",
           "canali": [
             "Телеканал Футбол"
@@ -2181,6 +2233,12 @@
           "canali": [
             "DAZN Italia",
             "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Svizzera",
+          "canali": [
+            "Blue Sport 2 Live"
           ]
         },
         {
@@ -2201,6 +2259,12 @@
         "LAB Channel"
       ],
       "canali_mondo": [
+        {
+          "paese": "Brasile",
+          "canali": [
+            "SportyNet"
+          ]
+        },
         {
           "paese": "Gran Bretagna",
           "canali": [
@@ -2224,6 +2288,12 @@
           "canali": [
             "DAZN Italia",
             "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Liechtenstein",
+          "canali": [
+            "Blue Sport 3 Live"
           ]
         },
         {
@@ -2258,6 +2328,12 @@
           "canali": [
             "Arena Sport 9 Serbia",
             "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Svizzera",
+          "canali": [
+            "Blue Sport 3 Live"
           ]
         },
         {
@@ -2391,6 +2467,7 @@
         {
           "paese": "Belize",
           "canali": [
+            "ESPN Norte",
             "Nexgen"
           ]
         },
@@ -2417,6 +2494,7 @@
         {
           "paese": "Brasile",
           "canali": [
+            "ESPN4 Brazil",
             "Disney+ Premium Brazil"
           ]
         },
@@ -2486,6 +2564,7 @@
         {
           "paese": "Costa Rica",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -2540,6 +2619,7 @@
           "paese": "Repubblica Dominicana",
           "canali": [
             "Disney+ Premium Caribbean",
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -2560,6 +2640,7 @@
         {
           "paese": "El Salvador",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -2572,6 +2653,7 @@
         {
           "paese": "Finlandia",
           "canali": [
+            "MTV Urheilu 1",
             "MTV Katsomo"
           ]
         },
@@ -2621,6 +2703,7 @@
         {
           "paese": "Guatemala",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -2633,6 +2716,7 @@
         {
           "paese": "Honduras",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -2799,7 +2883,8 @@
           "paese": "Malesia",
           "canali": [
             "Astro Go",
-            "Astro Football"
+            "Astro Football",
+            "sooka"
           ]
         },
         {
@@ -2839,6 +2924,7 @@
         {
           "paese": "Messico",
           "canali": [
+            "ESPN Mexico",
             "Disney+ Premium Mexico"
           ]
         },
@@ -2884,6 +2970,7 @@
         {
           "paese": "Paesi Bassi",
           "canali": [
+            "Ziggo Go",
             "Ziggo Sport 2"
           ]
         },
@@ -2896,6 +2983,7 @@
         {
           "paese": "Nicaragua",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -2930,6 +3018,7 @@
         {
           "paese": "Panama",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -2948,7 +3037,15 @@
         {
           "paese": "Polonia",
           "canali": [
-            "Eleven Sports 2 Poland"
+            "Eleven Sports 2 Poland",
+            "Canal+"
+          ]
+        },
+        {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV Multiscreen",
+            "Sport TV+"
           ]
         },
         {
@@ -3140,6 +3237,7 @@
         {
           "paese": "Thailandia",
           "canali": [
+            "True ID",
             "True Premier Football HD 3"
           ]
         },
@@ -3289,6 +3387,8 @@
         "DAZN Italia",
         "Sky Sport 251",
         "SKY Go Italia",
+        "Sky Sport Uno",
+        "Sky Sport Calcio",
         "NOW TV"
       ],
       "canali_mondo": [
@@ -3342,6 +3442,8 @@
         {
           "paese": "Armenia",
           "canali": [
+            "Fast Sports",
+            "FAST TV",
             "Q Sport 1 League"
           ]
         },
@@ -3409,6 +3511,7 @@
         {
           "paese": "Belize",
           "canali": [
+            "ESPN Norte",
             "Nexgen"
           ]
         },
@@ -3437,6 +3540,7 @@
         {
           "paese": "Brasile",
           "canali": [
+            "ESPN Brazil",
             "Disney+ Premium Brazil"
           ]
         },
@@ -3506,6 +3610,7 @@
         {
           "paese": "Costa Rica",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -3561,6 +3666,7 @@
           "paese": "Repubblica Dominicana",
           "canali": [
             "Disney+ Premium Caribbean",
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -3581,6 +3687,7 @@
         {
           "paese": "El Salvador",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -3594,6 +3701,7 @@
         {
           "paese": "Finlandia",
           "canali": [
+            "MTV Urheilu 1",
             "MTV Katsomo"
           ]
         },
@@ -3642,6 +3750,7 @@
         {
           "paese": "Guatemala",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -3654,6 +3763,7 @@
         {
           "paese": "Honduras",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -3725,6 +3835,8 @@
             "DAZN Italia",
             "Sky Sport 251",
             "SKY Go Italia",
+            "Sky Sport Uno",
+            "Sky Sport Calcio",
             "NOW TV"
           ]
         },
@@ -3874,6 +3986,7 @@
         {
           "paese": "Messico",
           "canali": [
+            "ESPN Mexico",
             "Disney+ Premium Mexico"
           ]
         },
@@ -3927,6 +4040,7 @@
         {
           "paese": "Paesi Bassi",
           "canali": [
+            "Ziggo Go",
             "Ziggo Sport 2"
           ]
         },
@@ -3939,6 +4053,7 @@
         {
           "paese": "Nicaragua",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -3973,6 +4088,7 @@
         {
           "paese": "Panama",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -4074,6 +4190,8 @@
             "DAZN Italia",
             "Sky Sport 251",
             "SKY Go Italia",
+            "Sky Sport Uno",
+            "Sky Sport Calcio",
             "NOW TV"
           ]
         },
@@ -4131,7 +4249,6 @@
           "canali": [
             "DAZN Spain",
             "Movistar+",
-            "Movistar Liga de Campeones",
             "Movistar Plus+"
           ]
         },
@@ -4200,6 +4317,7 @@
         {
           "paese": "Thailandia",
           "canali": [
+            "True ID",
             "True Premier Football HD 3"
           ]
         },
@@ -4366,12 +4484,15 @@
         {
           "paese": "Argentina",
           "canali": [
+            "ESPN Argentina",
             "Disney+ Premium Argentina"
           ]
         },
         {
           "paese": "Armenia",
           "canali": [
+            "Fast Sports",
+            "FAST TV",
             "Q Sport 1 League"
           ]
         },
@@ -4441,6 +4562,7 @@
         {
           "paese": "Belize",
           "canali": [
+            "ESPN Norte",
             "Nexgen"
           ]
         },
@@ -4453,6 +4575,7 @@
         {
           "paese": "Bolivia",
           "canali": [
+            "ESPN Colombia",
             "Disney+ Premium Chile"
           ]
         },
@@ -4467,6 +4590,7 @@
         {
           "paese": "Brasile",
           "canali": [
+            "ESPN Brazil",
             "Disney+ Premium Brazil"
           ]
         },
@@ -4486,6 +4610,13 @@
           "paese": "Bulgaria",
           "canali": [
             "MAX Sport 3"
+          ]
+        },
+        {
+          "paese": "Burundi",
+          "canali": [
+            "Sporty TV",
+            "Sporty TV App"
           ]
         },
         {
@@ -4514,6 +4645,7 @@
         {
           "paese": "Cile",
           "canali": [
+            "ESPN Chile",
             "Disney+ Premium Chile"
           ]
         },
@@ -4532,12 +4664,21 @@
         {
           "paese": "Colombia",
           "canali": [
+            "ESPN Colombia",
             "Disney+ Premium Sur"
+          ]
+        },
+        {
+          "paese": "Repubblica Democratica del Congo",
+          "canali": [
+            "Sporty TV",
+            "Sporty TV App"
           ]
         },
         {
           "paese": "Costa Rica",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -4593,12 +4734,14 @@
           "paese": "Repubblica Dominicana",
           "canali": [
             "Disney+ Premium Caribbean",
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
         {
           "paese": "Ecuador",
           "canali": [
+            "ESPN Colombia",
             "Disney+ Premium Sur"
           ]
         },
@@ -4613,6 +4756,7 @@
         {
           "paese": "El Salvador",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -4626,6 +4770,7 @@
         {
           "paese": "Finlandia",
           "canali": [
+            "MTV Urheilu 1",
             "MTV Katsomo"
           ]
         },
@@ -4646,6 +4791,13 @@
           "canali": [
             "DAZN Deutschland",
             "DAZN1 Germany"
+          ]
+        },
+        {
+          "paese": "Ghana",
+          "canali": [
+            "Sporty TV",
+            "Sporty TV App"
           ]
         },
         {
@@ -4677,7 +4829,15 @@
         {
           "paese": "Guatemala",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
+          ]
+        },
+        {
+          "paese": "Guinea",
+          "canali": [
+            "Sporty TV",
+            "Sporty TV App"
           ]
         },
         {
@@ -4689,6 +4849,7 @@
         {
           "paese": "Honduras",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -4790,6 +4951,8 @@
         {
           "paese": "Kenya",
           "canali": [
+            "Sporty TV",
+            "Sporty TV App",
             "Azam Sports 5 HD"
           ]
         },
@@ -4911,6 +5074,7 @@
         {
           "paese": "Messico",
           "canali": [
+            "ESPN Mexico",
             "Disney+ Premium Mexico"
           ]
         },
@@ -4948,6 +5112,13 @@
           ]
         },
         {
+          "paese": "Mozambico",
+          "canali": [
+            "Sporty TV",
+            "Sporty TV App"
+          ]
+        },
+        {
           "paese": "Nepal",
           "canali": [
             "ZEE5"
@@ -4956,6 +5127,7 @@
         {
           "paese": "Paesi Bassi",
           "canali": [
+            "Ziggo Go",
             "Ziggo Sport",
             "Ziggo Sport 2"
           ]
@@ -4969,7 +5141,15 @@
         {
           "paese": "Nicaragua",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
+          ]
+        },
+        {
+          "paese": "Nigeria",
+          "canali": [
+            "Sporty TV",
+            "Sporty TV App"
           ]
         },
         {
@@ -5003,25 +5183,29 @@
         {
           "paese": "Panama",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
         {
           "paese": "Paraguay",
           "canali": [
+            "ESPN Colombia",
             "Disney+ Premium Argentina"
           ]
         },
         {
           "paese": "Perù",
           "canali": [
+            "ESPN Colombia",
             "Disney+ Premium Chile"
           ]
         },
         {
           "paese": "Polonia",
           "canali": [
-            "Eleven Sports 1 Poland"
+            "Eleven Sports 1 Poland",
+            "Canal+"
           ]
         },
         {
@@ -5052,6 +5236,7 @@
           "paese": "Romania",
           "canali": [
             "Digi Sport 1 Romania",
+            "Digi Online",
             "Prima Sport 1",
             "Orange TV Go",
             "Prima Play"
@@ -5068,6 +5253,8 @@
         {
           "paese": "Ruanda",
           "canali": [
+            "Sporty TV",
+            "Sporty TV App",
             "Azam Sports 5 HD"
           ]
         },
@@ -5119,6 +5306,13 @@
           ]
         },
         {
+          "paese": "Sierra Leone",
+          "canali": [
+            "Sporty TV",
+            "Sporty TV App"
+          ]
+        },
+        {
           "paese": "Slovacchia",
           "canali": [
             "Sport 1 SK"
@@ -5135,6 +5329,13 @@
           "canali": [
             "STARZPLAY",
             "Shasha"
+          ]
+        },
+        {
+          "paese": "Sudafrica",
+          "canali": [
+            "Sporty TV",
+            "Sporty TV App"
           ]
         },
         {
@@ -5207,12 +5408,15 @@
         {
           "paese": "Tanzania",
           "canali": [
+            "Sporty TV",
+            "Sporty TV App",
             "Azam Sports 5 HD"
           ]
         },
         {
           "paese": "Thailandia",
           "canali": [
+            "True ID",
             "True Premier Football HD 3"
           ]
         },
@@ -5254,6 +5458,8 @@
         {
           "paese": "Uganda",
           "canali": [
+            "Sporty TV",
+            "Sporty TV App",
             "Azam Sports 5 HD"
           ]
         },
@@ -5275,6 +5481,7 @@
         {
           "paese": "Uruguay",
           "canali": [
+            "ESPN Colombia",
             "Disney+ Premium Argentina"
           ]
         },
@@ -5296,6 +5503,7 @@
         {
           "paese": "Venezuela",
           "canali": [
+            "ESPN Colombia",
             "Disney+ Premium Sur"
           ]
         },
@@ -5328,21 +5536,10 @@
       ]
     },
     {
-      "competizione": "Serie B",
-      "titolo": "Südtirol vs Verona",
-      "data": "2026-12-14",
-      "ora": "03:00",
-      "canali": [
-        "DAZN Italia",
-        "LAB Channel"
-      ],
-      "canali_mondo": []
-    },
-    {
       "competizione": "Serie A",
-      "titolo": "Atalanta vs Genoa",
-      "data": "2026-12-14",
-      "ora": "21:30",
+      "titolo": "Internazionale vs Torino",
+      "data": "2026-12-13",
+      "ora": "15:00",
       "canali": [
         "DAZN Italia",
         "DAZN1"
@@ -5390,7 +5587,15 @@
         {
           "paese": "Argentina",
           "canali": [
+            "ESPN2 Argentina",
             "Disney+ Premium Argentina"
+          ]
+        },
+        {
+          "paese": "Armenia",
+          "canali": [
+            "Fast Sports 1",
+            "FAST TV"
           ]
         },
         {
@@ -5409,8 +5614,7 @@
         {
           "paese": "Austria",
           "canali": [
-            "DAZN Austria",
-            "DAZN1 Germany"
+            "DAZN Austria"
           ]
         },
         {
@@ -5443,12 +5647,15 @@
         {
           "paese": "Belgio",
           "canali": [
-            "DAZN Belgium"
+            "DAZN1 Belgium",
+            "DAZN Belgium",
+            "Proximus Pickx"
           ]
         },
         {
           "paese": "Belize",
           "canali": [
+            "ESPN Norte",
             "Nexgen"
           ]
         },
@@ -5461,19 +5668,35 @@
         {
           "paese": "Bolivia",
           "canali": [
+            "ESPN2 Colombia",
             "Disney+ Premium Chile"
+          ]
+        },
+        {
+          "paese": "Bosnia ed Erzegovina",
+          "canali": [
+            "Moja TV",
+            "Arena Sport 2P",
+            "Arena Cloud"
           ]
         },
         {
           "paese": "Brasile",
           "canali": [
-            "Disney+ Premium Brazil"
+            "Disney+ Premium Brazil",
+            "SportyNet"
           ]
         },
         {
           "paese": "Isole Vergini britanniche",
           "canali": [
             "Disney+ Premium Caribbean"
+          ]
+        },
+        {
+          "paese": "Brunei",
+          "canali": [
+            "Astro Go"
           ]
         },
         {
@@ -5486,7 +5709,9 @@
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
-            "fuboTV Canada"
+            "TLN",
+            "fuboTV Canada",
+            "VIVA"
           ]
         },
         {
@@ -5506,12 +5731,14 @@
         {
           "paese": "Cile",
           "canali": [
+            "ESPN2 Chile",
             "Disney+ Premium Chile"
           ]
         },
         {
           "paese": "Cina",
           "canali": [
+            "CCTV-5 Sports",
             "Migu"
           ]
         },
@@ -5524,19 +5751,21 @@
         {
           "paese": "Colombia",
           "canali": [
+            "ESPN2 Colombia",
             "Disney+ Premium Sur"
           ]
         },
         {
           "paese": "Costa Rica",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
         {
           "paese": "Croazia",
           "canali": [
-            "Arena Sport 1 Croatia",
+            "Arena Sport 2 Croatia",
             "MAXtv To Go"
           ]
         },
@@ -5584,12 +5813,14 @@
           "paese": "Repubblica Dominicana",
           "canali": [
             "Disney+ Premium Caribbean",
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
         {
           "paese": "Ecuador",
           "canali": [
+            "ESPN2 Colombia",
             "Disney+ Premium Sur"
           ]
         },
@@ -5604,6 +5835,7 @@
         {
           "paese": "El Salvador",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -5616,6 +5848,7 @@
         {
           "paese": "Finlandia",
           "canali": [
+            "MTV Urheilu 1",
             "MTV Katsomo"
           ]
         },
@@ -5628,20 +5861,22 @@
         {
           "paese": "Germania",
           "canali": [
-            "DAZN Deutschland",
-            "DAZN1 Germany"
+            "DAZN Deutschland"
           ]
         },
         {
           "paese": "Gran Bretagna",
           "canali": [
-            "DAZN UK"
+            "DAZN UK",
+            "BBC Sport Web",
+            "BBC Alba",
+            "BBC iPlayer"
           ]
         },
         {
           "paese": "Grecia",
           "canali": [
-            "MagentaSport 2"
+            "MagentaSport 1"
           ]
         },
         {
@@ -5659,6 +5894,7 @@
         {
           "paese": "Guatemala",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -5671,6 +5907,7 @@
         {
           "paese": "Honduras",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -5681,6 +5918,12 @@
             "beIN Sports 1 Hong Kong",
             "beIN Sports Connect Hong Kong",
             "M Plus Live"
+          ]
+        },
+        {
+          "paese": "Ungheria",
+          "canali": [
+            "Match4"
           ]
         },
         {
@@ -5719,13 +5962,16 @@
         {
           "paese": "Irlanda",
           "canali": [
-            "DAZN UK"
+            "DAZN UK",
+            "BBC Sport Web",
+            "BBC Alba",
+            "BBC iPlayer"
           ]
         },
         {
           "paese": "Israele",
           "canali": [
-            "Sport 3"
+            "Sport 4"
           ]
         },
         {
@@ -5756,16 +6002,23 @@
           ]
         },
         {
+          "paese": "Kazakistan",
+          "canali": [
+            "Qazsport",
+            "qazsporttv.kz"
+          ]
+        },
+        {
           "paese": "Kenya",
           "canali": [
-            "Azam Sports 3 HD"
+            "Azam Sports 5 HD"
           ]
         },
         {
           "paese": "Corea del Sud",
           "canali": [
             "SPOTV NOW",
-            "SPOTV Prime"
+            "SPOTV Prime 2"
           ]
         },
         {
@@ -5804,6 +6057,12 @@
           ]
         },
         {
+          "paese": "Lussemburgo",
+          "canali": [
+            "DAZN1 Belgium"
+          ]
+        },
+        {
           "paese": "Macao",
           "canali": [
             "M Plus Live"
@@ -5819,7 +6078,15 @@
         {
           "paese": "Malawi",
           "canali": [
-            "Azam Sports 3 HD"
+            "Azam Sports 5 HD"
+          ]
+        },
+        {
+          "paese": "Malesia",
+          "canali": [
+            "Astro Go",
+            "Astro Football",
+            "sooka"
           ]
         },
         {
@@ -5833,8 +6100,8 @@
         {
           "paese": "Malta",
           "canali": [
-            "TSN6 Malta",
-            "GO TV Anywhere"
+            "GO TV Anywhere",
+            "TSN3 Malta"
           ]
         },
         {
@@ -5859,6 +6126,7 @@
         {
           "paese": "Messico",
           "canali": [
+            "ESPN Mexico",
             "Disney+ Premium Mexico"
           ]
         },
@@ -5898,7 +6166,8 @@
         {
           "paese": "Paesi Bassi",
           "canali": [
-            "Ziggo Sport"
+            "Ziggo Go",
+            "Ziggo Sport 2"
           ]
         },
         {
@@ -5910,6 +6179,7 @@
         {
           "paese": "Nicaragua",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
@@ -5944,39 +6214,44 @@
         {
           "paese": "Panama",
           "canali": [
+            "ESPN Norte",
             "Disney+ Premium Norte"
           ]
         },
         {
           "paese": "Paraguay",
           "canali": [
+            "ESPN2 Colombia",
             "Disney+ Premium Argentina"
           ]
         },
         {
           "paese": "Perù",
           "canali": [
+            "ESPN2 Colombia",
             "Disney+ Premium Chile"
           ]
         },
         {
           "paese": "Polonia",
           "canali": [
-            "Eleven Sports 1 Poland"
+            "Polsat Box Go",
+            "Polsat Sport Premium 2"
           ]
         },
         {
           "paese": "Portogallo",
           "canali": [
-            "Sport TV2",
+            "Sport TV3",
             "Sport TV Multiscreen"
           ]
         },
         {
           "paese": "Porto Rico",
           "canali": [
+            "CBS Sports Network",
             "Peacock",
-            "UNIVERSO",
+            "Telemundo",
             "Disney+ Premium Caribbean",
             "NAICOM"
           ]
@@ -5993,13 +6268,24 @@
           "paese": "Romania",
           "canali": [
             "Digi Sport 2 Romania",
-            "Prima Sport 2"
+            "Digi Online",
+            "Prima Sport 2",
+            "Orange TV Go",
+            "Prima Play"
+          ]
+        },
+        {
+          "paese": "Russia",
+          "canali": [
+            "Sportbox.ru",
+            "Матч! Футбол 1",
+            "matchtv.ru"
           ]
         },
         {
           "paese": "Ruanda",
           "canali": [
-            "Azam Sports 3 HD"
+            "Azam Sports 5 HD"
           ]
         },
         {
@@ -6112,7 +6398,7 @@
           "paese": "Svezia",
           "canali": [
             "TV4 Play",
-            "TV4 Sportkanalen"
+            "TV4 Fotball"
           ]
         },
         {
@@ -6132,12 +6418,13 @@
         {
           "paese": "Tanzania",
           "canali": [
-            "Azam Sports 3 HD"
+            "Azam Sports 5 HD"
           ]
         },
         {
           "paese": "Thailandia",
           "canali": [
+            "True ID",
             "True Premier Football HD 3"
           ]
         },
@@ -6159,7 +6446,9 @@
         {
           "paese": "Turchia",
           "canali": [
-            "S Sport+"
+            "S Sport+",
+            "S Sport 2",
+            "Disney+ Premium Turkey"
           ]
         },
         {
@@ -6171,7 +6460,14 @@
         {
           "paese": "Uganda",
           "canali": [
-            "Azam Sports 3 HD"
+            "Azam Sports 5 HD"
+          ]
+        },
+        {
+          "paese": "Ucraina",
+          "canali": [
+            "Megogo",
+            "MEGOGO Football 1"
           ]
         },
         {
@@ -6185,21 +6481,24 @@
         {
           "paese": "Uruguay",
           "canali": [
+            "ESPN2 Colombia",
             "Disney+ Premium Argentina"
           ]
         },
         {
           "paese": "USA",
           "canali": [
+            "CBS Sports Network",
             "Paramount+",
             "fuboTV",
             "Peacock",
-            "UNIVERSO"
+            "Telemundo"
           ]
         },
         {
           "paese": "Venezuela",
           "canali": [
+            "ESPN2 Colombia",
             "Disney+ Premium Sur"
           ]
         },
@@ -6220,16 +6519,98 @@
         {
           "paese": "Zambia",
           "canali": [
-            "Azam Sports 3 HD"
+            "Azam Sports 5 HD"
           ]
         },
         {
           "paese": "Zimbabwe",
           "canali": [
-            "Azam Sports 3 HD"
+            "Azam Sports 5 HD"
           ]
         }
       ]
+    },
+    {
+      "competizione": "Serie B",
+      "titolo": "Südtirol vs Verona",
+      "data": "2026-12-14",
+      "ora": "03:00",
+      "canali": [
+        "DAZN Italia",
+        "LAB Channel"
+      ],
+      "canali_mondo": [
+        {
+          "paese": "Gran Bretagna",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Irlanda",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Israele",
+          "canali": [
+            "5 Live"
+          ]
+        },
+        {
+          "paese": "Italia",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Liechtenstein",
+          "canali": [
+            "Blue Sport 3 Live"
+          ]
+        },
+        {
+          "paese": "Russia",
+          "canali": [
+            "Телеканал Футбол"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Svizzera",
+          "canali": [
+            "Blue Sport 3 Live"
+          ]
+        },
+        {
+          "paese": "USA",
+          "canali": [
+            "Fox Soccer Plus",
+            "fuboTV",
+            "DCTV",
+            "FOX One"
+          ]
+        }
+      ]
+    },
+    {
+      "competizione": "Serie A",
+      "titolo": "Atalanta vs Genoa",
+      "data": "2026-12-14",
+      "ora": "21:30",
+      "canali": [
+        "DAZN Italia",
+        "DAZN1"
+      ],
+      "canali_mondo": []
     },
     {
       "competizione": "UEFA Champions League",
@@ -7863,6 +8244,12 @@
           ]
         },
         {
+          "paese": "Brunei",
+          "canali": [
+            "beIN Sports 3 Thailand"
+          ]
+        },
+        {
           "paese": "Burkina Faso",
           "canali": [
             "DStv Now",
@@ -7876,6 +8263,12 @@
             "DStv Now",
             "SuperSport Laliga ROA",
             "SuperSport GOtv LaLiga"
+          ]
+        },
+        {
+          "paese": "Cambogia",
+          "canali": [
+            "beIN Sports 3 Thailand"
           ]
         },
         {
@@ -8090,6 +8483,12 @@
           ]
         },
         {
+          "paese": "Hong Kong",
+          "canali": [
+            "beIN Sports 3 Hong Kong"
+          ]
+        },
+        {
           "paese": "Islanda",
           "canali": [
             "Viaplay Iceland"
@@ -8098,6 +8497,7 @@
         {
           "paese": "Indonesia",
           "canali": [
+            "beIN Sports 3 Indonesia",
             "beIN Sports Connect Indonesia",
             "Vidio"
           ]
@@ -8146,6 +8546,12 @@
           "paese": "Kuwait",
           "canali": [
             "beIN SPORTS CONNECT"
+          ]
+        },
+        {
+          "paese": "Laos",
+          "canali": [
+            "beIN Sports 3 Thailand"
           ]
         },
         {
@@ -8213,7 +8619,8 @@
         {
           "paese": "Malesia",
           "canali": [
-            "beIN Sports Connect Malaysia"
+            "beIN Sports Connect Malaysia",
+            "beIN Sports 3 Malaysia"
           ]
         },
         {
@@ -8279,6 +8686,7 @@
         {
           "paese": "Paesi Bassi",
           "canali": [
+            "Ziggo Go",
             "Ziggo Sport"
           ]
         },
@@ -8332,6 +8740,13 @@
           "paese": "Perù",
           "canali": [
             "Disney+ Premium Chile"
+          ]
+        },
+        {
+          "paese": "Filippine",
+          "canali": [
+            "beIN Sports 3 Philippines",
+            "beIN Sports Connect Philippines"
           ]
         },
         {
@@ -8411,6 +8826,12 @@
           ]
         },
         {
+          "paese": "Singapore",
+          "canali": [
+            "beIN Sports 3 Singapore"
+          ]
+        },
+        {
           "paese": "Slovacchia",
           "canali": [
             "JOJ Sport",
@@ -8444,7 +8865,9 @@
           "paese": "Spagna",
           "canali": [
             "Movistar+",
-            "Movistar Liga de Campeones 3"
+            "Movistar Liga de Campeones 3",
+            "Movistar Liga de Campeones",
+            "Vamos 2"
           ]
         },
         {
@@ -8507,6 +8930,12 @@
             "DStv Now",
             "SuperSport Laliga ROA",
             "SuperSport GOtv LaLiga"
+          ]
+        },
+        {
+          "paese": "Thailandia",
+          "canali": [
+            "beIN Sports 3 Thailand"
           ]
         },
         {
@@ -8679,6 +9108,18 @@
           ]
         },
         {
+          "paese": "Brunei",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
+          "paese": "Cambogia",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
@@ -8777,6 +9218,12 @@
           ]
         },
         {
+          "paese": "Hong Kong",
+          "canali": [
+            "beIN SPORTS MAX Hong Kong"
+          ]
+        },
+        {
           "paese": "Islanda",
           "canali": [
             "Viaplay Iceland"
@@ -8786,7 +9233,8 @@
           "paese": "Indonesia",
           "canali": [
             "beIN Sports Connect Indonesia",
-            "Vidio"
+            "Vidio",
+            "beIN SPORTS MAX Indonesia"
           ]
         },
         {
@@ -8826,6 +9274,12 @@
           ]
         },
         {
+          "paese": "Laos",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
           "paese": "Lettonia",
           "canali": [
             "Go3 Extra Sports Latvia"
@@ -8858,7 +9312,8 @@
         {
           "paese": "Malesia",
           "canali": [
-            "beIN Sports Connect Malaysia"
+            "beIN Sports Connect Malaysia",
+            "beIN SPORTS MAX Malaysia"
           ]
         },
         {
@@ -8882,6 +9337,7 @@
         {
           "paese": "Paesi Bassi",
           "canali": [
+            "Ziggo Go",
             "Ziggo Sport 3"
           ]
         },
@@ -8922,6 +9378,12 @@
           ]
         },
         {
+          "paese": "Filippine",
+          "canali": [
+            "beIN SPORTS MAX Philippines"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "ViX"
@@ -8958,6 +9420,12 @@
           ]
         },
         {
+          "paese": "Singapore",
+          "canali": [
+            "beIN SPORTS MAX Singapore"
+          ]
+        },
+        {
           "paese": "Slovacchia",
           "canali": [
             "Sport 1 SK"
@@ -8979,7 +9447,8 @@
           "paese": "Spagna",
           "canali": [
             "Movistar+",
-            "Movistar Liga de Campeones 3"
+            "Movistar Liga de Campeones 3",
+            "Movistar Liga de Campeones 4"
           ]
         },
         {
@@ -9016,6 +9485,12 @@
           "paese": "Siria",
           "canali": [
             "beIN SPORTS CONNECT"
+          ]
+        },
+        {
+          "paese": "Thailandia",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
           ]
         },
         {
@@ -9157,6 +9632,18 @@
           ]
         },
         {
+          "paese": "Brunei",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
+          "paese": "Cambogia",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
           "paese": "Isole Cayman",
           "canali": [
             "Bluu"
@@ -9241,6 +9728,12 @@
           ]
         },
         {
+          "paese": "Hong Kong",
+          "canali": [
+            "beIN SPORTS MAX Hong Kong"
+          ]
+        },
+        {
           "paese": "Islanda",
           "canali": [
             "Viaplay Iceland"
@@ -9250,7 +9743,8 @@
           "paese": "Indonesia",
           "canali": [
             "beIN Sports Connect Indonesia",
-            "Vidio"
+            "Vidio",
+            "beIN SPORTS MAX Indonesia"
           ]
         },
         {
@@ -9290,6 +9784,12 @@
           ]
         },
         {
+          "paese": "Laos",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
           "paese": "Lettonia",
           "canali": [
             "Go3 Extra Sports Latvia"
@@ -9322,7 +9822,8 @@
         {
           "paese": "Malesia",
           "canali": [
-            "beIN Sports Connect Malaysia"
+            "beIN Sports Connect Malaysia",
+            "beIN SPORTS MAX Malaysia"
           ]
         },
         {
@@ -9374,6 +9875,12 @@
           ]
         },
         {
+          "paese": "Filippine",
+          "canali": [
+            "beIN SPORTS MAX Philippines"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "ViX"
@@ -9407,6 +9914,12 @@
           "paese": "Seychelles",
           "canali": [
             "Bluu"
+          ]
+        },
+        {
+          "paese": "Singapore",
+          "canali": [
+            "beIN SPORTS MAX Singapore"
           ]
         },
         {
@@ -9462,6 +9975,12 @@
           "paese": "Siria",
           "canali": [
             "beIN SPORTS CONNECT"
+          ]
+        },
+        {
+          "paese": "Thailandia",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
           ]
         },
         {
@@ -9609,6 +10128,18 @@
           ]
         },
         {
+          "paese": "Brunei",
+          "canali": [
+            "beIN Sports 2 Thailand"
+          ]
+        },
+        {
+          "paese": "Cambogia",
+          "canali": [
+            "beIN Sports 2 Thailand"
+          ]
+        },
+        {
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
@@ -9700,6 +10231,12 @@
           ]
         },
         {
+          "paese": "Hong Kong",
+          "canali": [
+            "beIN Sports 2 Hong Kong"
+          ]
+        },
+        {
           "paese": "Islanda",
           "canali": [
             "Viaplay Iceland"
@@ -9708,6 +10245,7 @@
         {
           "paese": "Indonesia",
           "canali": [
+            "beIN Sports 2 Indonesia",
             "beIN Sports Connect Indonesia",
             "Vidio"
           ]
@@ -9749,6 +10287,12 @@
           ]
         },
         {
+          "paese": "Laos",
+          "canali": [
+            "beIN Sports 2 Thailand"
+          ]
+        },
+        {
           "paese": "Lettonia",
           "canali": [
             "Go3 Extra Sports Latvia"
@@ -9781,7 +10325,8 @@
         {
           "paese": "Malesia",
           "canali": [
-            "beIN Sports Connect Malaysia"
+            "beIN Sports Connect Malaysia",
+            "beIN Sports 2 Malaysia"
           ]
         },
         {
@@ -9839,6 +10384,13 @@
           ]
         },
         {
+          "paese": "Filippine",
+          "canali": [
+            "beIN Sports 2 Philippines",
+            "beIN Sports Connect Philippines"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "ViX"
@@ -9875,6 +10427,12 @@
           ]
         },
         {
+          "paese": "Singapore",
+          "canali": [
+            "beIN Sports 2 Singapore"
+          ]
+        },
+        {
           "paese": "Somalia",
           "canali": [
             "beIN SPORTS CONNECT"
@@ -9890,7 +10448,8 @@
           "paese": "Spagna",
           "canali": [
             "Movistar+",
-            "Movistar Liga de Campeones 3"
+            "Movistar Liga de Campeones 3",
+            "Movistar Liga de Campeones 8"
           ]
         },
         {
@@ -9930,6 +10489,12 @@
           ]
         },
         {
+          "paese": "Thailandia",
+          "canali": [
+            "beIN Sports 2 Thailand"
+          ]
+        },
+        {
           "paese": "Trinidad e Tobago",
           "canali": [
             "Bluu"
@@ -9944,7 +10509,9 @@
         {
           "paese": "Turchia",
           "canali": [
-            "TRT 1"
+            "TRT 1",
+            "Digiturk Play",
+            "tabii"
           ]
         },
         {
@@ -10074,6 +10641,18 @@
           ]
         },
         {
+          "paese": "Brunei",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
+          "paese": "Cambogia",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
           "paese": "Isole Cayman",
           "canali": [
             "Bluu"
@@ -10158,6 +10737,12 @@
           ]
         },
         {
+          "paese": "Hong Kong",
+          "canali": [
+            "beIN SPORTS MAX Hong Kong"
+          ]
+        },
+        {
           "paese": "Islanda",
           "canali": [
             "Viaplay Iceland"
@@ -10167,7 +10752,8 @@
           "paese": "Indonesia",
           "canali": [
             "beIN Sports Connect Indonesia",
-            "Vidio"
+            "Vidio",
+            "beIN SPORTS MAX Indonesia"
           ]
         },
         {
@@ -10207,6 +10793,12 @@
           ]
         },
         {
+          "paese": "Laos",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
+          ]
+        },
+        {
           "paese": "Lettonia",
           "canali": [
             "Go3 Extra Sports Latvia"
@@ -10239,7 +10831,8 @@
         {
           "paese": "Malesia",
           "canali": [
-            "beIN Sports Connect Malaysia"
+            "beIN Sports Connect Malaysia",
+            "beIN SPORTS MAX Malaysia"
           ]
         },
         {
@@ -10291,6 +10884,12 @@
           ]
         },
         {
+          "paese": "Filippine",
+          "canali": [
+            "beIN SPORTS MAX Philippines"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "ViX"
@@ -10324,6 +10923,12 @@
           "paese": "Seychelles",
           "canali": [
             "Bluu"
+          ]
+        },
+        {
+          "paese": "Singapore",
+          "canali": [
+            "beIN SPORTS MAX Singapore"
           ]
         },
         {
@@ -10379,6 +10984,12 @@
           "paese": "Siria",
           "canali": [
             "beIN SPORTS CONNECT"
+          ]
+        },
+        {
+          "paese": "Thailandia",
+          "canali": [
+            "beIN SPORTS MAX Thailand"
           ]
         },
         {
@@ -13035,7 +13646,8 @@
         {
           "paese": "Germania",
           "canali": [
-            "DAZN Deutschland"
+            "DAZN Deutschland",
+            "Amazon Prime Video"
           ]
         },
         {
