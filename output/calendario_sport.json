@@ -1,65 +1,16 @@
 {
-  "aggiornato": "2026-12-12T12:33:11+01:00",
+  "aggiornato": "2026-12-12T15:54:34+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 114,
+  "totale": 112,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 30,
+      "totale": 28,
       "eventi": [
-        {
-          "titolo": "[Altri sport] Coppa del Mondo – Val d’Isere: Slalom Gigante M (1a manche): 1a manche",
-          "categoria": "Altri sport",
-          "sottocartella": "Sci alpino",
-          "sport": "Sci alpino",
-          "competizione": "Coppa del Mondo – Val d’Isere",
-          "evento": "Slalom Gigante M (1a manche): 1a manche",
-          "inizio": "2026-12-12T10:00:00+01:00",
-          "data": "12/12/2026",
-          "ora": "10:00",
-          "canali": [
-            {
-              "nome": "Eurosport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-12T10:00",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Rai 2",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-12T10:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Primavera 1: Sassuolo-Milan",
-          "categoria": "Calcio",
-          "sottocartella": "Primavera 1",
-          "sport": "Calcio",
-          "competizione": "Primavera 1",
-          "evento": "Sassuolo-Milan",
-          "inizio": "2026-12-12T11:00:00+01:00",
-          "data": "12/12/2026",
-          "ora": "11:00",
-          "canali": [
-            {
-              "nome": "Sportitalia",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-12T11:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Altri sport] Coppa del Mondo – Val d’Isere: Slalom Gigante M (2a manche): 2a manche",
           "categoria": "Altri sport",
@@ -4185,7 +4136,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 74,
+      "totale": 73,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -13167,30 +13118,57 @@
           ]
         },
         {
-          "nome": "Primavera 1",
-          "totale": 12,
+          "nome": "Bundesliga 2",
+          "totale": 2,
           "eventi": [
             {
-              "titolo": "Primavera 1: Sassuolo-Milan",
+              "titolo": "Bundesliga 2: Hertha BSC-SV Darmstadt 98",
               "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
+              "sottocartella": "Bundesliga 2",
               "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Sassuolo-Milan",
-              "inizio": "2026-12-12T11:00:00+01:00",
+              "competizione": "Bundesliga 2",
+              "evento": "Hertha BSC-SV Darmstadt 98",
+              "inizio": "2026-12-12T13:00:00+01:00",
               "data": "12/12/2026",
-              "ora": "11:00",
+              "ora": "13:00",
               "canali": [
                 {
-                  "nome": "Sportitalia",
-                  "numero": "",
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
                   "tipo": "diretta",
-                  "orario": "2026-12-12T11:00",
+                  "orario": "2026-12-12T13:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Bundesliga 2: Norimberga-Osnabruck",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga 2",
+              "sport": "Calcio",
+              "competizione": "Bundesliga 2",
+              "evento": "Norimberga-Osnabruck",
+              "inizio": "2026-12-18T18:30:00+01:00",
+              "data": "18/12/2026",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-18T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Primavera 1",
+          "totale": 11,
+          "eventi": [
             {
               "titolo": "Primavera 1: Juventus-Roma",
               "categoria": "Calcio",
@@ -13417,54 +13395,6 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-17T16:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Bundesliga 2",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "Bundesliga 2: Hertha BSC-SV Darmstadt 98",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga 2",
-              "sport": "Calcio",
-              "competizione": "Bundesliga 2",
-              "evento": "Hertha BSC-SV Darmstadt 98",
-              "inizio": "2026-12-12T13:00:00+01:00",
-              "data": "12/12/2026",
-              "ora": "13:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-12T13:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga 2: Norimberga-Osnabruck",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga 2",
-              "sport": "Calcio",
-              "competizione": "Bundesliga 2",
-              "evento": "Norimberga-Osnabruck",
-              "inizio": "2026-12-18T18:30:00+01:00",
-              "data": "18/12/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-18T18:30",
                   "fonte": "virgilio"
                 }
               ],
@@ -14822,40 +14752,12 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 10,
+      "totale": 9,
       "sottocartelle": [
         {
           "nome": "Sci alpino",
-          "totale": 8,
+          "totale": 7,
           "eventi": [
-            {
-              "titolo": "Coppa del Mondo – Val d’Isere: Slalom Gigante M (1a manche): 1a manche",
-              "categoria": "Altri sport",
-              "sottocartella": "Sci alpino",
-              "sport": "Sci alpino",
-              "competizione": "Coppa del Mondo – Val d’Isere",
-              "evento": "Slalom Gigante M (1a manche): 1a manche",
-              "inizio": "2026-12-12T10:00:00+01:00",
-              "data": "12/12/2026",
-              "ora": "10:00",
-              "canali": [
-                {
-                  "nome": "Eurosport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-12T10:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Rai 2",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-12T10:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Coppa del Mondo – Val d’Isere: Slalom Gigante M (2a manche): 2a manche",
               "categoria": "Altri sport",
