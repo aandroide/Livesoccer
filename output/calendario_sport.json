@@ -1,128 +1,16 @@
 {
-  "aggiornato": "2026-12-16T18:24:05+01:00",
+  "aggiornato": "2026-12-16T22:59:12+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 100,
+  "totale": 95,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 10,
+      "totale": 5,
       "eventi": [
-        {
-          "titolo": "[Calcio] Primavera 1: Atalanta-Juventus",
-          "categoria": "Calcio",
-          "sottocartella": "Primavera 1",
-          "sport": "Calcio",
-          "competizione": "Primavera 1",
-          "evento": "Atalanta-Juventus",
-          "inizio": "2026-12-16T16:00:00+01:00",
-          "data": "16/12/2026",
-          "ora": "16:00",
-          "canali": [
-            {
-              "nome": "Sportitalia",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-16T16:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] Eurocup: Ankara-Umana Reyer Venezia",
-          "categoria": "Basket",
-          "sottocartella": "Eurocup",
-          "sport": "Basket",
-          "competizione": "Eurocup",
-          "evento": "Ankara-Umana Reyer Venezia",
-          "inizio": "2026-12-16T17:30:00+01:00",
-          "data": "16/12/2026",
-          "ora": "17:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Arena",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-16T17:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] Eurolega: Besiktas-Olimpia Milano",
-          "categoria": "Basket",
-          "sottocartella": "Eurolega",
-          "sport": "Basket",
-          "competizione": "Eurolega",
-          "evento": "Besiktas-Olimpia Milano",
-          "inizio": "2026-12-16T18:00:00+01:00",
-          "data": "16/12/2026",
-          "ora": "18:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-16T18:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Primavera 1: Milan-Parma",
-          "categoria": "Calcio",
-          "sottocartella": "Primavera 1",
-          "sport": "Calcio",
-          "competizione": "Primavera 1",
-          "evento": "Milan-Parma",
-          "inizio": "2026-12-16T18:00:00+01:00",
-          "data": "16/12/2026",
-          "ora": "18:00",
-          "canali": [
-            {
-              "nome": "Sportitalia",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-16T18:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Volley] CEV Champions League: Rzeszow-Conegliano",
-          "categoria": "Volley",
-          "sottocartella": "CEV Champions League femminile",
-          "sport": "Pallavolo femminile",
-          "competizione": "CEV Champions League",
-          "evento": "Rzeszow-Conegliano",
-          "inizio": "2026-12-16T18:00:00+01:00",
-          "data": "16/12/2026",
-          "ora": "18:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Max",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-16T18:00",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-16T18:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Basket] Serie A2: Fortitudo Bologna-Pesaro",
           "categoria": "Basket",
@@ -1769,7 +1657,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 60,
+      "totale": 58,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -1893,7 +1781,8 @@
                 {
                   "paese": "Austria",
                   "canali": [
-                    "DAZN Austria"
+                    "DAZN Austria",
+                    "DAZN1 Germany"
                   ]
                 },
                 {
@@ -2134,7 +2023,8 @@
                 {
                   "paese": "Germania",
                   "canali": [
-                    "DAZN Deutschland"
+                    "DAZN Deutschland",
+                    "DAZN1 Germany"
                   ]
                 },
                 {
@@ -2377,6 +2267,7 @@
                 {
                   "paese": "Messico",
                   "canali": [
+                    "ESPN2 Mexico",
                     "Disney+ Premium Mexico"
                   ]
                 },
@@ -2881,7 +2772,8 @@
                 {
                   "paese": "Austria",
                   "canali": [
-                    "DAZN Austria"
+                    "DAZN Austria",
+                    "DAZN1 Germany"
                   ]
                 },
                 {
@@ -3118,7 +3010,8 @@
                 {
                   "paese": "Germania",
                   "canali": [
-                    "DAZN Deutschland"
+                    "DAZN Deutschland",
+                    "DAZN1 Germany"
                   ]
                 },
                 {
@@ -3379,6 +3272,7 @@
                 {
                   "paese": "Messico",
                   "canali": [
+                    "ESPN2 Mexico",
                     "Disney+ Premium Mexico"
                   ]
                 },
@@ -4391,6 +4285,7 @@
                 {
                   "paese": "Messico",
                   "canali": [
+                    "ESPN2 Mexico",
                     "Disney+ Premium Mexico"
                   ]
                 },
@@ -5437,6 +5332,7 @@
                 {
                   "paese": "Messico",
                   "canali": [
+                    "ESPN2 Mexico",
                     "Disney+ Premium Mexico"
                   ]
                 },
@@ -6558,6 +6454,7 @@
                 {
                   "paese": "Messico",
                   "canali": [
+                    "ESPN2 Mexico",
                     "Disney+ Premium Mexico"
                   ]
                 },
@@ -7602,7 +7499,63 @@
                   "fonte": "virgilio"
                 }
               ],
-              "canali_mondo": [],
+              "canali_mondo": [
+                {
+                  "paese": "Gran Bretagna",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Irlanda",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Liechtenstein",
+                  "canali": [
+                    "Blue Sport",
+                    "Blue Sport 4 Live"
+                  ]
+                },
+                {
+                  "paese": "Russia",
+                  "canali": [
+                    "Телеканал Футбол"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Svizzera",
+                  "canali": [
+                    "Blue Sport",
+                    "Blue Sport 4 Live"
+                  ]
+                },
+                {
+                  "paese": "USA",
+                  "canali": [
+                    "Fox Soccer Plus",
+                    "fuboTV",
+                    "DCTV",
+                    "FOX One"
+                  ]
+                }
+              ],
               "fonte": "LiveSoccerTV"
             }
           ]
@@ -9698,6 +9651,7 @@
                   "paese": "Austria",
                   "canali": [
                     "Sky Sport Austria 1",
+                    "Sky Sport Austria 3",
                     "Sky Go Austria",
                     "WOW"
                   ]
@@ -9793,7 +9747,6 @@
                 {
                   "paese": "Bulgaria",
                   "canali": [
-                    "BNT 1",
                     "MAX One"
                   ]
                 },
@@ -10913,6 +10866,7 @@
                   "paese": "Austria",
                   "canali": [
                     "Sky Sport Austria 1",
+                    "Sky Sport Austria 4",
                     "Sky Go Austria",
                     "WOW"
                   ]
@@ -11674,51 +11628,36 @@
           ]
         },
         {
-          "nome": "Primavera 1",
-          "totale": 7,
+          "nome": "Coppa Italia",
+          "totale": 1,
           "eventi": [
             {
-              "titolo": "Primavera 1: Atalanta-Juventus",
+              "titolo": "Coppa Italia: Napoli-Fiorentina",
               "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
+              "sottocartella": "Coppa Italia",
               "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Atalanta-Juventus",
-              "inizio": "2026-12-16T16:00:00+01:00",
+              "competizione": "Coppa Italia",
+              "evento": "Napoli-Fiorentina",
+              "inizio": "2026-12-16T21:00:00+01:00",
               "data": "16/12/2026",
-              "ora": "16:00",
+              "ora": "21:00",
               "canali": [
                 {
-                  "nome": "Sportitalia",
+                  "nome": "Mediaset Infinity",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-16T16:00",
+                  "orario": "2026-12-16T21:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Milan-Parma",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Milan-Parma",
-              "inizio": "2026-12-16T18:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Primavera 1",
+          "totale": 5,
+          "eventi": [
             {
               "titolo": "Primavera 1: Roma-Albinoleffe",
               "categoria": "Calcio",
@@ -11819,33 +11758,6 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-19T15:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Coppa Italia",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Coppa Italia: Napoli-Fiorentina",
-              "categoria": "Calcio",
-              "sottocartella": "Coppa Italia",
-              "sport": "Calcio",
-              "competizione": "Coppa Italia",
-              "evento": "Napoli-Fiorentina",
-              "inizio": "2026-12-16T21:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Mediaset Infinity",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T21:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -12196,33 +12108,60 @@
     },
     {
       "nome": "Basket",
-      "totale": 15,
+      "totale": 13,
       "sottocartelle": [
         {
-          "nome": "Eurocup",
+          "nome": "Serie A2",
           "totale": 2,
           "eventi": [
             {
-              "titolo": "Eurocup: Ankara-Umana Reyer Venezia",
+              "titolo": "Serie A2: Fortitudo Bologna-Pesaro",
               "categoria": "Basket",
-              "sottocartella": "Eurocup",
+              "sottocartella": "Serie A2",
               "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Ankara-Umana Reyer Venezia",
-              "inizio": "2026-12-16T17:30:00+01:00",
+              "competizione": "Serie A2",
+              "evento": "Fortitudo Bologna-Pesaro",
+              "inizio": "2026-12-16T20:00:00+01:00",
               "data": "16/12/2026",
-              "ora": "17:30",
+              "ora": "20:00",
               "canali": [
                 {
-                  "nome": "Sky Sport Arena",
+                  "nome": "Rai Sport",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-16T17:30",
+                  "orario": "2026-12-16T20:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Serie A2: Avellino-Livorno",
+              "categoria": "Basket",
+              "sottocartella": "Serie A2",
+              "sport": "Basket",
+              "competizione": "Serie A2",
+              "evento": "Avellino-Livorno",
+              "inizio": "2026-12-20T20:45:00+01:00",
+              "data": "20/12/2026",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Eurocup",
+          "totale": 1,
+          "eventi": [
             {
               "titolo": "Eurocup: Maxima Roma-Tenerife",
               "categoria": "Basket",
@@ -12247,30 +12186,64 @@
           ]
         },
         {
-          "nome": "Eurolega",
-          "totale": 6,
+          "nome": "NBA",
+          "totale": 2,
           "eventi": [
             {
-              "titolo": "Eurolega: Besiktas-Olimpia Milano",
+              "titolo": "NBA: Minnesota Timberwolves-Los Angeles Lakers",
               "categoria": "Basket",
-              "sottocartella": "Eurolega",
+              "sottocartella": "NBA",
               "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Besiktas-Olimpia Milano",
-              "inizio": "2026-12-16T18:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "18:00",
+              "competizione": "NBA",
+              "evento": "Minnesota Timberwolves-Los Angeles Lakers",
+              "inizio": "2026-12-17T03:30:00+01:00",
+              "data": "17/12/2026",
+              "ora": "03:30",
               "canali": [
                 {
                   "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-16T18:00",
+                  "orario": "2026-12-17T03:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "NBA: Toronto Raptors-Houston Rockets",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Toronto Raptors-Houston Rockets",
+              "inizio": "2026-12-20T21:30:00+01:00",
+              "data": "20/12/2026",
+              "ora": "21:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T21:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T21:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Eurolega",
+          "totale": 5,
+          "eventi": [
             {
               "titolo": "Eurolega: Fenerbahce-Maccabi Tel Aviv",
               "categoria": "Basket",
@@ -12393,109 +12366,6 @@
           ]
         },
         {
-          "nome": "Serie A2",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "Serie A2: Fortitudo Bologna-Pesaro",
-              "categoria": "Basket",
-              "sottocartella": "Serie A2",
-              "sport": "Basket",
-              "competizione": "Serie A2",
-              "evento": "Fortitudo Bologna-Pesaro",
-              "inizio": "2026-12-16T20:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie A2: Avellino-Livorno",
-              "categoria": "Basket",
-              "sottocartella": "Serie A2",
-              "sport": "Basket",
-              "competizione": "Serie A2",
-              "evento": "Avellino-Livorno",
-              "inizio": "2026-12-20T20:45:00+01:00",
-              "data": "20/12/2026",
-              "ora": "20:45",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T20:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "NBA",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "NBA: Minnesota Timberwolves-Los Angeles Lakers",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Minnesota Timberwolves-Los Angeles Lakers",
-              "inizio": "2026-12-17T03:30:00+01:00",
-              "data": "17/12/2026",
-              "ora": "03:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-17T03:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: Toronto Raptors-Houston Rockets",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Toronto Raptors-Houston Rockets",
-              "inizio": "2026-12-20T21:30:00+01:00",
-              "data": "20/12/2026",
-              "ora": "21:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T21:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T21:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Serie A",
           "totale": 3,
           "eventi": [
@@ -12575,40 +12445,12 @@
     },
     {
       "nome": "Volley",
-      "totale": 6,
+      "totale": 5,
       "sottocartelle": [
         {
           "nome": "CEV Champions League femminile",
-          "totale": 4,
+          "totale": 3,
           "eventi": [
-            {
-              "titolo": "CEV Champions League: Rzeszow-Conegliano",
-              "categoria": "Volley",
-              "sottocartella": "CEV Champions League femminile",
-              "sport": "Pallavolo femminile",
-              "competizione": "CEV Champions League",
-              "evento": "Rzeszow-Conegliano",
-              "inizio": "2026-12-16T18:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T18:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "CEV Champions League: Novara-Dresdner",
               "categoria": "Volley",
