@@ -1,37 +1,16 @@
 {
-  "aggiornato": "2026-12-17T17:58:19+01:00",
+  "aggiornato": "2026-12-17T20:47:31+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 92,
+  "totale": 105,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 11,
+      "totale": 10,
       "eventi": [
-        {
-          "titolo": "[Calcio] Primavera 1: Hellas Verona-Sassuolo",
-          "categoria": "Calcio",
-          "sottocartella": "Primavera 1",
-          "sport": "Calcio",
-          "competizione": "Primavera 1",
-          "evento": "Hellas Verona-Sassuolo",
-          "inizio": "2026-12-17T16:00:00+01:00",
-          "data": "17/12/2026",
-          "ora": "16:00",
-          "canali": [
-            {
-              "nome": "Sportitalia",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-17T16:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Volley] CEV Champions League: Istanbul-Scandicci",
           "categoria": "Volley",
@@ -67,27 +46,27 @@
           "sport": "Basket",
           "competizione": "Eurolega",
           "evento": "Fenerbahce-Maccabi Tel Aviv",
-          "inizio": "2026-12-17T18:45:00+01:00",
+          "inizio": "2026-12-17T20:00:00+01:00",
           "data": "17/12/2026",
-          "ora": "18:45",
+          "ora": "20:00",
           "canali": [
             {
               "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-17T18:45",
+              "orario": "2026-12-17T20:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Volley] CEV Champions League: Milano-Istanbul",
+          "titolo": "[Volley] CEV Champions League: Milano-Fenerbahce",
           "categoria": "Volley",
           "sottocartella": "CEV Champions League femminile",
           "sport": "Pallavolo femminile",
           "competizione": "CEV Champions League",
-          "evento": "Milano-Istanbul",
+          "evento": "Milano-Fenerbahce",
           "inizio": "2026-12-17T20:30:00+01:00",
           "data": "17/12/2026",
           "ora": "20:30",
@@ -109,22 +88,15 @@
           "sport": "Basket",
           "competizione": "Eurolega",
           "evento": "Real Madrid-Valencia",
-          "inizio": "2026-12-17T20:45:00+01:00",
+          "inizio": "2026-12-17T20:40:00+01:00",
           "data": "17/12/2026",
-          "ora": "20:45",
+          "ora": "20:40",
           "canali": [
             {
               "nome": "Sky Sport Mix",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-17T20:45",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-17T20:45",
+              "orario": "2026-12-17T20:40",
               "fonte": "virgilio"
             }
           ],
@@ -4603,7 +4575,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 58,
+      "totale": 64,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -10611,7 +10583,7 @@
         },
         {
           "nome": "Serie C",
-          "totale": 13,
+          "totale": 14,
           "eventi": [
             {
               "titolo": "Serie C: Grosseto vs Forlì",
@@ -10750,6 +10722,13 @@
                   "tipo": "streaming",
                   "orario": "2026-12-18T20:30",
                   "fonte": "livesoccer"
+                },
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-18T20:30",
+                  "fonte": "virgilio"
                 }
               ],
               "canali_mondo": [
@@ -10890,8 +10869,8 @@
                   "fonte": "livesoccer"
                 },
                 {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-18T20:30",
                   "fonte": "virgilio"
@@ -10951,6 +10930,27 @@
               "canali": [
                 {
                   "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-19T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Pescara-Latina",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Pescara-Latina",
+              "inizio": "2026-12-19T17:30:00+01:00",
+              "data": "19/12/2026",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-19T17:30",
@@ -15563,30 +15563,168 @@
           ]
         },
         {
-          "nome": "Primavera 1",
-          "totale": 4,
+          "nome": "Bundesliga 2",
+          "totale": 2,
           "eventi": [
             {
-              "titolo": "Primavera 1: Hellas Verona-Sassuolo",
+              "titolo": "Bundesliga 2: Norimberga-Osnabruck",
               "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
+              "sottocartella": "Bundesliga 2",
               "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Hellas Verona-Sassuolo",
-              "inizio": "2026-12-17T16:00:00+01:00",
-              "data": "17/12/2026",
-              "ora": "16:00",
+              "competizione": "Bundesliga 2",
+              "evento": "Norimberga-Osnabruck",
+              "inizio": "2026-12-18T18:30:00+01:00",
+              "data": "18/12/2026",
+              "ora": "18:30",
               "canali": [
                 {
-                  "nome": "Sportitalia",
+                  "nome": "Sky Sport Mix",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-17T16:00",
+                  "orario": "2026-12-18T18:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Bundesliga 2: FC St. Pauli-Hertha BSC",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga 2",
+              "sport": "Calcio",
+              "competizione": "Bundesliga 2",
+              "evento": "FC St. Pauli-Hertha BSC",
+              "inizio": "2026-12-19T13:00:00+01:00",
+              "data": "19/12/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-19T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Bundesliga",
+          "totale": 5,
+          "eventi": [
+            {
+              "titolo": "Bundesliga: Bayern Monaco-Werder Brema",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Bayern Monaco-Werder Brema",
+              "inizio": "2026-12-18T20:30:00+01:00",
+              "data": "18/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-18T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: Bayer Leverkusen-Eintracht Francoforte",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Bayer Leverkusen-Eintracht Francoforte",
+              "inizio": "2026-12-19T15:30:00+01:00",
+              "data": "19/12/2026",
+              "ora": "15:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-19T15:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: RB Lipsia-Borussia Dortmund",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "RB Lipsia-Borussia Dortmund",
+              "inizio": "2026-12-19T18:30:00+01:00",
+              "data": "19/12/2026",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-19T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: SC Friburgo-VfB Stoccarda",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "SC Friburgo-VfB Stoccarda",
+              "inizio": "2026-12-20T15:30:00+01:00",
+              "data": "20/12/2026",
+              "ora": "15:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T15:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: Schalke 04-Borussia Moenchengladbach",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Schalke 04-Borussia Moenchengladbach",
+              "inizio": "2026-12-20T19:30:00+01:00",
+              "data": "20/12/2026",
+              "ora": "19:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T19:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Primavera 1",
+          "totale": 7,
+          "eventi": [
             {
               "titolo": "Primavera 1: Empoli-Genoa",
               "categoria": "Calcio",
@@ -15649,161 +15787,86 @@
                 }
               ],
               "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Bundesliga 2",
-          "totale": 2,
-          "eventi": [
+            },
             {
-              "titolo": "Bundesliga 2: Norimberga-Osnabruck",
+              "titolo": "Primavera 1: Juventus-Fiorentina",
               "categoria": "Calcio",
-              "sottocartella": "Bundesliga 2",
+              "sottocartella": "Primavera 1",
               "sport": "Calcio",
-              "competizione": "Bundesliga 2",
-              "evento": "Norimberga-Osnabruck",
-              "inizio": "2026-12-18T18:30:00+01:00",
-              "data": "18/12/2026",
-              "ora": "18:30",
+              "competizione": "Primavera 1",
+              "evento": "Juventus-Fiorentina",
+              "inizio": "2026-12-20T11:00:00+01:00",
+              "data": "20/12/2026",
+              "ora": "11:00",
               "canali": [
                 {
-                  "nome": "Sky Sport Mix",
+                  "nome": "Sportitalia",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-18T18:30",
+                  "orario": "2026-12-20T11:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "Bundesliga 2: St. Pauli-Hertha",
+              "titolo": "Primavera 1: Lazio-Hellas Verona",
               "categoria": "Calcio",
-              "sottocartella": "Bundesliga 2",
+              "sottocartella": "Primavera 1",
               "sport": "Calcio",
-              "competizione": "Bundesliga 2",
-              "evento": "St. Pauli-Hertha",
-              "inizio": "2026-12-19T13:00:00+01:00",
-              "data": "19/12/2026",
+              "competizione": "Primavera 1",
+              "evento": "Lazio-Hellas Verona",
+              "inizio": "2026-12-21T11:00:00+01:00",
+              "data": "21/12/2026",
+              "ora": "11:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-21T11:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Sassuolo-Roma",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Sassuolo-Roma",
+              "inizio": "2026-12-21T13:00:00+01:00",
+              "data": "21/12/2026",
               "ora": "13:00",
               "canali": [
                 {
-                  "nome": "Sky Sport Mix",
+                  "nome": "Sportitalia",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-19T13:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Bundesliga",
-          "totale": 5,
-          "eventi": [
-            {
-              "titolo": "Bundesliga: FC Bayern Monaco-Werder Brema",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "FC Bayern Monaco-Werder Brema",
-              "inizio": "2026-12-18T20:30:00+01:00",
-              "data": "18/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-18T20:30",
+                  "orario": "2026-12-21T13:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "Bundesliga: Bayer Leverkusen-Eintracht",
+              "titolo": "Primavera 1: Albinoleffe-Torino",
               "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
+              "sottocartella": "Primavera 1",
               "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Bayer Leverkusen-Eintracht",
-              "inizio": "2026-12-19T15:30:00+01:00",
-              "data": "19/12/2026",
-              "ora": "15:30",
+              "competizione": "Primavera 1",
+              "evento": "Albinoleffe-Torino",
+              "inizio": "2026-12-21T15:00:00+01:00",
+              "data": "21/12/2026",
+              "ora": "15:00",
               "canali": [
                 {
-                  "nome": "Sky Sport Mix",
+                  "nome": "Sportitalia",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-19T15:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: RB Lipsia-Borussia Dortmund",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "RB Lipsia-Borussia Dortmund",
-              "inizio": "2026-12-19T18:30:00+01:00",
-              "data": "19/12/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-19T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: Friburgo-Stoccarda",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Friburgo-Stoccarda",
-              "inizio": "2026-12-20T15:30:00+01:00",
-              "data": "20/12/2026",
-              "ora": "15:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T15:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: Schalke-Borussia M.",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Schalke-Borussia M.",
-              "inizio": "2026-12-20T19:30:00+01:00",
-              "data": "20/12/2026",
-              "ora": "19:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T19:30",
+                  "orario": "2026-12-21T15:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -15921,12 +15984,12 @@
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "Premier League: Nottingham F.-Everton",
+              "titolo": "Premier League: Nottingham Forest-Everton",
               "categoria": "Calcio",
               "sottocartella": "Premier League",
               "sport": "Calcio",
               "competizione": "Premier League",
-              "evento": "Nottingham F.-Everton",
+              "evento": "Nottingham Forest-Everton",
               "inizio": "2026-12-20T15:00:00+01:00",
               "data": "20/12/2026",
               "ora": "15:00",
@@ -15990,16 +16053,70 @@
               "fonte": "Virgilio Sport"
             }
           ]
+        },
+        {
+          "nome": "FA Women’s Super League femminile",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "FA Women’s Super League: Manchester City-Everton",
+              "categoria": "Calcio",
+              "sottocartella": "FA Women’s Super League femminile",
+              "sport": "Calcio femminile",
+              "competizione": "FA Women’s Super League",
+              "evento": "Manchester City-Everton",
+              "inizio": "2026-12-20T13:00:00+01:00",
+              "data": "20/12/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Saudi League",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Saudi League: All Ittihad-Al Shabab",
+              "categoria": "Calcio",
+              "sottocartella": "Saudi League",
+              "sport": "Calcio",
+              "competizione": "Saudi League",
+              "evento": "All Ittihad-Al Shabab",
+              "inizio": "2026-12-21T18:00:00+01:00",
+              "data": "21/12/2026",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-21T18:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
         }
       ]
     },
     {
       "nome": "Basket",
-      "totale": 10,
+      "totale": 17,
       "sottocartelle": [
         {
           "nome": "Eurolega",
-          "totale": 5,
+          "totale": 7,
           "eventi": [
             {
               "titolo": "Eurolega: Fenerbahce-Maccabi Tel Aviv",
@@ -16008,15 +16125,15 @@
               "sport": "Basket",
               "competizione": "Eurolega",
               "evento": "Fenerbahce-Maccabi Tel Aviv",
-              "inizio": "2026-12-17T18:45:00+01:00",
+              "inizio": "2026-12-17T20:00:00+01:00",
               "data": "17/12/2026",
-              "ora": "18:45",
+              "ora": "20:00",
               "canali": [
                 {
                   "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-17T18:45",
+                  "orario": "2026-12-17T20:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -16029,22 +16146,15 @@
               "sport": "Basket",
               "competizione": "Eurolega",
               "evento": "Real Madrid-Valencia",
-              "inizio": "2026-12-17T20:45:00+01:00",
+              "inizio": "2026-12-17T20:40:00+01:00",
               "data": "17/12/2026",
-              "ora": "20:45",
+              "ora": "20:40",
               "canali": [
                 {
                   "nome": "Sky Sport Mix",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-17T20:45",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-17T20:45",
+                  "orario": "2026-12-17T20:40",
                   "fonte": "virgilio"
                 }
               ],
@@ -16062,29 +16172,15 @@
               "ora": "18:30",
               "canali": [
                 {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-18T18:30",
                   "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Efes-Olimpia Milano",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Efes-Olimpia Milano",
-              "inizio": "2026-12-18T18:30:00+01:00",
-              "data": "18/12/2026",
-              "ora": "18:30",
-              "canali": [
+                },
                 {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-18T18:30",
                   "fonte": "virgilio"
@@ -16109,12 +16205,68 @@
                   "tipo": "diretta",
                   "orario": "2026-12-18T20:45",
                   "fonte": "virgilio"
-                },
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Besiktas-Fenerbahce",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Besiktas-Fenerbahce",
+              "inizio": "2026-12-22T18:00:00+01:00",
+              "data": "22/12/2026",
+              "ora": "18:00",
+              "canali": [
                 {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-18T20:45",
+                  "orario": "2026-12-22T18:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Virtus Bologna-Real Madrid",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Virtus Bologna-Real Madrid",
+              "inizio": "2026-12-22T20:30:00+01:00",
+              "data": "22/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Olimpia Milano-Paris",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Olimpia Milano-Paris",
+              "inizio": "2026-12-23T20:30:00+01:00",
+              "data": "23/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T20:30",
                   "fonte": "virgilio"
                 }
               ],
@@ -16227,7 +16379,7 @@
         },
         {
           "nome": "NBA",
-          "totale": 1,
+          "totale": 4,
           "eventi": [
             {
               "titolo": "NBA: Toronto Raptors-Houston Rockets",
@@ -16252,6 +16404,117 @@
                   "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-20T21:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Cleveland Cavaliers-New York Knicks",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Cleveland Cavaliers-New York Knicks",
+              "inizio": "2026-12-22T01:00:00+01:00",
+              "data": "22/12/2026",
+              "ora": "01:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T01:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Oklahoma City Thunder-Detroit Pistons",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Oklahoma City Thunder-Detroit Pistons",
+              "inizio": "2026-12-23T02:00:00+01:00",
+              "data": "23/12/2026",
+              "ora": "02:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T02:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Golden State Warriors-Dallas Mavericks",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Golden State Warriors-Dallas Mavericks",
+              "inizio": "2026-12-23T04:30:00+01:00",
+              "data": "23/12/2026",
+              "ora": "04:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T04:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Eurocup",
+          "totale": 2,
+          "eventi": [
+            {
+              "titolo": "Eurocup: San Pablo Burgos-Derthona Tortona",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "San Pablo Burgos-Derthona Tortona",
+              "inizio": "2026-12-22T20:30:00+01:00",
+              "data": "22/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Tofas-Napoli Basketball",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Tofas-Napoli Basketball",
+              "inizio": "2026-12-23T18:00:00+01:00",
+              "data": "23/12/2026",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T18:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -16298,12 +16561,12 @@
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "CEV Champions League: Milano-Istanbul",
+              "titolo": "CEV Champions League: Milano-Fenerbahce",
               "categoria": "Volley",
               "sottocartella": "CEV Champions League femminile",
               "sport": "Pallavolo femminile",
               "competizione": "CEV Champions League",
-              "evento": "Milano-Istanbul",
+              "evento": "Milano-Fenerbahce",
               "inizio": "2026-12-17T20:30:00+01:00",
               "data": "17/12/2026",
               "ora": "20:30",
