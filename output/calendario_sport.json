@@ -1,37 +1,16 @@
 {
-  "aggiornato": "2026-12-17T03:51:13+01:00",
+  "aggiornato": "2026-12-17T07:10:33+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 92,
+  "totale": 91,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 11,
+      "totale": 10,
       "eventi": [
-        {
-          "titolo": "[Basket] NBA: Minnesota Timberwolves-Los Angeles Lakers",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Minnesota Timberwolves-Los Angeles Lakers",
-          "inizio": "2026-12-17T03:30:00+01:00",
-          "data": "17/12/2026",
-          "ora": "03:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-17T03:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Altri sport] Coppa del Mondo: Val Gardena. Discesa Libera M",
           "categoria": "Altri sport",
@@ -11093,63 +11072,8 @@
     },
     {
       "nome": "Basket",
-      "totale": 11,
+      "totale": 10,
       "sottocartelle": [
-        {
-          "nome": "NBA",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "NBA: Minnesota Timberwolves-Los Angeles Lakers",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Minnesota Timberwolves-Los Angeles Lakers",
-              "inizio": "2026-12-17T03:30:00+01:00",
-              "data": "17/12/2026",
-              "ora": "03:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-17T03:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: Toronto Raptors-Houston Rockets",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Toronto Raptors-Houston Rockets",
-              "inizio": "2026-12-20T21:30:00+01:00",
-              "data": "20/12/2026",
-              "ora": "21:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T21:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T21:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
         {
           "nome": "Eurolega",
           "totale": 5,
@@ -11371,6 +11295,40 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-20T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "NBA",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "NBA: Toronto Raptors-Houston Rockets",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Toronto Raptors-Houston Rockets",
+              "inizio": "2026-12-20T21:30:00+01:00",
+              "data": "20/12/2026",
+              "ora": "21:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T21:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T21:30",
                   "fonte": "virgilio"
                 }
               ],
