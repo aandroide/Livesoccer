@@ -1,328 +1,370 @@
 {
-  "aggiornato": "2026-12-16T22:59:12+01:00",
+  "aggiornato": "2026-12-17T01:18:19+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 95,
+  "totale": 92,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 5,
+      "totale": 11,
       "eventi": [
         {
-          "titolo": "[Basket] Serie A2: Fortitudo Bologna-Pesaro",
+          "titolo": "[Basket] NBA: Minnesota Timberwolves-Los Angeles Lakers",
           "categoria": "Basket",
-          "sottocartella": "Serie A2",
+          "sottocartella": "NBA",
           "sport": "Basket",
-          "competizione": "Serie A2",
-          "evento": "Fortitudo Bologna-Pesaro",
-          "inizio": "2026-12-16T20:00:00+01:00",
-          "data": "16/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-16T20:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] Eurocup: Maxima Roma-Tenerife",
-          "categoria": "Basket",
-          "sottocartella": "Eurocup",
-          "sport": "Basket",
-          "competizione": "Eurocup",
-          "evento": "Maxima Roma-Tenerife",
-          "inizio": "2026-12-16T20:30:00+01:00",
-          "data": "16/12/2026",
-          "ora": "20:30",
+          "competizione": "NBA",
+          "evento": "Minnesota Timberwolves-Los Angeles Lakers",
+          "inizio": "2026-12-17T03:30:00+01:00",
+          "data": "17/12/2026",
+          "ora": "03:30",
           "canali": [
             {
               "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-16T20:30",
+              "orario": "2026-12-17T03:30",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Volley] CEV Champions League: Novara-Dresdner",
+          "titolo": "[Altri sport] Coppa del Mondo: Val Gardena. Discesa Libera M",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo",
+          "evento": "Val Gardena. Discesa Libera M",
+          "inizio": "2026-12-17T12:00:00+01:00",
+          "data": "17/12/2026",
+          "ora": "12:00",
+          "canali": [
+            {
+              "nome": "Eurosport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T12:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "HBO Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T12:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Rai 2",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T12:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Primavera 1: Roma-Albinoleffe",
+          "categoria": "Calcio",
+          "sottocartella": "Primavera 1",
+          "sport": "Calcio",
+          "competizione": "Primavera 1",
+          "evento": "Roma-Albinoleffe",
+          "inizio": "2026-12-17T12:00:00+01:00",
+          "data": "17/12/2026",
+          "ora": "12:00",
+          "canali": [
+            {
+              "nome": "Sportitalia",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T12:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Primavera 1: Hellas Verona-Sassuolo",
+          "categoria": "Calcio",
+          "sottocartella": "Primavera 1",
+          "sport": "Calcio",
+          "competizione": "Primavera 1",
+          "evento": "Hellas Verona-Sassuolo",
+          "inizio": "2026-12-17T16:00:00+01:00",
+          "data": "17/12/2026",
+          "ora": "16:00",
+          "canali": [
+            {
+              "nome": "Sportitalia",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T16:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Volley] CEV Champions League: Istanbul-Scandicci",
           "categoria": "Volley",
           "sottocartella": "CEV Champions League femminile",
           "sport": "Pallavolo femminile",
           "competizione": "CEV Champions League",
-          "evento": "Novara-Dresdner",
-          "inizio": "2026-12-16T20:30:00+01:00",
-          "data": "16/12/2026",
-          "ora": "20:30",
+          "evento": "Istanbul-Scandicci",
+          "inizio": "2026-12-17T18:00:00+01:00",
+          "data": "17/12/2026",
+          "ora": "18:00",
           "canali": [
             {
               "nome": "Sky Sport Max",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-16T20:30",
+              "orario": "2026-12-17T18:00",
               "fonte": "virgilio"
             },
             {
               "nome": "Sky Sport 1",
               "numero": "201",
               "tipo": "diretta",
-              "orario": "2026-12-16T20:30",
+              "orario": "2026-12-17T18:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Coppa Italia: Napoli-Fiorentina",
-          "categoria": "Calcio",
-          "sottocartella": "Coppa Italia",
-          "sport": "Calcio",
-          "competizione": "Coppa Italia",
-          "evento": "Napoli-Fiorentina",
-          "inizio": "2026-12-16T21:00:00+01:00",
-          "data": "16/12/2026",
-          "ora": "21:00",
+          "titolo": "[Basket] Eurolega: Fenerbahce-Maccabi Tel Aviv",
+          "categoria": "Basket",
+          "sottocartella": "Eurolega",
+          "sport": "Basket",
+          "competizione": "Eurolega",
+          "evento": "Fenerbahce-Maccabi Tel Aviv",
+          "inizio": "2026-12-17T18:45:00+01:00",
+          "data": "17/12/2026",
+          "ora": "18:45",
           "canali": [
             {
-              "nome": "Mediaset Infinity",
+              "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-16T21:00",
+              "orario": "2026-12-17T18:45",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] UEFA Champions League: Bayern München vs Barcelona",
+          "titolo": "[Volley] CEV Champions League: Milano-Istanbul",
+          "categoria": "Volley",
+          "sottocartella": "CEV Champions League femminile",
+          "sport": "Pallavolo femminile",
+          "competizione": "CEV Champions League",
+          "evento": "Milano-Istanbul",
+          "inizio": "2026-12-17T20:30:00+01:00",
+          "data": "17/12/2026",
+          "ora": "20:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Arena",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T20:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurolega: Real Madrid-Valencia",
+          "categoria": "Basket",
+          "sottocartella": "Eurolega",
+          "sport": "Basket",
+          "competizione": "Eurolega",
+          "evento": "Real Madrid-Valencia",
+          "inizio": "2026-12-17T20:45:00+01:00",
+          "data": "17/12/2026",
+          "ora": "20:45",
+          "canali": [
+            {
+              "nome": "Sky Sport Mix",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T20:45",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport Basket",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T20:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Conference League: Ajax vs Getafe",
           "categoria": "Calcio",
-          "sottocartella": "UEFA Champions League",
+          "sottocartella": "UEFA Conference League",
           "sport": "Calcio",
-          "competizione": "UEFA Champions League",
-          "evento": "Bayern München vs Barcelona",
-          "inizio": "2026-12-16T21:00:00+01:00",
-          "data": "16/12/2026",
+          "competizione": "UEFA Conference League",
+          "evento": "Ajax vs Getafe",
+          "inizio": "2026-12-17T21:00:00+01:00",
+          "data": "17/12/2026",
           "ora": "21:00",
           "canali": [
             {
-              "nome": "Sky Sport 252",
+              "nome": "Sky Sport 254",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-16T21:00",
+              "orario": "2026-12-17T21:00",
               "fonte": "livesoccer"
             },
             {
               "nome": "SKY Go Italia",
               "numero": "",
               "tipo": "streaming",
-              "orario": "2026-12-16T21:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "TV8",
-              "numero": "8",
-              "tipo": "diretta",
-              "orario": "2026-12-16T21:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "Sky Sport Calcio",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-16T21:00",
+              "orario": "2026-12-17T21:00",
               "fonte": "livesoccer"
             },
             {
               "nome": "NOW TV",
               "numero": "",
               "tipo": "streaming",
-              "orario": "2026-12-16T21:00",
+              "orario": "2026-12-17T21:00",
               "fonte": "livesoccer"
             }
           ],
           "canali_mondo": [
             {
-              "paese": "Afghanistan",
-              "canali": [
-                "Solh Sports 1",
-                "Meraj Sport"
-              ]
-            },
-            {
               "paese": "Albania",
               "canali": [
-                "Tring Sport 2"
+                "SuperSport 4 Digitalb"
               ]
             },
             {
               "paese": "Algeria",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
             },
             {
-              "paese": "Samoa Americane",
-              "canali": [
-                "TVWan Sports 2"
-              ]
-            },
-            {
               "paese": "Andorra",
               "canali": [
-                "Canal+ Foot",
-                "Canal+ Live 2"
+                "Canal+ Live 3"
               ]
             },
             {
               "paese": "Angola",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Anguilla",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Antigua e Barbuda",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Argentina",
               "canali": [
-                "Fox Sports Argentina",
                 "Disney+ Premium Argentina"
               ]
             },
             {
               "paese": "Armenia",
               "canali": [
-                "Fast Sports",
+                "Fast Sports 1",
                 "FAST TV"
               ]
             },
             {
               "paese": "Aruba",
               "canali": [
-                "Rush Sports"
-              ]
-            },
-            {
-              "paese": "Australia",
-              "canali": [
-                "Stan Sport"
+                "Bluu"
               ]
             },
             {
               "paese": "Austria",
               "canali": [
-                "DAZN1 Germany",
-                "Sky Sport Austria 2",
-                "Sky Go Austria"
+                "Sky Sport Austria 1",
+                "Sky Sport Austria 3",
+                "Sky Go Austria",
+                "WOW"
               ]
             },
             {
               "paese": "Azerbaigian",
               "canali": [
-                "CBC Sport Azerbaijan"
+                "TV NET"
               ]
             },
             {
               "paese": "Bahamas",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Bahrain",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
             },
             {
-              "paese": "Bangladesh",
-              "canali": [
-                "Sony LIV",
-                "SONY TEN 2",
-                "SONY TEN 3",
-                "tapmad"
-              ]
-            },
-            {
               "paese": "Barbados",
               "canali": [
-                "Rush Sports"
-              ]
-            },
-            {
-              "paese": "Bielorussia",
-              "canali": [
-                "Okko Спорт"
+                "Bluu"
               ]
             },
             {
               "paese": "Belgio",
               "canali": [
-                "Club RTL",
-                "RTL Play",
-                "VTM 2",
-                "Pickx+ Sports 2",
-                "VTM GO"
+                "Play Sports 4",
+                "Play Sports"
               ]
             },
             {
               "paese": "Belize",
               "canali": [
-                "ESPN Norte"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Benin",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Bermuda",
               "canali": [
-                "Rush Sports"
-              ]
-            },
-            {
-              "paese": "Bhutan",
-              "canali": [
-                "Sony LIV",
-                "tapmad"
+                "Bluu"
               ]
             },
             {
               "paese": "Bolivia",
               "canali": [
-                "ESPN2 Colombia",
                 "Disney+ Premium Chile"
               ]
             },
@@ -330,33 +372,22 @@
               "paese": "Bosnia ed Erzegovina",
               "canali": [
                 "Moja TV",
-                "Arena Sport 1P"
+                "Arena Sport 4",
+                "Arena Cloud"
               ]
             },
             {
               "paese": "Botswana",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
-              ]
-            },
-            {
-              "paese": "Brasile",
-              "canali": [
-                "TNT Brasil",
-                "TNT Go",
-                "Zapping",
-                "Claro TV+",
-                "Max Brazil",
-                "Sky+",
-                "Vivo Play"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Isole Vergini britanniche",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
@@ -369,28 +400,25 @@
             {
               "paese": "Bulgaria",
               "canali": [
-                "bTV Action",
-                "Voyo Sport"
+                "MAX One"
               ]
             },
             {
               "paese": "Burkina Faso",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Burundi",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
@@ -403,188 +431,157 @@
             {
               "paese": "Camerun",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Canada",
               "canali": [
-                "DAZN Canada"
+                "DAZN Canada",
+                "fuboTV Canada"
               ]
             },
             {
               "paese": "Capo Verde",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Isole Cayman",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Repubblica Centrafricana",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Ciad",
               "canali": [
-                "SuperSport MaXimo 2",
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
                 "TOD",
-                "New World Sport App"
+                "New World Sport2"
               ]
             },
             {
               "paese": "Cile",
               "canali": [
-                "ESPN Premium Chile",
                 "Disney+ Premium Chile"
-              ]
-            },
-            {
-              "paese": "Cina",
-              "canali": [
-                "QQ Sports Live",
-                "iQiyi"
               ]
             },
             {
               "paese": "Taipei cinese",
               "canali": [
-                "ELTA Sports 1"
+                "eltaott.tv"
               ]
             },
             {
               "paese": "Colombia",
               "canali": [
-                "ESPN2 Colombia",
                 "Disney+ Premium Sur"
               ]
             },
             {
               "paese": "Comore",
               "canali": [
-                "SuperSport MaXimo 2",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Repubblica Democratica del Congo",
               "canali": [
-                "SuperSport MaXimo 2",
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "SuperSport Premier League ROA",
-                "New World Sport App",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Costa Rica",
               "canali": [
-                "ESPN Norte",
-                "Disney+ Premium Norte"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Croazia",
               "canali": [
-                "Arena Sport 2 Croatia",
+                "Arena Sport 4 Croatia",
                 "MAXtv To Go"
               ]
             },
             {
-              "paese": "Cipro",
+              "paese": "Cuba",
               "canali": [
-                "Cytavision on the Go",
-                "Cytavision Sports 3"
-              ]
-            },
-            {
-              "paese": "Repubblica Ceca",
-              "canali": [
-                "Nova Sport 4 CZ",
-                "OnePlay"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Costa d'Avorio",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "RTI La 3",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Danimarca",
               "canali": [
-                "TV3+ HD",
-                "Viaplay Denmark"
+                "Disney+ Nordic"
               ]
             },
             {
               "paese": "Gibuti",
               "canali": [
-                "SuperSport MaXimo 2",
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
                 "TOD"
               ]
             },
             {
               "paese": "Dominica",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Repubblica Dominicana",
               "canali": [
-                "ESPN Norte",
-                "Disney+ Premium Norte"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Ecuador",
               "canali": [
-                "ESPN2 Colombia",
                 "Disney+ Premium Sur"
               ]
             },
             {
               "paese": "Egitto",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -592,25 +589,23 @@
             {
               "paese": "El Salvador",
               "canali": [
-                "ESPN Norte",
-                "Disney+ Premium Norte"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Guinea Equatoriale",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Eritrea",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
@@ -622,171 +617,115 @@
             {
               "paese": "Etiopia",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
-              ]
-            },
-            {
-              "paese": "Isole Faroe",
-              "canali": [
-                "TV3+ HD"
-              ]
-            },
-            {
-              "paese": "Figi",
-              "canali": [
-                "TVWan Sports 2"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Finlandia",
               "canali": [
-                "MTV Urheilu 1",
-                "MTV Katsomo"
+                "Elisa Viihde Viaplay",
+                "Viaplay 1 Urheilu"
               ]
             },
             {
               "paese": "Francia",
               "canali": [
-                "Canal+ Foot",
                 "myCANAL",
-                "Canal+ Live 2"
+                "Canal+ Live 3"
               ]
             },
             {
               "paese": "Gabon",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Gambia",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Georgia",
               "canali": [
-                "Silk Sport HD 1",
-                "Silk Universal"
-              ]
-            },
-            {
-              "paese": "Germania",
-              "canali": [
-                "DAZN Deutschland",
-                "DAZN1 Germany"
+                "Setanta Sports 2 Georgia"
               ]
             },
             {
               "paese": "Ghana",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Gran Bretagna",
               "canali": [
-                "TNT Sports 4",
-                "TNT Sports 5",
-                "discovery+",
-                "discovery+ App"
+                "TNT Sports 3",
+                "HBO Max"
               ]
             },
             {
               "paese": "Grecia",
               "canali": [
-                "MEGA Channel",
-                "MagentaSport 2",
-                "MagentaSport 4"
+                "MagentaSport 3"
               ]
             },
             {
               "paese": "Grenada",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Guatemala",
               "canali": [
-                "ESPN Norte",
-                "Disney+ Premium Norte"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Guinea",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Guinea-Bissau",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
-              ]
-            },
-            {
-              "paese": "Haiti",
-              "canali": [
-                "Canal+ AYiTi Sport 1"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Honduras",
               "canali": [
-                "ESPN Norte",
-                "Disney+ Premium Norte"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Hong Kong",
               "canali": [
-                "beIN Sports Connect Hong Kong",
                 "beIN Sports 3 Hong Kong"
-              ]
-            },
-            {
-              "paese": "Ungheria",
-              "canali": [
-                "Sport 1 Hungary",
-                "RTL+"
               ]
             },
             {
               "paese": "Islanda",
               "canali": [
-                "Viaplay Iceland",
-                "SÝN Sport Viaplay"
-              ]
-            },
-            {
-              "paese": "India",
-              "canali": [
-                "Sony LIV",
-                "SONY TEN 2",
-                "SONY TEN 3",
-                "JioTV"
+                "Viaplay Iceland"
               ]
             },
             {
@@ -798,27 +737,16 @@
               ]
             },
             {
-              "paese": "Internazionale",
-              "canali": [
-                "Sport 24"
-              ]
-            },
-            {
               "paese": "Iran",
               "canali": [
-                "Shabake 3",
-                "beIN Sports HD 1",
-                "beIN Sports English",
-                "beIN SPORTS CONNECT",
-                "AIO Sport",
-                "Persiana Sports"
+                "beIN Sports HD 4",
+                "beIN SPORTS CONNECT"
               ]
             },
             {
               "paese": "Iraq",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -826,85 +754,51 @@
             {
               "paese": "Irlanda",
               "canali": [
-                "TNT Sports 4",
-                "TNT Sports 5",
-                "discovery+",
-                "Virgin Media Two",
-                "discovery+ App"
+                "TNT Sports 3",
+                "HBO Max"
               ]
             },
             {
               "paese": "Israele",
               "canali": [
-                "5Sport"
+                "Sport 2"
               ]
             },
             {
               "paese": "Italia",
               "canali": [
-                "Sky Sport 252",
+                "Sky Sport 254",
                 "SKY Go Italia",
-                "TV8",
-                "Sky Sport Calcio",
                 "NOW TV"
               ]
             },
             {
               "paese": "Giamaica",
               "canali": [
-                "Rush Sports"
-              ]
-            },
-            {
-              "paese": "Giappone",
-              "canali": [
-                "WOWOW Prime",
-                "WOWOW"
+                "Bluu"
               ]
             },
             {
               "paese": "Giordania",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
             },
             {
-              "paese": "Kazakistan",
-              "canali": [
-                "Qazsport",
-                "qazsporttv.kz"
-              ]
-            },
-            {
               "paese": "Kenya",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
-              ]
-            },
-            {
-              "paese": "Corea del Sud",
-              "canali": [
-                "SPOTV Prime"
-              ]
-            },
-            {
-              "paese": "Kosovo",
-              "canali": [
-                "Tring Sport 2",
-                "ArtMotion",
-                "Arena 1 Premium"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "GOtv"
               ]
             },
             {
               "paese": "Kuwait",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -925,8 +819,7 @@
             {
               "paese": "Libano",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -934,24 +827,23 @@
             {
               "paese": "Lesotho",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Liberia",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Libia",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -959,9 +851,8 @@
             {
               "paese": "Liechtenstein",
               "canali": [
-                "DAZN Deutschland",
                 "Blue Sport",
-                "Blue Sport 4 Live"
+                "Blue Sport 1 Live"
               ]
             },
             {
@@ -971,41 +862,28 @@
               ]
             },
             {
-              "paese": "Lussemburgo",
-              "canali": [
-                "RTL 2",
-                "Pickx+ Sports 2"
-              ]
-            },
-            {
-              "paese": "Macao",
-              "canali": [
-                "TDM Desporto",
-                "iQiyi"
-              ]
-            },
-            {
               "paese": "Macedonia",
               "canali": [
-                "Arena 1 Premium"
+                "Arena Sport 3 Serbia",
+                "MaxTV Go",
+                "Arena Cloud"
               ]
             },
             {
               "paese": "Madagascar",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Malawi",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
@@ -1017,97 +895,72 @@
               ]
             },
             {
-              "paese": "Maldive",
-              "canali": [
-                "Sony LIV",
-                "SONY TEN 2",
-                "SONY TEN 3"
-              ]
-            },
-            {
               "paese": "Mali",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Malta",
               "canali": [
                 "GO TV Anywhere",
-                "TSN3 Malta",
-                "TVMSport+"
+                "TSN3 Malta"
               ]
             },
             {
               "paese": "Mauritania",
               "canali": [
-                "SuperSport MaXimo 2",
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
                 "TOD",
-                "New World Sport App"
+                "New World Sport2"
               ]
             },
             {
               "paese": "Mauritius",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Mayotte",
               "canali": [
-                "SuperSport MaXimo 2",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Messico",
               "canali": [
-                "Caliente TV"
-              ]
-            },
-            {
-              "paese": "Moldavia",
-              "canali": [
-                "Okko Спорт"
-              ]
-            },
-            {
-              "paese": "Mongolia",
-              "canali": [
-                "Premier Sports 2"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Montenegro",
               "canali": [
-                "Arena 1 Premium"
+                "Arena Sport 3 Serbia",
+                "Arena Cloud"
               ]
             },
             {
               "paese": "Montserrat",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Marocco",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -1115,38 +968,24 @@
             {
               "paese": "Mozambico",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
-              ]
-            },
-            {
-              "paese": "Birmania",
-              "canali": [
-                "Canal+ Myanmar"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Namibia",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
-              ]
-            },
-            {
-              "paese": "Nepal",
-              "canali": [
-                "Sony LIV",
-                "SONY TEN 2",
-                "SONY TEN 3",
-                "tapmad"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Paesi Bassi",
               "canali": [
-                "Ziggo Sport 2"
+                "Ziggo Go",
+                "Ziggo Sport"
               ]
             },
             {
@@ -1158,57 +997,44 @@
             {
               "paese": "Nicaragua",
               "canali": [
-                "ESPN Norte",
-                "Disney+ Premium Norte"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Niger",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Nigeria",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League Nigeria"
+                "SuperSport Laliga Nigeria",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Norvegia",
               "canali": [
+                "Viaplay Norway",
                 "TV 2 Play"
               ]
             },
             {
               "paese": "Oman",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
             },
             {
-              "paese": "Pakistan",
-              "canali": [
-                "Sony LIV",
-                "SONY TEN 2",
-                "SONY TEN 3",
-                "tapmad"
-              ]
-            },
-            {
               "paese": "Palestina",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -1216,34 +1042,33 @@
             {
               "paese": "Panama",
               "canali": [
-                "ESPN Norte",
-                "Disney+ Premium Norte"
+                "Claro Sports"
               ]
             },
             {
               "paese": "Paraguay",
               "canali": [
-                "ESPN2 Colombia",
                 "Disney+ Premium Argentina"
               ]
             },
             {
               "paese": "Perù",
               "canali": [
-                "ESPN2 Colombia",
                 "Disney+ Premium Chile"
               ]
             },
             {
               "paese": "Filippine",
               "canali": [
+                "beIN Sports 3 Philippines",
                 "beIN Sports Connect Philippines"
               ]
             },
             {
               "paese": "Polonia",
               "canali": [
-                "Canal+ Extra 1"
+                "Polsat Box Go",
+                "Polsat Sport Extra"
               ]
             },
             {
@@ -1256,15 +1081,13 @@
             {
               "paese": "Porto Rico",
               "canali": [
-                "UniMás",
                 "ViX"
               ]
             },
             {
               "paese": "Qatar",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -1272,68 +1095,59 @@
             {
               "paese": "Reunion",
               "canali": [
-                "SuperSport MaXimo 2",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Romania",
               "canali": [
-                "Digi Sport 1 Romania",
                 "Digi Online",
-                "Prima Sport 1",
+                "Digi Sport 4 Romania",
                 "Orange TV Go",
+                "Prima Sport 4",
                 "Prima Play"
-              ]
-            },
-            {
-              "paese": "Russia",
-              "canali": [
-                "Okko Спорт"
               ]
             },
             {
               "paese": "Ruanda",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Saint Helena",
               "canali": [
-                "SuperSport MaXimo 2",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Saint Kitts e Nevis",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
-              "paese": "Samoa",
+              "paese": "Santa Lucia",
               "canali": [
-                "TVWan Sports 2"
+                "Bluu"
               ]
             },
             {
               "paese": "San Marino",
               "canali": [
-                "Sky Sport 252",
+                "Sky Sport 254",
                 "SKY Go Italia",
-                "TV8",
-                "Sky Sport Calcio",
                 "NOW TV"
               ]
             },
             {
               "paese": "Arabia Saudita",
               "canali": [
-                "beIN Sports HD 1",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -1341,83 +1155,79 @@
             {
               "paese": "Senegal",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Serbia",
               "canali": [
-                "RTS 1",
-                "Arena 1 Premium"
+                "Arena Sport 3 Serbia",
+                "Arena Cloud"
               ]
             },
             {
               "paese": "Seychelles",
               "canali": [
-                "SuperSport MaXimo 2",
+                "Bluu",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App",
-                "Rush Sports"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Sierra Leone",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Singapore",
               "canali": [
                 "StarHub TV+",
-                "beIN Sports Connect Singapore",
                 "beIN Sports 3 Singapore"
               ]
             },
             {
               "paese": "Slovacchia",
               "canali": [
-                "Voyo"
+                "JOJ Sport",
+                "JOJ play"
               ]
             },
             {
               "paese": "Slovenia",
               "canali": [
-                "SportKlub 1 Slovenia"
+                "SportKlub 5 Slovenia"
               ]
             },
             {
               "paese": "Somalia",
               "canali": [
-                "SuperSport MaXimo 2",
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
-                "SuperSport Premier League ROA",
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
                 "TOD"
               ]
             },
             {
               "paese": "Sudafrica",
               "canali": [
-                "SuperSport MaXimo 2",
-                "SuperSport Variety 3",
-                "DStv App"
+                "SuperSport Laliga",
+                "DStv App",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Sud Sudan",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "DStv Now",
                 "TOD"
@@ -1427,66 +1237,59 @@
               "paese": "Spagna",
               "canali": [
                 "Movistar+",
-                "Movistar Liga de Campeones 2",
-                "Movistar Plus+"
+                "Movistar Liga de Campeones 3",
+                "Movistar Liga de Campeones",
+                "Vamos 2"
               ]
             },
             {
-              "paese": "Sri Lanka",
+              "paese": "St. Vincent / Grenadines",
               "canali": [
-                "Sony LIV",
-                "SONY TEN 2",
-                "SONY TEN 3",
-                "tapmad"
+                "Bluu"
               ]
             },
             {
               "paese": "Sudan",
               "canali": [
-                "SuperSport MaXimo 2",
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "DStv Now",
-                "SuperSport Premier League ROA",
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
                 "TOD"
               ]
             },
             {
               "paese": "Suriname",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Swaziland",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Svezia",
               "canali": [
-                "Viaplay Sweden"
+                "Disney+ Nordic"
               ]
             },
             {
               "paese": "Svizzera",
               "canali": [
                 "Blue Sport",
-                "Blue Sport 4 Live",
-                "Canal+ Foot",
-                "Sunrise TV"
+                "Blue Sport 1 Live"
               ]
             },
             {
               "paese": "Siria",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -1494,22 +1297,16 @@
             {
               "paese": "São Tomé and Príncipe",
               "canali": [
-                "SuperSport MaXimo 2",
-                "SuperSport Premier League ROA"
-              ]
-            },
-            {
-              "paese": "Tajikistan",
-              "canali": [
-                "Varzish Sport"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Tanzania",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
@@ -1522,65 +1319,51 @@
             {
               "paese": "Togo",
               "canali": [
-                "SuperSport MaXimo 2",
-                "Canal+ Sport 2 Afrique",
                 "DStv Now",
-                "SuperSport Premier League ROA",
-                "New World Sport App"
-              ]
-            },
-            {
-              "paese": "Tonga",
-              "canali": [
-                "TVWan Sports 2"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga",
+                "New World Sport2"
               ]
             },
             {
               "paese": "Trinidad e Tobago",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Tunisia",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
             },
             {
-              "paese": "Turchia",
-              "canali": [
-                "tabii"
-              ]
-            },
-            {
               "paese": "Turks e Caicos",
               "canali": [
-                "Rush Sports"
+                "Bluu"
               ]
             },
             {
               "paese": "Uganda",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Ucraina",
               "canali": [
+                "Megogo",
                 "MEGOGO Football 1"
               ]
             },
             {
               "paese": "Emirati Arabi Uniti",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -1588,7 +1371,6 @@
             {
               "paese": "Uruguay",
               "canali": [
-                "ESPN2 Colombia",
                 "Disney+ Premium Argentina"
               ]
             },
@@ -1596,41 +1378,20 @@
               "paese": "USA",
               "canali": [
                 "Paramount+",
-                "fuboTV",
-                "TUDN USA",
-                "UniMás",
-                "TUDN.com",
-                "Univision NOW",
-                "TUDN App",
-                "ViX",
-                "SiriusXM FC"
-              ]
-            },
-            {
-              "paese": "Vanuatu",
-              "canali": [
-                "TVWan Sports 2"
+                "ViX"
               ]
             },
             {
               "paese": "Venezuela",
               "canali": [
-                "ESPN2 Colombia",
                 "Disney+ Premium Sur",
                 "inter"
               ]
             },
             {
-              "paese": "Vietnam",
-              "canali": [
-                "TV 360"
-              ]
-            },
-            {
               "paese": "Yemen",
               "canali": [
-                "beIN Sports HD 1",
-                "beIN Sports English",
+                "beIN Sports HD 4",
                 "beIN SPORTS CONNECT",
                 "TOD"
               ]
@@ -1638,26 +1399,890 @@
             {
               "paese": "Zambia",
               "canali": [
-                "SuperSport MaXimo 2",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             },
             {
               "paese": "Zimbabwe",
               "canali": [
-                "SuperSport MaXimo 2",
                 "DStv Now",
-                "SuperSport Premier League ROA"
+                "SuperSport Laliga ROA",
+                "SuperSport GOtv LaLiga"
               ]
             }
           ],
           "fonte": "LiveSoccerTV"
+        },
+        {
+          "titolo": "[Calcio] UEFA Conference League: Atalanta-Mjallby",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Conference League",
+          "sport": "Calcio",
+          "competizione": "UEFA Conference League",
+          "evento": "Atalanta-Mjallby",
+          "inizio": "2026-12-17T21:00:00+01:00",
+          "data": "17/12/2026",
+          "ora": "21:00",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-12-17T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport 252",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T21:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "SKY Go Italia",
+              "numero": "",
+              "tipo": "streaming",
+              "orario": "2026-12-17T21:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "Sky Sport Uno",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T21:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "NOW TV",
+              "numero": "",
+              "tipo": "streaming",
+              "orario": "2026-12-17T21:00",
+              "fonte": "livesoccer"
+            }
+          ],
+          "fonte": "Virgilio Sport",
+          "canali_mondo": [
+            {
+              "paese": "Algeria",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Andorra",
+              "canali": [
+                "Canal+ Live 4"
+              ]
+            },
+            {
+              "paese": "Anguilla",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Antigua e Barbuda",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Argentina",
+              "canali": [
+                "Disney+ Premium Argentina"
+              ]
+            },
+            {
+              "paese": "Armenia",
+              "canali": [
+                "Fast Sports 2",
+                "FAST TV"
+              ]
+            },
+            {
+              "paese": "Aruba",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Austria",
+              "canali": [
+                "Sky Sport Austria 1",
+                "Sky Sport Austria 4",
+                "Sky Go Austria",
+                "WOW"
+              ]
+            },
+            {
+              "paese": "Bahamas",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Bahrain",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Barbados",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Belgio",
+              "canali": [
+                "VOOsport World 2"
+              ]
+            },
+            {
+              "paese": "Benin",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Bermuda",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Bolivia",
+              "canali": [
+                "Disney+ Premium Chile"
+              ]
+            },
+            {
+              "paese": "Bosnia ed Erzegovina",
+              "canali": [
+                "Moja TV",
+                "Arena Sport 3",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Isole Vergini britanniche",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Brunei",
+              "canali": [
+                "beIN SPORTS MAX Thailand"
+              ]
+            },
+            {
+              "paese": "Bulgaria",
+              "canali": [
+                "Voyo Sport"
+              ]
+            },
+            {
+              "paese": "Burkina Faso",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Burundi",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Cambogia",
+              "canali": [
+                "beIN SPORTS MAX Thailand"
+              ]
+            },
+            {
+              "paese": "Camerun",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Canada",
+              "canali": [
+                "DAZN Canada",
+                "fuboTV Canada"
+              ]
+            },
+            {
+              "paese": "Isole Cayman",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Repubblica Centrafricana",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Ciad",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD",
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Cile",
+              "canali": [
+                "Disney+ Premium Chile"
+              ]
+            },
+            {
+              "paese": "Taipei cinese",
+              "canali": [
+                "eltaott.tv"
+              ]
+            },
+            {
+              "paese": "Colombia",
+              "canali": [
+                "Disney+ Premium Sur"
+              ]
+            },
+            {
+              "paese": "Repubblica Democratica del Congo",
+              "canali": [
+                "New World Sport4",
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Croazia",
+              "canali": [
+                "MAXtv To Go",
+                "Arena Sport 7 Croatia"
+              ]
+            },
+            {
+              "paese": "Cipro",
+              "canali": [
+                "Cytavision on the Go",
+                "Cytavision Sports 6"
+              ]
+            },
+            {
+              "paese": "Repubblica Ceca",
+              "canali": [
+                "Sport 1 CZ",
+                "OnePlay"
+              ]
+            },
+            {
+              "paese": "Costa d'Avorio",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Danimarca",
+              "canali": [
+                "Disney+ Nordic"
+              ]
+            },
+            {
+              "paese": "Gibuti",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Dominica",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Ecuador",
+              "canali": [
+                "Disney+ Premium Sur"
+              ]
+            },
+            {
+              "paese": "Egitto",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Estonia",
+              "canali": [
+                "Go3 Extra Sports Estonia"
+              ]
+            },
+            {
+              "paese": "Finlandia",
+              "canali": [
+                "Elisa Viihde Viaplay"
+              ]
+            },
+            {
+              "paese": "Francia",
+              "canali": [
+                "myCANAL",
+                "Canal+ Live 4"
+              ]
+            },
+            {
+              "paese": "Gabon",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Gran Bretagna",
+              "canali": [
+                "HBO Max"
+              ]
+            },
+            {
+              "paese": "Grecia",
+              "canali": [
+                "MagentaSport 4"
+              ]
+            },
+            {
+              "paese": "Grenada",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Guinea",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Guinea-Bissau",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Hong Kong",
+              "canali": [
+                "beIN SPORTS MAX Hong Kong"
+              ]
+            },
+            {
+              "paese": "Islanda",
+              "canali": [
+                "Viaplay Iceland"
+              ]
+            },
+            {
+              "paese": "Indonesia",
+              "canali": [
+                "beIN Sports Connect Indonesia",
+                "Vidio",
+                "beIN SPORTS MAX Indonesia"
+              ]
+            },
+            {
+              "paese": "Iran",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT"
+              ]
+            },
+            {
+              "paese": "Iraq",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Irlanda",
+              "canali": [
+                "HBO Max"
+              ]
+            },
+            {
+              "paese": "Italia",
+              "canali": [
+                "Sky Sport 252",
+                "SKY Go Italia",
+                "Sky Sport Uno",
+                "NOW TV"
+              ]
+            },
+            {
+              "paese": "Giamaica",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Giordania",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Kuwait",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Laos",
+              "canali": [
+                "beIN SPORTS MAX Thailand"
+              ]
+            },
+            {
+              "paese": "Lettonia",
+              "canali": [
+                "Go3 Extra Sports Latvia"
+              ]
+            },
+            {
+              "paese": "Libano",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Libia",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Liechtenstein",
+              "canali": [
+                "Blue Sport",
+                "Blue Sport 4 Live"
+              ]
+            },
+            {
+              "paese": "Lituania",
+              "canali": [
+                "Go3 Extra Sports Lithuania"
+              ]
+            },
+            {
+              "paese": "Macedonia",
+              "canali": [
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Madagascar",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Malesia",
+              "canali": [
+                "beIN Sports Connect Malaysia",
+                "beIN SPORTS MAX Malaysia"
+              ]
+            },
+            {
+              "paese": "Mali",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Malta",
+              "canali": [
+                "GO TV Anywhere",
+                "TSN5 Malta"
+              ]
+            },
+            {
+              "paese": "Mauritania",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD",
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Mauritius",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Montenegro",
+              "canali": [
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Montserrat",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Marocco",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Paesi Bassi",
+              "canali": [
+                "Ziggo Go",
+                "Ziggo Sport 3"
+              ]
+            },
+            {
+              "paese": "Nuova Zelanda",
+              "canali": [
+                "DAZN New Zealand"
+              ]
+            },
+            {
+              "paese": "Norvegia",
+              "canali": [
+                "Viaplay Norway",
+                "TV 2 Play"
+              ]
+            },
+            {
+              "paese": "Oman",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Palestina",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Paraguay",
+              "canali": [
+                "Disney+ Premium Argentina"
+              ]
+            },
+            {
+              "paese": "Perù",
+              "canali": [
+                "Disney+ Premium Chile"
+              ]
+            },
+            {
+              "paese": "Filippine",
+              "canali": [
+                "beIN SPORTS MAX Philippines"
+              ]
+            },
+            {
+              "paese": "Polonia",
+              "canali": [
+                "Polsat Box Go",
+                "Polsat Sport Premium 1"
+              ]
+            },
+            {
+              "paese": "Portogallo",
+              "canali": [
+                "DAZN3 Portugal",
+                "DAZN Portugal"
+              ]
+            },
+            {
+              "paese": "Porto Rico",
+              "canali": [
+                "ViX"
+              ]
+            },
+            {
+              "paese": "Qatar",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Ruanda",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Saint Kitts e Nevis",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Santa Lucia",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "San Marino",
+              "canali": [
+                "Sky Sport 252",
+                "SKY Go Italia",
+                "Sky Sport Uno",
+                "NOW TV"
+              ]
+            },
+            {
+              "paese": "Arabia Saudita",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Senegal",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Serbia",
+              "canali": [
+                "Arena Sport 6 Serbia",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Seychelles",
+              "canali": [
+                "Bluu",
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Singapore",
+              "canali": [
+                "beIN SPORTS MAX Singapore"
+              ]
+            },
+            {
+              "paese": "Slovacchia",
+              "canali": [
+                "Sport 1 SK"
+              ]
+            },
+            {
+              "paese": "Somalia",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Sud Sudan",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Spagna",
+              "canali": [
+                "Movistar+",
+                "Movistar Liga de Campeones 3",
+                "Movistar Liga de Campeones 4"
+              ]
+            },
+            {
+              "paese": "St. Vincent / Grenadines",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Sudan",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Suriname",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Svezia",
+              "canali": [
+                "Disney+ Nordic"
+              ]
+            },
+            {
+              "paese": "Svizzera",
+              "canali": [
+                "Blue Sport",
+                "Blue Sport 4 Live"
+              ]
+            },
+            {
+              "paese": "Siria",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Thailandia",
+              "canali": [
+                "beIN SPORTS MAX Thailand"
+              ]
+            },
+            {
+              "paese": "Togo",
+              "canali": [
+                "New World Sport4"
+              ]
+            },
+            {
+              "paese": "Trinidad e Tobago",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Tunisia",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Turks e Caicos",
+              "canali": [
+                "Bluu"
+              ]
+            },
+            {
+              "paese": "Ucraina",
+              "canali": [
+                "Megogo",
+                "MEGOGO Football 6"
+              ]
+            },
+            {
+              "paese": "Emirati Arabi Uniti",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            },
+            {
+              "paese": "Uruguay",
+              "canali": [
+                "Disney+ Premium Argentina"
+              ]
+            },
+            {
+              "paese": "USA",
+              "canali": [
+                "Paramount+",
+                "ViX"
+              ]
+            },
+            {
+              "paese": "Venezuela",
+              "canali": [
+                "Disney+ Premium Sur"
+              ]
+            },
+            {
+              "paese": "Yemen",
+              "canali": [
+                "beIN Sports HD 5",
+                "beIN SPORTS CONNECT",
+                "TOD"
+              ]
+            }
+          ]
+        },
+        {
+          "titolo": "[Calcio] UEFA Conference League: Panathinaikos-Brighton",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Conference League",
+          "sport": "Calcio",
+          "competizione": "UEFA Conference League",
+          "evento": "Panathinaikos-Brighton",
+          "inizio": "2026-12-17T21:00:00+01:00",
+          "data": "17/12/2026",
+          "ora": "21:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-17T21:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
         }
       ]
     },
     {
       "nome": "Calcio",
-      "totale": 58,
+      "totale": 56,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -7994,1563 +8619,6 @@
           ]
         },
         {
-          "nome": "UEFA Champions League",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "UEFA Champions League: Bayern München vs Barcelona",
-              "categoria": "Calcio",
-              "sottocartella": "UEFA Champions League",
-              "sport": "Calcio",
-              "competizione": "UEFA Champions League",
-              "evento": "Bayern München vs Barcelona",
-              "inizio": "2026-12-16T21:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport 252",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T21:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "SKY Go Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-16T21:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "TV8",
-                  "numero": "8",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T21:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "Sky Sport Calcio",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T21:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "NOW TV",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-16T21:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Afghanistan",
-                  "canali": [
-                    "Solh Sports 1",
-                    "Meraj Sport"
-                  ]
-                },
-                {
-                  "paese": "Albania",
-                  "canali": [
-                    "Tring Sport 2"
-                  ]
-                },
-                {
-                  "paese": "Algeria",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Samoa Americane",
-                  "canali": [
-                    "TVWan Sports 2"
-                  ]
-                },
-                {
-                  "paese": "Andorra",
-                  "canali": [
-                    "Canal+ Foot",
-                    "Canal+ Live 2"
-                  ]
-                },
-                {
-                  "paese": "Angola",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Anguilla",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Antigua e Barbuda",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Argentina",
-                  "canali": [
-                    "Fox Sports Argentina",
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "Armenia",
-                  "canali": [
-                    "Fast Sports",
-                    "FAST TV"
-                  ]
-                },
-                {
-                  "paese": "Aruba",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Australia",
-                  "canali": [
-                    "Stan Sport"
-                  ]
-                },
-                {
-                  "paese": "Austria",
-                  "canali": [
-                    "DAZN1 Germany",
-                    "Sky Sport Austria 2",
-                    "Sky Go Austria"
-                  ]
-                },
-                {
-                  "paese": "Azerbaigian",
-                  "canali": [
-                    "CBC Sport Azerbaijan"
-                  ]
-                },
-                {
-                  "paese": "Bahamas",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Bahrain",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Bangladesh",
-                  "canali": [
-                    "Sony LIV",
-                    "SONY TEN 2",
-                    "SONY TEN 3",
-                    "tapmad"
-                  ]
-                },
-                {
-                  "paese": "Barbados",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Okko Спорт"
-                  ]
-                },
-                {
-                  "paese": "Belgio",
-                  "canali": [
-                    "Club RTL",
-                    "RTL Play",
-                    "VTM 2",
-                    "Pickx+ Sports 2",
-                    "VTM GO"
-                  ]
-                },
-                {
-                  "paese": "Belize",
-                  "canali": [
-                    "ESPN Norte"
-                  ]
-                },
-                {
-                  "paese": "Benin",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Bermuda",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Bhutan",
-                  "canali": [
-                    "Sony LIV",
-                    "tapmad"
-                  ]
-                },
-                {
-                  "paese": "Bolivia",
-                  "canali": [
-                    "ESPN2 Colombia",
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 1P"
-                  ]
-                },
-                {
-                  "paese": "Botswana",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Brasile",
-                  "canali": [
-                    "TNT Brasil",
-                    "TNT Go",
-                    "Zapping",
-                    "Claro TV+",
-                    "Max Brazil",
-                    "Sky+",
-                    "Vivo Play"
-                  ]
-                },
-                {
-                  "paese": "Isole Vergini britanniche",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Brunei",
-                  "canali": [
-                    "beIN Sports 3 Thailand",
-                    "beIN Sports Connect"
-                  ]
-                },
-                {
-                  "paese": "Bulgaria",
-                  "canali": [
-                    "bTV Action",
-                    "Voyo Sport"
-                  ]
-                },
-                {
-                  "paese": "Burkina Faso",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Burundi",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Cambogia",
-                  "canali": [
-                    "beIN Sports 3 Thailand",
-                    "beIN Sports Connect"
-                  ]
-                },
-                {
-                  "paese": "Camerun",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Canada",
-                  "canali": [
-                    "DAZN Canada"
-                  ]
-                },
-                {
-                  "paese": "Capo Verde",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Isole Cayman",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Repubblica Centrafricana",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Ciad",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "TOD",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Cile",
-                  "canali": [
-                    "ESPN Premium Chile",
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Cina",
-                  "canali": [
-                    "QQ Sports Live",
-                    "iQiyi"
-                  ]
-                },
-                {
-                  "paese": "Taipei cinese",
-                  "canali": [
-                    "ELTA Sports 1"
-                  ]
-                },
-                {
-                  "paese": "Colombia",
-                  "canali": [
-                    "ESPN2 Colombia",
-                    "Disney+ Premium Sur"
-                  ]
-                },
-                {
-                  "paese": "Comore",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Repubblica Democratica del Congo",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Costa Rica",
-                  "canali": [
-                    "ESPN Norte",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Croazia",
-                  "canali": [
-                    "Arena Sport 2 Croatia",
-                    "MAXtv To Go"
-                  ]
-                },
-                {
-                  "paese": "Cipro",
-                  "canali": [
-                    "Cytavision on the Go",
-                    "Cytavision Sports 3"
-                  ]
-                },
-                {
-                  "paese": "Repubblica Ceca",
-                  "canali": [
-                    "Nova Sport 4 CZ",
-                    "OnePlay"
-                  ]
-                },
-                {
-                  "paese": "Costa d'Avorio",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "RTI La 3",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Danimarca",
-                  "canali": [
-                    "TV3+ HD",
-                    "Viaplay Denmark"
-                  ]
-                },
-                {
-                  "paese": "Gibuti",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Dominica",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Repubblica Dominicana",
-                  "canali": [
-                    "ESPN Norte",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Ecuador",
-                  "canali": [
-                    "ESPN2 Colombia",
-                    "Disney+ Premium Sur"
-                  ]
-                },
-                {
-                  "paese": "Egitto",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "El Salvador",
-                  "canali": [
-                    "ESPN Norte",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Guinea Equatoriale",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Eritrea",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Estonia",
-                  "canali": [
-                    "Go3 Extra Sports Estonia"
-                  ]
-                },
-                {
-                  "paese": "Etiopia",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Isole Faroe",
-                  "canali": [
-                    "TV3+ HD"
-                  ]
-                },
-                {
-                  "paese": "Figi",
-                  "canali": [
-                    "TVWan Sports 2"
-                  ]
-                },
-                {
-                  "paese": "Finlandia",
-                  "canali": [
-                    "MTV Urheilu 1",
-                    "MTV Katsomo"
-                  ]
-                },
-                {
-                  "paese": "Francia",
-                  "canali": [
-                    "Canal+ Foot",
-                    "myCANAL",
-                    "Canal+ Live 2"
-                  ]
-                },
-                {
-                  "paese": "Gabon",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Gambia",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Georgia",
-                  "canali": [
-                    "Silk Sport HD 1",
-                    "Silk Universal"
-                  ]
-                },
-                {
-                  "paese": "Germania",
-                  "canali": [
-                    "DAZN Deutschland",
-                    "DAZN1 Germany"
-                  ]
-                },
-                {
-                  "paese": "Ghana",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "TNT Sports 4",
-                    "TNT Sports 5",
-                    "discovery+",
-                    "discovery+ App"
-                  ]
-                },
-                {
-                  "paese": "Grecia",
-                  "canali": [
-                    "MEGA Channel",
-                    "MagentaSport 2",
-                    "MagentaSport 4"
-                  ]
-                },
-                {
-                  "paese": "Grenada",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Guatemala",
-                  "canali": [
-                    "ESPN Norte",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Guinea",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Guinea-Bissau",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Haiti",
-                  "canali": [
-                    "Canal+ AYiTi Sport 1"
-                  ]
-                },
-                {
-                  "paese": "Honduras",
-                  "canali": [
-                    "ESPN Norte",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Hong Kong",
-                  "canali": [
-                    "beIN Sports Connect Hong Kong",
-                    "beIN Sports 3 Hong Kong"
-                  ]
-                },
-                {
-                  "paese": "Ungheria",
-                  "canali": [
-                    "Sport 1 Hungary",
-                    "RTL+"
-                  ]
-                },
-                {
-                  "paese": "Islanda",
-                  "canali": [
-                    "Viaplay Iceland",
-                    "SÝN Sport Viaplay"
-                  ]
-                },
-                {
-                  "paese": "India",
-                  "canali": [
-                    "Sony LIV",
-                    "SONY TEN 2",
-                    "SONY TEN 3",
-                    "JioTV"
-                  ]
-                },
-                {
-                  "paese": "Indonesia",
-                  "canali": [
-                    "beIN Sports 3 Indonesia",
-                    "beIN Sports Connect Indonesia",
-                    "Vidio"
-                  ]
-                },
-                {
-                  "paese": "Internazionale",
-                  "canali": [
-                    "Sport 24"
-                  ]
-                },
-                {
-                  "paese": "Iran",
-                  "canali": [
-                    "Shabake 3",
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "AIO Sport",
-                    "Persiana Sports"
-                  ]
-                },
-                {
-                  "paese": "Iraq",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "TNT Sports 4",
-                    "TNT Sports 5",
-                    "discovery+",
-                    "Virgin Media Two",
-                    "discovery+ App"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Sport"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "Sky Sport 252",
-                    "SKY Go Italia",
-                    "TV8",
-                    "Sky Sport Calcio",
-                    "NOW TV"
-                  ]
-                },
-                {
-                  "paese": "Giamaica",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Giappone",
-                  "canali": [
-                    "WOWOW Prime",
-                    "WOWOW"
-                  ]
-                },
-                {
-                  "paese": "Giordania",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Kazakistan",
-                  "canali": [
-                    "Qazsport",
-                    "qazsporttv.kz"
-                  ]
-                },
-                {
-                  "paese": "Kenya",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Corea del Sud",
-                  "canali": [
-                    "SPOTV Prime"
-                  ]
-                },
-                {
-                  "paese": "Kosovo",
-                  "canali": [
-                    "Tring Sport 2",
-                    "ArtMotion",
-                    "Arena 1 Premium"
-                  ]
-                },
-                {
-                  "paese": "Kuwait",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Laos",
-                  "canali": [
-                    "beIN Sports 3 Thailand",
-                    "beIN Sports Connect"
-                  ]
-                },
-                {
-                  "paese": "Lettonia",
-                  "canali": [
-                    "Go3 Extra Sports Latvia"
-                  ]
-                },
-                {
-                  "paese": "Libano",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Lesotho",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Liberia",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Libia",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "DAZN Deutschland",
-                    "Blue Sport",
-                    "Blue Sport 4 Live"
-                  ]
-                },
-                {
-                  "paese": "Lituania",
-                  "canali": [
-                    "Go3 Extra Sports Lithuania"
-                  ]
-                },
-                {
-                  "paese": "Lussemburgo",
-                  "canali": [
-                    "RTL 2",
-                    "Pickx+ Sports 2"
-                  ]
-                },
-                {
-                  "paese": "Macao",
-                  "canali": [
-                    "TDM Desporto",
-                    "iQiyi"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena 1 Premium"
-                  ]
-                },
-                {
-                  "paese": "Madagascar",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Malawi",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Malesia",
-                  "canali": [
-                    "beIN Sports Connect Malaysia",
-                    "beIN Sports 3 Malaysia",
-                    "sooka"
-                  ]
-                },
-                {
-                  "paese": "Maldive",
-                  "canali": [
-                    "Sony LIV",
-                    "SONY TEN 2",
-                    "SONY TEN 3"
-                  ]
-                },
-                {
-                  "paese": "Mali",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Malta",
-                  "canali": [
-                    "GO TV Anywhere",
-                    "TSN3 Malta",
-                    "TVMSport+"
-                  ]
-                },
-                {
-                  "paese": "Mauritania",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "TOD",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Mauritius",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Mayotte",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Messico",
-                  "canali": [
-                    "Caliente TV"
-                  ]
-                },
-                {
-                  "paese": "Moldavia",
-                  "canali": [
-                    "Okko Спорт"
-                  ]
-                },
-                {
-                  "paese": "Mongolia",
-                  "canali": [
-                    "Premier Sports 2"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena 1 Premium"
-                  ]
-                },
-                {
-                  "paese": "Montserrat",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Marocco",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Mozambico",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Birmania",
-                  "canali": [
-                    "Canal+ Myanmar"
-                  ]
-                },
-                {
-                  "paese": "Namibia",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Nepal",
-                  "canali": [
-                    "Sony LIV",
-                    "SONY TEN 2",
-                    "SONY TEN 3",
-                    "tapmad"
-                  ]
-                },
-                {
-                  "paese": "Paesi Bassi",
-                  "canali": [
-                    "Ziggo Sport 2"
-                  ]
-                },
-                {
-                  "paese": "Nuova Zelanda",
-                  "canali": [
-                    "DAZN New Zealand"
-                  ]
-                },
-                {
-                  "paese": "Nicaragua",
-                  "canali": [
-                    "ESPN Norte",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Niger",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Nigeria",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League Nigeria"
-                  ]
-                },
-                {
-                  "paese": "Norvegia",
-                  "canali": [
-                    "TV 2 Play"
-                  ]
-                },
-                {
-                  "paese": "Oman",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Pakistan",
-                  "canali": [
-                    "Sony LIV",
-                    "SONY TEN 2",
-                    "SONY TEN 3",
-                    "tapmad"
-                  ]
-                },
-                {
-                  "paese": "Palestina",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Panama",
-                  "canali": [
-                    "ESPN Norte",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Paraguay",
-                  "canali": [
-                    "ESPN2 Colombia",
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "Perù",
-                  "canali": [
-                    "ESPN2 Colombia",
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Filippine",
-                  "canali": [
-                    "beIN Sports Connect Philippines"
-                  ]
-                },
-                {
-                  "paese": "Polonia",
-                  "canali": [
-                    "Canal+ Extra 1"
-                  ]
-                },
-                {
-                  "paese": "Portogallo",
-                  "canali": [
-                    "DAZN1 Portugal",
-                    "DAZN Portugal"
-                  ]
-                },
-                {
-                  "paese": "Porto Rico",
-                  "canali": [
-                    "UniMás",
-                    "ViX"
-                  ]
-                },
-                {
-                  "paese": "Qatar",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Reunion",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Romania",
-                  "canali": [
-                    "Digi Sport 1 Romania",
-                    "Digi Online",
-                    "Prima Sport 1",
-                    "Orange TV Go",
-                    "Prima Play"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Okko Спорт"
-                  ]
-                },
-                {
-                  "paese": "Ruanda",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Saint Helena",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Saint Kitts e Nevis",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Samoa",
-                  "canali": [
-                    "TVWan Sports 2"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "Sky Sport 252",
-                    "SKY Go Italia",
-                    "TV8",
-                    "Sky Sport Calcio",
-                    "NOW TV"
-                  ]
-                },
-                {
-                  "paese": "Arabia Saudita",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Senegal",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "RTS 1",
-                    "Arena 1 Premium"
-                  ]
-                },
-                {
-                  "paese": "Seychelles",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App",
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Sierra Leone",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Singapore",
-                  "canali": [
-                    "StarHub TV+",
-                    "beIN Sports Connect Singapore",
-                    "beIN Sports 3 Singapore"
-                  ]
-                },
-                {
-                  "paese": "Slovacchia",
-                  "canali": [
-                    "Voyo"
-                  ]
-                },
-                {
-                  "paese": "Slovenia",
-                  "canali": [
-                    "SportKlub 1 Slovenia"
-                  ]
-                },
-                {
-                  "paese": "Somalia",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "SuperSport Premier League ROA",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Sudafrica",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "SuperSport Variety 3",
-                    "DStv App"
-                  ]
-                },
-                {
-                  "paese": "Sud Sudan",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "DStv Now",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Spagna",
-                  "canali": [
-                    "Movistar+",
-                    "Movistar Liga de Campeones 2",
-                    "Movistar Plus+"
-                  ]
-                },
-                {
-                  "paese": "Sri Lanka",
-                  "canali": [
-                    "Sony LIV",
-                    "SONY TEN 2",
-                    "SONY TEN 3",
-                    "tapmad"
-                  ]
-                },
-                {
-                  "paese": "Sudan",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Suriname",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Swaziland",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Svezia",
-                  "canali": [
-                    "Viaplay Sweden"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 4 Live",
-                    "Canal+ Foot",
-                    "Sunrise TV"
-                  ]
-                },
-                {
-                  "paese": "Siria",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "São Tomé and Príncipe",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Tajikistan",
-                  "canali": [
-                    "Varzish Sport"
-                  ]
-                },
-                {
-                  "paese": "Tanzania",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Thailandia",
-                  "canali": [
-                    "beIN Sports 3 Thailand",
-                    "beIN Sports Connect"
-                  ]
-                },
-                {
-                  "paese": "Togo",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "Canal+ Sport 2 Afrique",
-                    "DStv Now",
-                    "SuperSport Premier League ROA",
-                    "New World Sport App"
-                  ]
-                },
-                {
-                  "paese": "Tonga",
-                  "canali": [
-                    "TVWan Sports 2"
-                  ]
-                },
-                {
-                  "paese": "Trinidad e Tobago",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Tunisia",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Turchia",
-                  "canali": [
-                    "tabii"
-                  ]
-                },
-                {
-                  "paese": "Turks e Caicos",
-                  "canali": [
-                    "Rush Sports"
-                  ]
-                },
-                {
-                  "paese": "Uganda",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Ucraina",
-                  "canali": [
-                    "MEGOGO Football 1"
-                  ]
-                },
-                {
-                  "paese": "Emirati Arabi Uniti",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Uruguay",
-                  "canali": [
-                    "ESPN2 Colombia",
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Paramount+",
-                    "fuboTV",
-                    "TUDN USA",
-                    "UniMás",
-                    "TUDN.com",
-                    "Univision NOW",
-                    "TUDN App",
-                    "ViX",
-                    "SiriusXM FC"
-                  ]
-                },
-                {
-                  "paese": "Vanuatu",
-                  "canali": [
-                    "TVWan Sports 2"
-                  ]
-                },
-                {
-                  "paese": "Venezuela",
-                  "canali": [
-                    "ESPN2 Colombia",
-                    "Disney+ Premium Sur",
-                    "inter"
-                  ]
-                },
-                {
-                  "paese": "Vietnam",
-                  "canali": [
-                    "TV 360"
-                  ]
-                },
-                {
-                  "paese": "Yemen",
-                  "canali": [
-                    "beIN Sports HD 1",
-                    "beIN Sports English",
-                    "beIN SPORTS CONNECT",
-                    "TOD"
-                  ]
-                },
-                {
-                  "paese": "Zambia",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "SuperSport Premier League ROA"
-                  ]
-                },
-                {
-                  "paese": "Zimbabwe",
-                  "canali": [
-                    "SuperSport MaXimo 2",
-                    "DStv Now",
-                    "SuperSport Premier League ROA"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            }
-          ]
-        },
-        {
           "nome": "UEFA Conference League",
           "totale": 3,
           "eventi": [
@@ -11628,33 +10696,6 @@
           ]
         },
         {
-          "nome": "Coppa Italia",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Coppa Italia: Napoli-Fiorentina",
-              "categoria": "Calcio",
-              "sottocartella": "Coppa Italia",
-              "sport": "Calcio",
-              "competizione": "Coppa Italia",
-              "evento": "Napoli-Fiorentina",
-              "inizio": "2026-12-16T21:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Mediaset Infinity",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Primavera 1",
           "totale": 5,
           "eventi": [
@@ -12108,83 +11149,8 @@
     },
     {
       "nome": "Basket",
-      "totale": 13,
+      "totale": 11,
       "sottocartelle": [
-        {
-          "nome": "Serie A2",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "Serie A2: Fortitudo Bologna-Pesaro",
-              "categoria": "Basket",
-              "sottocartella": "Serie A2",
-              "sport": "Basket",
-              "competizione": "Serie A2",
-              "evento": "Fortitudo Bologna-Pesaro",
-              "inizio": "2026-12-16T20:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie A2: Avellino-Livorno",
-              "categoria": "Basket",
-              "sottocartella": "Serie A2",
-              "sport": "Basket",
-              "competizione": "Serie A2",
-              "evento": "Avellino-Livorno",
-              "inizio": "2026-12-20T20:45:00+01:00",
-              "data": "20/12/2026",
-              "ora": "20:45",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T20:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Eurocup",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Eurocup: Maxima Roma-Tenerife",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Maxima Roma-Tenerife",
-              "inizio": "2026-12-16T20:30:00+01:00",
-              "data": "16/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
         {
           "nome": "NBA",
           "totale": 2,
@@ -12440,45 +11406,44 @@
               "fonte": "Virgilio Sport"
             }
           ]
+        },
+        {
+          "nome": "Serie A2",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Serie A2: Avellino-Livorno",
+              "categoria": "Basket",
+              "sottocartella": "Serie A2",
+              "sport": "Basket",
+              "competizione": "Serie A2",
+              "evento": "Avellino-Livorno",
+              "inizio": "2026-12-20T20:45:00+01:00",
+              "data": "20/12/2026",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
         }
       ]
     },
     {
       "nome": "Volley",
-      "totale": 5,
+      "totale": 4,
       "sottocartelle": [
         {
           "nome": "CEV Champions League femminile",
-          "totale": 3,
+          "totale": 2,
           "eventi": [
-            {
-              "titolo": "CEV Champions League: Novara-Dresdner",
-              "categoria": "Volley",
-              "sottocartella": "CEV Champions League femminile",
-              "sport": "Pallavolo femminile",
-              "competizione": "CEV Champions League",
-              "evento": "Novara-Dresdner",
-              "inizio": "2026-12-16T20:30:00+01:00",
-              "data": "16/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T20:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "CEV Champions League: Istanbul-Scandicci",
               "categoria": "Volley",
@@ -12588,11 +11553,11 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 19,
+      "totale": 21,
       "sottocartelle": [
         {
           "nome": "Sci alpino",
-          "totale": 13,
+          "totale": 15,
           "eventi": [
             {
               "titolo": "Coppa del Mondo: Val Gardena. Discesa Libera M",
@@ -12995,6 +11960,76 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-22T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Madonna di Campiglio: Slalom M (1a manche): 1a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Madonna di Campiglio",
+              "evento": "Slalom M (1a manche): 1a manche",
+              "inizio": "2026-12-23T17:45:00+01:00",
+              "data": "23/12/2026",
+              "ora": "17:45",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T17:45",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T17:45",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T17:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Madonna di Campiglio: Slalom M (2a manche): 2a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Madonna di Campiglio",
+              "evento": "Slalom M (2a manche): 2a manche",
+              "inizio": "2026-12-23T21:00:00+01:00",
+              "data": "23/12/2026",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T21:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T21:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T21:00",
                   "fonte": "virgilio"
                 }
               ],
