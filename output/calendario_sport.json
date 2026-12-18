@@ -1,11 +1,11 @@
 {
-  "aggiornato": "2026-12-18T15:49:50+01:00",
+  "aggiornato": "2026-12-18T18:45:13+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 101,
+  "totale": 100,
   "cartelle": [
     {
       "nome": "Oggi",
@@ -2797,7 +2797,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 59,
+      "totale": 60,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -10116,12 +10116,39 @@
               "fonte": "Virgilio Sport"
             }
           ]
+        },
+        {
+          "nome": "Supercoppa Italiana",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Supercoppa Italiana: Inter-Lazio",
+              "categoria": "Calcio",
+              "sottocartella": "Supercoppa Italiana",
+              "sport": "Calcio",
+              "competizione": "Supercoppa Italiana",
+              "evento": "Inter-Lazio",
+              "inizio": "2026-12-22T20:45:00+01:00",
+              "data": "22/12/2026",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "Canale 5",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
         }
       ]
     },
     {
       "nome": "Basket",
-      "totale": 20,
+      "totale": 18,
       "sottocartelle": [
         {
           "nome": "Eurolega",
@@ -10278,7 +10305,7 @@
         },
         {
           "nome": "Serie A",
-          "totale": 3,
+          "totale": 2,
           "eventi": [
             {
               "titolo": "Serie A: Reyer Venezia-Olimpia Milano",
@@ -10297,21 +10324,7 @@
                   "tipo": "diretta",
                   "orario": "2026-12-20T16:00",
                   "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie A: Umana Reyer Venezia-Armani Olimpia Milano",
-              "categoria": "Basket",
-              "sottocartella": "Serie A",
-              "sport": "Basket",
-              "competizione": "Serie A",
-              "evento": "Umana Reyer Venezia-Armani Olimpia Milano",
-              "inizio": "2026-12-20T16:00:00+01:00",
-              "data": "20/12/2026",
-              "ora": "16:00",
-              "canali": [
+                },
                 {
                   "nome": "Cielo",
                   "numero": "",
@@ -10520,7 +10533,7 @@
         },
         {
           "nome": "Eurocup",
-          "totale": 4,
+          "totale": 3,
           "eventi": [
             {
               "titolo": "Eurocup: San Pablo Burgos-Derthona Tortona",
@@ -10555,29 +10568,15 @@
               "ora": "18:00",
               "canali": [
                 {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-23T18:00",
                   "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Tofas-Napoli Basketball",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Tofas-Napoli Basketball",
-              "inizio": "2026-12-23T18:00:00+01:00",
-              "data": "23/12/2026",
-              "ora": "18:00",
-              "canali": [
+                },
                 {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-23T18:00",
                   "fonte": "virgilio"
