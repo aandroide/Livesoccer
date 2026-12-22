@@ -1,87 +1,16 @@
 {
-  "aggiornato": "2026-12-22T02:54:37+01:00",
+  "aggiornato": "2026-12-22T10:35:00+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 72,
+  "totale": 69,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 13,
+      "totale": 10,
       "eventi": [
-        {
-          "titolo": "[Basket] NBA: Cleveland Cavaliers-New York Knicks",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Cleveland Cavaliers-New York Knicks",
-          "inizio": "2026-12-22T01:00:00+01:00",
-          "data": "22/12/2026",
-          "ora": "01:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-22T01:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] NBA: Oklahoma City Thunder-Detroit Pistons",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Oklahoma City Thunder-Detroit Pistons",
-          "inizio": "2026-12-22T02:00:00+01:00",
-          "data": "22/12/2026",
-          "ora": "02:00",
-          "canali": [
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-22T02:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Verona vs Cremonese",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Verona vs Cremonese",
-          "inizio": "2026-12-22T08:00:00+01:00",
-          "data": "22/12/2026",
-          "ora": "08:00",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-22T08:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-22T08:00",
-              "fonte": "livesoccer"
-            }
-          ],
-          "canali_mondo": [],
-          "fonte": "LiveSoccerTV"
-        },
         {
           "titolo": "[Calcio] Serie B: Benevento vs Pisa",
           "categoria": "Calcio",
@@ -339,7 +268,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 32,
+      "totale": 31,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -539,7 +468,8 @@
                 {
                   "paese": "Repubblica Ceca",
                   "canali": [
-                    "Sport 1 CZ"
+                    "Sport 1 CZ",
+                    "OnePlay"
                   ]
                 },
                 {
@@ -1265,7 +1195,8 @@
                 {
                   "paese": "Repubblica Ceca",
                   "canali": [
-                    "Sport 1 CZ"
+                    "Sport 1 CZ",
+                    "OnePlay"
                   ]
                 },
                 {
@@ -2699,7 +2630,8 @@
                 {
                   "paese": "Repubblica Ceca",
                   "canali": [
-                    "Sport 1 CZ"
+                    "Sport 1 CZ",
+                    "OnePlay"
                   ]
                 },
                 {
@@ -3435,7 +3367,8 @@
                 {
                   "paese": "Repubblica Ceca",
                   "canali": [
-                    "Sport 1 CZ"
+                    "Sport 1 CZ",
+                    "OnePlay"
                   ]
                 },
                 {
@@ -3778,7 +3711,8 @@
                   "canali": [
                     "CBS Sports Network",
                     "Peacock",
-                    "Disney+ Premium Caribbean"
+                    "Disney+ Premium Caribbean",
+                    "NAICOM"
                   ]
                 },
                 {
@@ -3954,6 +3888,7 @@
                   "canali": [
                     "CBS Sports Network",
                     "Paramount+",
+                    "fuboTV",
                     "Peacock"
                   ]
                 },
@@ -3984,37 +3919,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 14,
+          "totale": 13,
           "eventi": [
-            {
-              "titolo": "Serie B: Verona vs Cremonese",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Verona vs Cremonese",
-              "inizio": "2026-12-22T08:00:00+01:00",
-              "data": "22/12/2026",
-              "ora": "08:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-22T08:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T08:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Benevento vs Pisa",
               "categoria": "Calcio",
@@ -4132,7 +4038,9 @@
                 {
                   "paese": "Bosnia ed Erzegovina",
                   "canali": [
-                    "Arena Sport 2P"
+                    "Moja TV",
+                    "Arena Sport 2P",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -4990,54 +4898,192 @@
     },
     {
       "nome": "Basket",
-      "totale": 25,
+      "totale": 23,
       "sottocartelle": [
         {
-          "nome": "NBA",
-          "totale": 16,
+          "nome": "Eurolega",
+          "totale": 4,
           "eventi": [
             {
-              "titolo": "NBA: Cleveland Cavaliers-New York Knicks",
+              "titolo": "Eurolega: Besiktas-Fenerbahce",
               "categoria": "Basket",
-              "sottocartella": "NBA",
+              "sottocartella": "Eurolega",
               "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Cleveland Cavaliers-New York Knicks",
-              "inizio": "2026-12-22T01:00:00+01:00",
+              "competizione": "Eurolega",
+              "evento": "Besiktas-Fenerbahce",
+              "inizio": "2026-12-22T18:00:00+01:00",
               "data": "22/12/2026",
-              "ora": "01:00",
+              "ora": "18:00",
               "canali": [
                 {
                   "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-22T01:00",
+                  "orario": "2026-12-22T18:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "NBA: Oklahoma City Thunder-Detroit Pistons",
+              "titolo": "Eurolega: Virtus Bologna-Real Madrid",
               "categoria": "Basket",
-              "sottocartella": "NBA",
+              "sottocartella": "Eurolega",
               "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Oklahoma City Thunder-Detroit Pistons",
-              "inizio": "2026-12-22T02:00:00+01:00",
+              "competizione": "Eurolega",
+              "evento": "Virtus Bologna-Real Madrid",
+              "inizio": "2026-12-22T20:30:00+01:00",
               "data": "22/12/2026",
-              "ora": "02:00",
+              "ora": "20:30",
               "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T20:30",
+                  "fonte": "virgilio"
+                },
                 {
                   "nome": "Sky Sport 1",
                   "numero": "201",
                   "tipo": "diretta",
-                  "orario": "2026-12-22T02:00",
+                  "orario": "2026-12-22T20:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Eurolega: Dubai Basketball-Panathinaikos",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Dubai Basketball-Panathinaikos",
+              "inizio": "2026-12-23T17:00:00+01:00",
+              "data": "23/12/2026",
+              "ora": "17:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T17:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Olimpia Milano-Paris",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Olimpia Milano-Paris",
+              "inizio": "2026-12-23T20:30:00+01:00",
+              "data": "23/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T20:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Eurocup",
+          "totale": 3,
+          "eventi": [
+            {
+              "titolo": "Eurocup: San Pablo Burgos-Derthona Tortona",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "San Pablo Burgos-Derthona Tortona",
+              "inizio": "2026-12-22T20:30:00+01:00",
+              "data": "22/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Tofas-Napoli",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Tofas-Napoli",
+              "inizio": "2026-12-23T18:00:00+01:00",
+              "data": "23/12/2026",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T18:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T18:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Reyer Venezia-Maxima Roma",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Reyer Venezia-Maxima Roma",
+              "inizio": "2026-12-23T20:00:00+01:00",
+              "data": "23/12/2026",
+              "ora": "20:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T20:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "NBA",
+          "totale": 14,
+          "eventi": [
             {
               "titolo": "NBA: Oklahoma City Thunder-Detroit Pistons",
               "categoria": "Basket",
@@ -5327,186 +5373,6 @@
                   "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-28T04:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Eurolega",
-          "totale": 4,
-          "eventi": [
-            {
-              "titolo": "Eurolega: Besiktas-Fenerbahce",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Besiktas-Fenerbahce",
-              "inizio": "2026-12-22T18:00:00+01:00",
-              "data": "22/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Virtus Bologna-Real Madrid",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Virtus Bologna-Real Madrid",
-              "inizio": "2026-12-22T20:30:00+01:00",
-              "data": "22/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T20:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Dubai Basketball-Panathinaikos",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Dubai Basketball-Panathinaikos",
-              "inizio": "2026-12-23T17:00:00+01:00",
-              "data": "23/12/2026",
-              "ora": "17:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T17:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Olimpia Milano-Paris",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Olimpia Milano-Paris",
-              "inizio": "2026-12-23T20:30:00+01:00",
-              "data": "23/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T20:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Eurocup",
-          "totale": 3,
-          "eventi": [
-            {
-              "titolo": "Eurocup: San Pablo Burgos-Derthona Tortona",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "San Pablo Burgos-Derthona Tortona",
-              "inizio": "2026-12-22T20:30:00+01:00",
-              "data": "22/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Tofas-Napoli",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Tofas-Napoli",
-              "inizio": "2026-12-23T18:00:00+01:00",
-              "data": "23/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T18:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Reyer Venezia-Maxima Roma",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Reyer Venezia-Maxima Roma",
-              "inizio": "2026-12-23T20:00:00+01:00",
-              "data": "23/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T20:00",
                   "fonte": "virgilio"
                 }
               ],
