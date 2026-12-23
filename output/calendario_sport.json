@@ -1,58 +1,16 @@
 {
-  "aggiornato": "2026-12-23T03:59:10+01:00",
+  "aggiornato": "2026-12-23T11:24:35+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 76,
+  "totale": 74,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 8,
+      "totale": 6,
       "eventi": [
-        {
-          "titolo": "[Basket] NBA: Oklahoma City Thunder-Detroit Pistons",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Oklahoma City Thunder-Detroit Pistons",
-          "inizio": "2026-12-23T02:00:00+01:00",
-          "data": "23/12/2026",
-          "ora": "02:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-23T02:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] NBA: Golden State Warriors-Dallas Mavericks",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Golden State Warriors-Dallas Mavericks",
-          "inizio": "2026-12-23T04:30:00+01:00",
-          "data": "23/12/2026",
-          "ora": "04:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-23T04:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Basket] Eurolega: Dubai Basketball-Panathinaikos",
           "categoria": "Basket",
@@ -5070,54 +5028,227 @@
     },
     {
       "nome": "Basket",
-      "totale": 29,
+      "totale": 27,
       "sottocartelle": [
         {
-          "nome": "NBA",
-          "totale": 18,
+          "nome": "Eurolega",
+          "totale": 4,
           "eventi": [
             {
-              "titolo": "NBA: Oklahoma City Thunder-Detroit Pistons",
+              "titolo": "Eurolega: Dubai Basketball-Panathinaikos",
               "categoria": "Basket",
-              "sottocartella": "NBA",
+              "sottocartella": "Eurolega",
               "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Oklahoma City Thunder-Detroit Pistons",
-              "inizio": "2026-12-23T02:00:00+01:00",
+              "competizione": "Eurolega",
+              "evento": "Dubai Basketball-Panathinaikos",
+              "inizio": "2026-12-23T17:00:00+01:00",
               "data": "23/12/2026",
-              "ora": "02:00",
+              "ora": "17:00",
               "canali": [
                 {
-                  "nome": "Sky Sport Basket",
+                  "nome": "Sky Sport Arena",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-23T02:00",
+                  "orario": "2026-12-23T17:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "NBA: Golden State Warriors-Dallas Mavericks",
+              "titolo": "Eurolega: Olimpia Milano-Paris",
               "categoria": "Basket",
-              "sottocartella": "NBA",
+              "sottocartella": "Eurolega",
               "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Golden State Warriors-Dallas Mavericks",
-              "inizio": "2026-12-23T04:30:00+01:00",
+              "competizione": "Eurolega",
+              "evento": "Olimpia Milano-Paris",
+              "inizio": "2026-12-23T20:30:00+01:00",
               "data": "23/12/2026",
-              "ora": "04:30",
+              "ora": "20:30",
               "canali": [
                 {
                   "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-23T04:30",
+                  "orario": "2026-12-23T20:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T20:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Eurolega: Fenerbahce-Panathinaikos",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Fenerbahce-Panathinaikos",
+              "inizio": "2026-12-29T18:45:00+01:00",
+              "data": "29/12/2026",
+              "ora": "18:45",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T18:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Real Madrid-Dubai Basketball",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Real Madrid-Dubai Basketball",
+              "inizio": "2026-12-29T21:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Eurocup",
+          "totale": 5,
+          "eventi": [
+            {
+              "titolo": "Eurocup: Tofas-Napoli",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Tofas-Napoli",
+              "inizio": "2026-12-23T18:00:00+01:00",
+              "data": "23/12/2026",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T18:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T18:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Reyer Venezia-Maxima Roma",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Reyer Venezia-Maxima Roma",
+              "inizio": "2026-12-23T20:00:00+01:00",
+              "data": "23/12/2026",
+              "ora": "20:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T20:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Buducnost-Aquila Trento",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Buducnost-Aquila Trento",
+              "inizio": "2026-12-29T19:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "19:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T19:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Reyer Venezia-Tenerife",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Reyer Venezia-Tenerife",
+              "inizio": "2026-12-29T20:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "20:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T20:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Maxima Roma-Siauliai Basketball",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Maxima Roma-Siauliai Basketball",
+              "inizio": "2026-12-29T20:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "NBA",
+          "totale": 16,
+          "eventi": [
             {
               "titolo": "NBA: Minnesota Timberwolves-Oklahoma City Thunder",
               "categoria": "Basket",
@@ -5449,221 +5580,6 @@
                   "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-29T04:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Eurolega",
-          "totale": 4,
-          "eventi": [
-            {
-              "titolo": "Eurolega: Dubai Basketball-Panathinaikos",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Dubai Basketball-Panathinaikos",
-              "inizio": "2026-12-23T17:00:00+01:00",
-              "data": "23/12/2026",
-              "ora": "17:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T17:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Olimpia Milano-Paris",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Olimpia Milano-Paris",
-              "inizio": "2026-12-23T20:30:00+01:00",
-              "data": "23/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T20:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Fenerbahce-Panathinaikos",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Fenerbahce-Panathinaikos",
-              "inizio": "2026-12-29T18:45:00+01:00",
-              "data": "29/12/2026",
-              "ora": "18:45",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T18:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Real Madrid-Dubai Basketball",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Real Madrid-Dubai Basketball",
-              "inizio": "2026-12-29T21:00:00+01:00",
-              "data": "29/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Eurocup",
-          "totale": 5,
-          "eventi": [
-            {
-              "titolo": "Eurocup: Tofas-Napoli",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Tofas-Napoli",
-              "inizio": "2026-12-23T18:00:00+01:00",
-              "data": "23/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T18:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Reyer Venezia-Maxima Roma",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Reyer Venezia-Maxima Roma",
-              "inizio": "2026-12-23T20:00:00+01:00",
-              "data": "23/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Buducnost-Aquila Trento",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Buducnost-Aquila Trento",
-              "inizio": "2026-12-29T19:00:00+01:00",
-              "data": "29/12/2026",
-              "ora": "19:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T19:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Reyer Venezia-Tenerife",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Reyer Venezia-Tenerife",
-              "inizio": "2026-12-29T20:00:00+01:00",
-              "data": "29/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Maxima Roma-Siauliai Basketball",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Maxima Roma-Siauliai Basketball",
-              "inizio": "2026-12-29T20:30:00+01:00",
-              "data": "29/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T20:30",
                   "fonte": "virgilio"
                 }
               ],
