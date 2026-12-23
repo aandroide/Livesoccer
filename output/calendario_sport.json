@@ -1,37 +1,16 @@
 {
-  "aggiornato": "2026-12-23T19:15:50+01:00",
+  "aggiornato": "2026-12-23T20:07:09+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 74,
+  "totale": 73,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 6,
+      "totale": 5,
       "eventi": [
-        {
-          "titolo": "[Basket] Eurolega: Dubai Basketball-Panathinaikos",
-          "categoria": "Basket",
-          "sottocartella": "Eurolega",
-          "sport": "Basket",
-          "competizione": "Eurolega",
-          "evento": "Dubai Basketball-Panathinaikos",
-          "inizio": "2026-12-23T17:00:00+01:00",
-          "data": "23/12/2026",
-          "ora": "17:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Arena",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-23T17:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Altri sport] Coppa del Mondo – Madonna di Campiglio: Slalom M (1a manche): 1a manche",
           "categoria": "Altri sport",
@@ -5003,105 +4982,8 @@
     },
     {
       "nome": "Basket",
-      "totale": 27,
+      "totale": 26,
       "sottocartelle": [
-        {
-          "nome": "Eurolega",
-          "totale": 4,
-          "eventi": [
-            {
-              "titolo": "Eurolega: Dubai Basketball-Panathinaikos",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Dubai Basketball-Panathinaikos",
-              "inizio": "2026-12-23T17:00:00+01:00",
-              "data": "23/12/2026",
-              "ora": "17:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T17:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Olimpia Milano-Paris",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Olimpia Milano-Paris",
-              "inizio": "2026-12-23T20:30:00+01:00",
-              "data": "23/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T20:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-23T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Fenerbahce-Panathinaikos",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Fenerbahce-Panathinaikos",
-              "inizio": "2026-12-29T18:45:00+01:00",
-              "data": "29/12/2026",
-              "ora": "18:45",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T18:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Real Madrid-Dubai Basketball",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Real Madrid-Dubai Basketball",
-              "inizio": "2026-12-29T21:00:00+01:00",
-              "data": "29/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
         {
           "nome": "Eurocup",
           "totale": 5,
@@ -5213,6 +5095,82 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-29T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Eurolega",
+          "totale": 3,
+          "eventi": [
+            {
+              "titolo": "Eurolega: Olimpia Milano-Paris",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Olimpia Milano-Paris",
+              "inizio": "2026-12-23T20:30:00+01:00",
+              "data": "23/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T20:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-23T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Fenerbahce-Panathinaikos",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Fenerbahce-Panathinaikos",
+              "inizio": "2026-12-29T18:45:00+01:00",
+              "data": "29/12/2026",
+              "ora": "18:45",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T18:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Real Madrid-Dubai Basketball",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Real Madrid-Dubai Basketball",
+              "inizio": "2026-12-29T21:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T21:00",
                   "fonte": "virgilio"
                 }
               ],
