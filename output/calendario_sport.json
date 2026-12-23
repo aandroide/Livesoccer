@@ -1,67 +1,221 @@
 {
-  "aggiornato": "2026-12-22T23:30:27+01:00",
+  "aggiornato": "2026-12-23T02:28:06+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 63,
+  "totale": 76,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 2,
+      "totale": 8,
       "eventi": [
         {
-          "titolo": "[Altri sport] Coppa del Mondo – Courchevel: Slalom F (2a manche): 2a manche",
-          "categoria": "Altri sport",
-          "sottocartella": "Sci alpino",
-          "sport": "Sci alpino",
-          "competizione": "Coppa del Mondo – Courchevel",
-          "evento": "Slalom F (2a manche): 2a manche",
-          "inizio": "2026-12-22T20:45:00+01:00",
-          "data": "22/12/2026",
-          "ora": "20:45",
+          "titolo": "[Basket] NBA: Oklahoma City Thunder-Detroit Pistons",
+          "categoria": "Basket",
+          "sottocartella": "NBA",
+          "sport": "Basket",
+          "competizione": "NBA",
+          "evento": "Oklahoma City Thunder-Detroit Pistons",
+          "inizio": "2026-12-23T02:00:00+01:00",
+          "data": "23/12/2026",
+          "ora": "02:00",
           "canali": [
             {
-              "nome": "Eurosport",
+              "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-22T20:45",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "HBO Max",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-22T20:45",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-22T20:45",
+              "orario": "2026-12-23T02:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Supercoppa Italiana: Inter-Lazio",
-          "categoria": "Calcio",
-          "sottocartella": "Supercoppa Italiana",
-          "sport": "Calcio",
-          "competizione": "Supercoppa Italiana",
-          "evento": "Inter-Lazio",
-          "inizio": "2026-12-22T20:45:00+01:00",
-          "data": "22/12/2026",
-          "ora": "20:45",
+          "titolo": "[Basket] NBA: Golden State Warriors-Dallas Mavericks",
+          "categoria": "Basket",
+          "sottocartella": "NBA",
+          "sport": "Basket",
+          "competizione": "NBA",
+          "evento": "Golden State Warriors-Dallas Mavericks",
+          "inizio": "2026-12-23T04:30:00+01:00",
+          "data": "23/12/2026",
+          "ora": "04:30",
           "canali": [
             {
-              "nome": "Canale 5",
+              "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-22T20:45",
+              "orario": "2026-12-23T04:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurolega: Dubai Basketball-Panathinaikos",
+          "categoria": "Basket",
+          "sottocartella": "Eurolega",
+          "sport": "Basket",
+          "competizione": "Eurolega",
+          "evento": "Dubai Basketball-Panathinaikos",
+          "inizio": "2026-12-23T17:00:00+01:00",
+          "data": "23/12/2026",
+          "ora": "17:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Arena",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T17:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Coppa del Mondo – Madonna di Campiglio: Slalom M (1a manche): 1a manche",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo – Madonna di Campiglio",
+          "evento": "Slalom M (1a manche): 1a manche",
+          "inizio": "2026-12-23T17:45:00+01:00",
+          "data": "23/12/2026",
+          "ora": "17:45",
+          "canali": [
+            {
+              "nome": "Eurosport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T17:45",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "HBO Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T17:45",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T17:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurocup: Tofas-Napoli",
+          "categoria": "Basket",
+          "sottocartella": "Eurocup",
+          "sport": "Basket",
+          "competizione": "Eurocup",
+          "evento": "Tofas-Napoli",
+          "inizio": "2026-12-23T18:00:00+01:00",
+          "data": "23/12/2026",
+          "ora": "18:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Basket",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T18:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-12-23T18:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurocup: Reyer Venezia-Maxima Roma",
+          "categoria": "Basket",
+          "sottocartella": "Eurocup",
+          "sport": "Basket",
+          "competizione": "Eurocup",
+          "evento": "Reyer Venezia-Maxima Roma",
+          "inizio": "2026-12-23T20:00:00+01:00",
+          "data": "23/12/2026",
+          "ora": "20:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Arena",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T20:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurolega: Olimpia Milano-Paris",
+          "categoria": "Basket",
+          "sottocartella": "Eurolega",
+          "sport": "Basket",
+          "competizione": "Eurolega",
+          "evento": "Olimpia Milano-Paris",
+          "inizio": "2026-12-23T20:30:00+01:00",
+          "data": "23/12/2026",
+          "ora": "20:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Basket",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T20:30",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-12-23T20:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Coppa del Mondo – Madonna di Campiglio: Slalom M (2a manche): 2a manche",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo – Madonna di Campiglio",
+          "evento": "Slalom M (2a manche): 2a manche",
+          "inizio": "2026-12-23T21:00:00+01:00",
+          "data": "23/12/2026",
+          "ora": "21:00",
+          "canali": [
+            {
+              "nome": "Eurosport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "HBO Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-23T21:00",
               "fonte": "virgilio"
             }
           ],
@@ -71,7 +225,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 32,
+      "totale": 33,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -4725,35 +4879,8 @@
           ]
         },
         {
-          "nome": "Supercoppa Italiana",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Supercoppa Italiana: Inter-Lazio",
-              "categoria": "Calcio",
-              "sottocartella": "Supercoppa Italiana",
-              "sport": "Calcio",
-              "competizione": "Supercoppa Italiana",
-              "evento": "Inter-Lazio",
-              "inizio": "2026-12-22T20:45:00+01:00",
-              "data": "22/12/2026",
-              "ora": "20:45",
-              "canali": [
-                {
-                  "nome": "Canale 5",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T20:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Premier League",
-          "totale": 7,
+          "totale": 9,
           "eventi": [
             {
               "titolo": "Premier League: Aston Villa-Leeds United",
@@ -4936,6 +5063,48 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Tottenham-Brighton",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Tottenham-Brighton",
+              "inizio": "2026-12-29T20:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Everton-Manchester City",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Everton-Manchester City",
+              "inizio": "2026-12-29T21:15:00+01:00",
+              "data": "29/12/2026",
+              "ora": "21:15",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T21:15",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         }
@@ -4943,11 +5112,11 @@
     },
     {
       "nome": "Basket",
-      "totale": 20,
+      "totale": 29,
       "sottocartelle": [
         {
           "nome": "NBA",
-          "totale": 14,
+          "totale": 18,
           "eventi": [
             {
               "titolo": "NBA: Oklahoma City Thunder-Detroit Pistons",
@@ -5242,12 +5411,96 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Boston-Cleveland",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Boston-Cleveland",
+              "inizio": "2026-12-29T02:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "02:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T02:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Dallas-Miami",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Dallas-Miami",
+              "inizio": "2026-12-29T02:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "02:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T02:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Denver-Minnesota",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Denver-Minnesota",
+              "inizio": "2026-12-29T04:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "04:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T04:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: L.A. Lakers-Houston",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "L.A. Lakers-Houston",
+              "inizio": "2026-12-29T04:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "04:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T04:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
         {
           "nome": "Eurolega",
-          "totale": 2,
+          "totale": 4,
           "eventi": [
             {
               "titolo": "Eurolega: Dubai Basketball-Panathinaikos",
@@ -5297,12 +5550,54 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Fenerbahce-Panathinaikos",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Fenerbahce-Panathinaikos",
+              "inizio": "2026-12-29T18:45:00+01:00",
+              "data": "29/12/2026",
+              "ora": "18:45",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T18:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Real Madrid-Dubai Basketball",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Real Madrid-Dubai Basketball",
+              "inizio": "2026-12-29T21:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
         {
           "nome": "Eurocup",
-          "totale": 2,
+          "totale": 5,
           "eventi": [
             {
               "titolo": "Eurocup: Tofas-Napoli",
@@ -5348,6 +5643,69 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-23T20:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Buducnost-Aquila Trento",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Buducnost-Aquila Trento",
+              "inizio": "2026-12-29T19:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "19:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T19:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Reyer Venezia-Tenerife",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Reyer Venezia-Tenerife",
+              "inizio": "2026-12-29T20:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "20:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T20:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Maxima Roma-Siauliai Basketball",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Maxima Roma-Siauliai Basketball",
+              "inizio": "2026-12-29T20:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T20:30",
                   "fonte": "virgilio"
                 }
               ],
@@ -5488,47 +5846,12 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 8,
+      "totale": 11,
       "sottocartelle": [
         {
           "nome": "Sci alpino",
-          "totale": 6,
+          "totale": 8,
           "eventi": [
-            {
-              "titolo": "Coppa del Mondo – Courchevel: Slalom F (2a manche): 2a manche",
-              "categoria": "Altri sport",
-              "sottocartella": "Sci alpino",
-              "sport": "Sci alpino",
-              "competizione": "Coppa del Mondo – Courchevel",
-              "evento": "Slalom F (2a manche): 2a manche",
-              "inizio": "2026-12-22T20:45:00+01:00",
-              "data": "22/12/2026",
-              "ora": "20:45",
-              "canali": [
-                {
-                  "nome": "Eurosport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T20:45",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "HBO Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T20:45",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T20:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Coppa del Mondo – Madonna di Campiglio: Slalom M (1a manche): 1a manche",
               "categoria": "Altri sport",
@@ -5689,6 +6012,97 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Gosau: Slalom F (1a manche): 1a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Gosau",
+              "evento": "Slalom F (1a manche): 1a manche",
+              "inizio": "2026-12-29T10:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "10:00",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T10:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T10:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo: Bormio. Super G M",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo",
+              "evento": "Bormio. Super G M",
+              "inizio": "2026-12-29T11:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "11:30",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T11:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T11:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Rai 2",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T11:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Gosau: Slalom F (2a manche): 2a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Gosau",
+              "evento": "Slalom F (2a manche): 2a manche",
+              "inizio": "2026-12-29T13:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T13:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
@@ -5733,6 +6147,33 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-27T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Pallamano maschile",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Amichevole: Croazia-Italia",
+              "categoria": "Altri sport",
+              "sottocartella": "Pallamano maschile",
+              "sport": "Pallamano maschile",
+              "competizione": "Amichevole",
+              "evento": "Croazia-Italia",
+              "inizio": "2026-12-29T20:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T20:30",
                   "fonte": "virgilio"
                 }
               ],
