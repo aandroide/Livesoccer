@@ -1,137 +1,265 @@
 {
-  "aggiornato": "2026-12-25T12:07:08+01:00",
+  "aggiornato": "2026-12-26T00:14:30+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 77,
+  "totale": 73,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 6,
+      "totale": 10,
       "eventi": [
         {
-          "titolo": "[Basket] NBA: New York Knicks-San Antonio Spurs",
+          "titolo": "[Basket] NBA: Minnesota-Oklahoma City",
           "categoria": "Basket",
           "sottocartella": "NBA",
           "sport": "Basket",
           "competizione": "NBA",
-          "evento": "New York Knicks-San Antonio Spurs",
-          "inizio": "2026-12-25T18:00:00+01:00",
-          "data": "25/12/2026",
-          "ora": "18:00",
-          "canali": [
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-25T18:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] NBA: New York-San Antonio",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "New York-San Antonio",
-          "inizio": "2026-12-25T18:00:00+01:00",
-          "data": "25/12/2026",
-          "ora": "18:00",
+          "evento": "Minnesota-Oklahoma City",
+          "inizio": "2026-12-26T02:00:00+01:00",
+          "data": "26/12/2026",
+          "ora": "02:00",
           "canali": [
             {
               "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-25T18:00",
+              "orario": "2026-12-26T02:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Basket] NBA: Boston Celtics-Miami Heat",
+          "titolo": "[Basket] NBA: Golden State Warriors-Denver Nuggets",
           "categoria": "Basket",
           "sottocartella": "NBA",
           "sport": "Basket",
           "competizione": "NBA",
-          "evento": "Boston Celtics-Miami Heat",
-          "inizio": "2026-12-25T20:30:00+01:00",
-          "data": "25/12/2026",
-          "ora": "20:30",
-          "canali": [
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-25T20:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] NBA: Boston-Miami",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Boston-Miami",
-          "inizio": "2026-12-25T20:30:00+01:00",
-          "data": "25/12/2026",
-          "ora": "20:30",
+          "evento": "Golden State Warriors-Denver Nuggets",
+          "inizio": "2026-12-26T04:30:00+01:00",
+          "data": "26/12/2026",
+          "ora": "04:30",
           "canali": [
             {
               "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-25T20:30",
+              "orario": "2026-12-26T04:30",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Basket] NBA: L.A. Lakers-Philadelphia",
+          "titolo": "[Calcio] Premier League: Aston Villa-Leeds United",
+          "categoria": "Calcio",
+          "sottocartella": "Premier League",
+          "sport": "Calcio",
+          "competizione": "Premier League",
+          "evento": "Aston Villa-Leeds United",
+          "inizio": "2026-12-26T13:30:00+01:00",
+          "data": "26/12/2026",
+          "ora": "13:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-26T13:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Premier League: Tottenham-Bournemouth",
+          "categoria": "Calcio",
+          "sottocartella": "Premier League",
+          "sport": "Calcio",
+          "competizione": "Premier League",
+          "evento": "Tottenham-Bournemouth",
+          "inizio": "2026-12-26T16:00:00+01:00",
+          "data": "26/12/2026",
+          "ora": "16:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-26T16:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Volley] Serie A1: Macerata-San Giovanni in Marignano",
+          "categoria": "Volley",
+          "sottocartella": "Serie A1 femminile",
+          "sport": "Pallavolo femminile",
+          "competizione": "Serie A1",
+          "evento": "Macerata-San Giovanni in Marignano",
+          "inizio": "2026-12-26T16:00:00+01:00",
+          "data": "26/12/2026",
+          "ora": "16:00",
+          "canali": [
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-26T16:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Avellino vs Juve Stabia",
+          "categoria": "Calcio",
+          "sottocartella": "Serie B",
+          "sport": "Calcio",
+          "competizione": "Serie B",
+          "evento": "Avellino vs Juve Stabia",
+          "inizio": "2026-12-26T17:15:00+01:00",
+          "data": "26/12/2026",
+          "ora": "17:15",
+          "canali": [
+            {
+              "nome": "DAZN Italia",
+              "numero": "",
+              "tipo": "streaming",
+              "orario": "2026-12-26T17:15",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "LAB Channel",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-26T17:15",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "DAZN",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-26T17:15",
+              "fonte": "virgilio"
+            }
+          ],
+          "canali_mondo": [
+            {
+              "paese": "Italia",
+              "canali": [
+                "DAZN Italia",
+                "LAB Channel"
+              ]
+            },
+            {
+              "paese": "San Marino",
+              "canali": [
+                "DAZN Italia",
+                "LAB Channel"
+              ]
+            }
+          ],
+          "fonte": "LiveSoccerTV"
+        },
+        {
+          "titolo": "[Calcio] Premier League: Hull City-Liverpool",
+          "categoria": "Calcio",
+          "sottocartella": "Premier League",
+          "sport": "Calcio",
+          "competizione": "Premier League",
+          "evento": "Hull City-Liverpool",
+          "inizio": "2026-12-26T18:30:00+01:00",
+          "data": "26/12/2026",
+          "ora": "18:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-26T18:30",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-12-26T18:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Volley] SuperLega: Civitanova-Verona",
+          "categoria": "Volley",
+          "sottocartella": "SuperLega",
+          "sport": "Pallavolo maschile",
+          "competizione": "SuperLega",
+          "evento": "Civitanova-Verona",
+          "inizio": "2026-12-26T18:30:00+01:00",
+          "data": "26/12/2026",
+          "ora": "18:30",
+          "canali": [
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-26T18:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Serie A: Virtus Bologna-Derthona Tortona",
           "categoria": "Basket",
-          "sottocartella": "NBA",
+          "sottocartella": "Serie A",
           "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "L.A. Lakers-Philadelphia",
-          "inizio": "2026-12-25T23:00:00+01:00",
-          "data": "25/12/2026",
-          "ora": "23:00",
+          "competizione": "Serie A",
+          "evento": "Virtus Bologna-Derthona Tortona",
+          "inizio": "2026-12-26T20:00:00+01:00",
+          "data": "26/12/2026",
+          "ora": "20:00",
           "canali": [
             {
               "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-25T23:00",
+              "orario": "2026-12-26T20:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Basket] NBA: L.A. Lakers-Philadelphia 76ers",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "L.A. Lakers-Philadelphia 76ers",
-          "inizio": "2026-12-25T23:00:00+01:00",
-          "data": "25/12/2026",
-          "ora": "23:00",
+          "titolo": "[Calcio] Premier League: Newcastle-Manchester City",
+          "categoria": "Calcio",
+          "sottocartella": "Premier League",
+          "sport": "Calcio",
+          "competizione": "Premier League",
+          "evento": "Newcastle-Manchester City",
+          "inizio": "2026-12-26T21:00:00+01:00",
+          "data": "26/12/2026",
+          "ora": "21:00",
           "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-26T21:00",
+              "fonte": "virgilio"
+            },
             {
               "nome": "Sky Sport 1",
               "numero": "201",
               "tipo": "diretta",
-              "orario": "2026-12-25T23:00",
+              "orario": "2026-12-26T21:00",
               "fonte": "virgilio"
             }
           ],
@@ -243,7 +371,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 32,
+      "totale": 34,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -4179,6 +4307,12 @@
               ],
               "canali_mondo": [
                 {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "Onefootball"
+                  ]
+                },
+                {
                   "paese": "Italia",
                   "canali": [
                     "DAZN Italia",
@@ -4230,6 +4364,12 @@
               ],
               "canali_mondo": [
                 {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "Onefootball"
+                  ]
+                },
+                {
                   "paese": "Italia",
                   "canali": [
                     "DAZN Italia",
@@ -4280,6 +4420,12 @@
                 }
               ],
               "canali_mondo": [
+                {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "Onefootball"
+                  ]
+                },
                 {
                   "paese": "Italia",
                   "canali": [
@@ -4428,105 +4574,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Sporttv"
-                  ]
-                },
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -4555,99 +4603,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             }
           ]
@@ -4880,7 +4836,7 @@
         },
         {
           "nome": "Premier League",
-          "totale": 10,
+          "totale": 11,
           "eventi": [
             {
               "titolo": "Premier League: Aston Villa-Leeds United",
@@ -5126,6 +5082,61 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Leeds-Everton",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Leeds-Everton",
+              "inizio": "2027-01-01T21:00:00+01:00",
+              "data": "01/01/2027",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-01T21:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2027-01-01T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Saudi League",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Saudi League: Al Nassr-Al Hilal",
+              "categoria": "Calcio",
+              "sottocartella": "Saudi League",
+              "sport": "Calcio",
+              "competizione": "Saudi League",
+              "evento": "Al Nassr-Al Hilal",
+              "inizio": "2027-01-01T17:30:00+01:00",
+              "data": "01/01/2027",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-01T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         }
@@ -5133,138 +5144,12 @@
     },
     {
       "nome": "Basket",
-      "totale": 27,
+      "totale": 21,
       "sottocartelle": [
         {
           "nome": "NBA",
-          "totale": 16,
+          "totale": 10,
           "eventi": [
-            {
-              "titolo": "NBA: New York Knicks-San Antonio Spurs",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "New York Knicks-San Antonio Spurs",
-              "inizio": "2026-12-25T18:00:00+01:00",
-              "data": "25/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-25T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: New York-San Antonio",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "New York-San Antonio",
-              "inizio": "2026-12-25T18:00:00+01:00",
-              "data": "25/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-25T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: Boston Celtics-Miami Heat",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Boston Celtics-Miami Heat",
-              "inizio": "2026-12-25T20:30:00+01:00",
-              "data": "25/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-25T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: Boston-Miami",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Boston-Miami",
-              "inizio": "2026-12-25T20:30:00+01:00",
-              "data": "25/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-25T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: L.A. Lakers-Philadelphia",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "L.A. Lakers-Philadelphia",
-              "inizio": "2026-12-25T23:00:00+01:00",
-              "data": "25/12/2026",
-              "ora": "23:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-25T23:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: L.A. Lakers-Philadelphia 76ers",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "L.A. Lakers-Philadelphia 76ers",
-              "inizio": "2026-12-25T23:00:00+01:00",
-              "data": "25/12/2026",
-              "ora": "23:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-25T23:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "NBA: Minnesota-Oklahoma City",
               "categoria": "Basket",
