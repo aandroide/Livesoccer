@@ -1,158 +1,16 @@
 {
-  "aggiornato": "2026-12-26T17:42:36+01:00",
+  "aggiornato": "2026-12-26T21:40:10+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 70,
+  "totale": 65,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 7,
+      "totale": 2,
       "eventi": [
-        {
-          "titolo": "[Calcio] Premier League: Tottenham-Bournemouth",
-          "categoria": "Calcio",
-          "sottocartella": "Premier League",
-          "sport": "Calcio",
-          "competizione": "Premier League",
-          "evento": "Tottenham-Bournemouth",
-          "inizio": "2026-12-26T16:00:00+01:00",
-          "data": "26/12/2026",
-          "ora": "16:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Calcio",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-26T16:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Volley] Serie A1: Macerata-San Giovanni in Marignano",
-          "categoria": "Volley",
-          "sottocartella": "Serie A1 femminile",
-          "sport": "Pallavolo femminile",
-          "competizione": "Serie A1",
-          "evento": "Macerata-San Giovanni in Marignano",
-          "inizio": "2026-12-26T16:00:00+01:00",
-          "data": "26/12/2026",
-          "ora": "16:00",
-          "canali": [
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-26T16:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Avellino vs Juve Stabia",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Avellino vs Juve Stabia",
-          "inizio": "2026-12-26T17:15:00+01:00",
-          "data": "26/12/2026",
-          "ora": "17:15",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-26T17:15",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-26T17:15",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-26T17:15",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Calcio] Premier League: Hull City-Liverpool",
-          "categoria": "Calcio",
-          "sottocartella": "Premier League",
-          "sport": "Calcio",
-          "competizione": "Premier League",
-          "evento": "Hull City-Liverpool",
-          "inizio": "2026-12-26T18:30:00+01:00",
-          "data": "26/12/2026",
-          "ora": "18:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Calcio",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-26T18:30",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-26T18:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Volley] SuperLega: Civitanova-Verona",
-          "categoria": "Volley",
-          "sottocartella": "SuperLega",
-          "sport": "Pallavolo maschile",
-          "competizione": "SuperLega",
-          "evento": "Civitanova-Verona",
-          "inizio": "2026-12-26T18:30:00+01:00",
-          "data": "26/12/2026",
-          "ora": "18:30",
-          "canali": [
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-26T18:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Basket] Serie A: Virtus Bologna-Derthona Tortona",
           "categoria": "Basket",
@@ -308,7 +166,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 33,
+      "totale": 30,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -327,6 +185,13 @@
               "canali": [
                 {
                   "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2027-01-02T12:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "DAZN1",
                   "numero": "",
                   "tipo": "streaming",
                   "orario": "2027-01-02T12:30",
@@ -507,6 +372,12 @@
                   ]
                 },
                 {
+                  "paese": "Croazia",
+                  "canali": [
+                    "Arena Sport 2 Croatia"
+                  ]
+                },
+                {
                   "paese": "Cuba",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -575,6 +446,7 @@
                 {
                   "paese": "Finlandia",
                   "canali": [
+                    "MTV Urheilu 1",
                     "MTV Katsomo"
                   ]
                 },
@@ -634,6 +506,12 @@
                   ]
                 },
                 {
+                  "paese": "Ungheria",
+                  "canali": [
+                    "Arena4"
+                  ]
+                },
+                {
                   "paese": "Islanda",
                   "canali": [
                     "Livey"
@@ -675,7 +553,8 @@
                 {
                   "paese": "Italia",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "DAZN1"
                   ]
                 },
                 {
@@ -856,6 +735,12 @@
                   ]
                 },
                 {
+                  "paese": "Polonia",
+                  "canali": [
+                    "Eleven Sports 3 Poland"
+                  ]
+                },
+                {
                   "paese": "Porto Rico",
                   "canali": [
                     "Peacock",
@@ -897,7 +782,8 @@
                 {
                   "paese": "San Marino",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "DAZN1"
                   ]
                 },
                 {
@@ -1073,6 +959,13 @@
               "canali": [
                 {
                   "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2027-01-02T15:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "DAZN1",
                   "numero": "",
                   "tipo": "streaming",
                   "orario": "2027-01-02T15:00",
@@ -1253,6 +1146,12 @@
                   ]
                 },
                 {
+                  "paese": "Croazia",
+                  "canali": [
+                    "Arena Sport 3 Croatia"
+                  ]
+                },
+                {
                   "paese": "Cuba",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -1323,6 +1222,7 @@
                 {
                   "paese": "Finlandia",
                   "canali": [
+                    "MTV Urheilu 1",
                     "MTV Katsomo"
                   ]
                 },
@@ -1388,6 +1288,12 @@
                   ]
                 },
                 {
+                  "paese": "Ungheria",
+                  "canali": [
+                    "Arena4"
+                  ]
+                },
+                {
                   "paese": "Islanda",
                   "canali": [
                     "Livey"
@@ -1429,7 +1335,8 @@
                 {
                   "paese": "Italia",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "DAZN1"
                   ]
                 },
                 {
@@ -1604,6 +1511,12 @@
                   ]
                 },
                 {
+                  "paese": "Polonia",
+                  "canali": [
+                    "Eleven Sports 2 Poland"
+                  ]
+                },
+                {
                   "paese": "Porto Rico",
                   "canali": [
                     "Peacock",
@@ -1645,7 +1558,8 @@
                 {
                   "paese": "San Marino",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "DAZN1"
                   ]
                 },
                 {
@@ -1818,6 +1732,20 @@
                   "tipo": "streaming",
                   "orario": "2027-01-02T15:00",
                   "fonte": "livesoccer"
+                },
+                {
+                  "nome": "Sky Sport 251",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-02T15:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-02T15:00",
+                  "fonte": "livesoccer"
                 }
               ],
               "canali_mondo": [
@@ -1987,6 +1915,12 @@
                   ]
                 },
                 {
+                  "paese": "Croazia",
+                  "canali": [
+                    "Arena Sport 6 Croatia"
+                  ]
+                },
+                {
                   "paese": "Cuba",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -2048,6 +1982,7 @@
                 {
                   "paese": "Finlandia",
                   "canali": [
+                    "MTV Max",
                     "MTV Katsomo"
                   ]
                 },
@@ -2148,7 +2083,9 @@
                 {
                   "paese": "Italia",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "Sky Sport 251",
+                    "Sky Sport Calcio"
                   ]
                 },
                 {
@@ -2322,6 +2259,12 @@
                   ]
                 },
                 {
+                  "paese": "Polonia",
+                  "canali": [
+                    "Eleven Sports 3 Poland"
+                  ]
+                },
+                {
                   "paese": "Porto Rico",
                   "canali": [
                     "Peacock",
@@ -2363,7 +2306,9 @@
                 {
                   "paese": "San Marino",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "Sky Sport 251",
+                    "Sky Sport Calcio"
                   ]
                 },
                 {
@@ -2526,6 +2471,13 @@
               "canali": [
                 {
                   "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2027-01-02T18:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "DAZN1",
                   "numero": "",
                   "tipo": "streaming",
                   "orario": "2027-01-02T18:00",
@@ -2708,6 +2660,12 @@
                   ]
                 },
                 {
+                  "paese": "Croazia",
+                  "canali": [
+                    "Arena Sport 2 Croatia"
+                  ]
+                },
+                {
                   "paese": "Cuba",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -2778,6 +2736,7 @@
                 {
                   "paese": "Finlandia",
                   "canali": [
+                    "MTV Urheilu 1",
                     "MTV Katsomo"
                   ]
                 },
@@ -2884,7 +2843,8 @@
                 {
                   "paese": "Italia",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "DAZN1"
                   ]
                 },
                 {
@@ -3066,6 +3026,12 @@
                   ]
                 },
                 {
+                  "paese": "Polonia",
+                  "canali": [
+                    "Eleven Sports 1 Poland"
+                  ]
+                },
+                {
                   "paese": "Porto Rico",
                   "canali": [
                     "Peacock",
@@ -3107,7 +3073,8 @@
                 {
                   "paese": "San Marino",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "DAZN1"
                   ]
                 },
                 {
@@ -3285,6 +3252,20 @@
                   "nome": "DAZN Italia",
                   "numero": "",
                   "tipo": "streaming",
+                  "orario": "2027-01-02T20:45",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "Sky Sport 251",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-02T20:45",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
                   "orario": "2027-01-02T20:45",
                   "fonte": "livesoccer"
                 }
@@ -3466,6 +3447,12 @@
                   ]
                 },
                 {
+                  "paese": "Croazia",
+                  "canali": [
+                    "Arena Sport 1 Croatia"
+                  ]
+                },
+                {
                   "paese": "Cuba",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -3536,6 +3523,7 @@
                 {
                   "paese": "Finlandia",
                   "canali": [
+                    "MTV Urheilu 1",
                     "MTV Katsomo"
                   ]
                 },
@@ -3640,7 +3628,9 @@
                 {
                   "paese": "Italia",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "Sky Sport 251",
+                    "Sky Sport Calcio"
                   ]
                 },
                 {
@@ -3822,6 +3812,12 @@
                   ]
                 },
                 {
+                  "paese": "Polonia",
+                  "canali": [
+                    "Eleven Sports 1 Poland"
+                  ]
+                },
+                {
                   "paese": "Porto Rico",
                   "canali": [
                     "CBS Sports Network",
@@ -3865,7 +3861,9 @@
                 {
                   "paese": "San Marino",
                   "canali": [
-                    "DAZN Italia"
+                    "DAZN Italia",
+                    "Sky Sport 251",
+                    "Sky Sport Calcio"
                   ]
                 },
                 {
@@ -4034,59 +4032,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 12,
+          "totale": 11,
           "eventi": [
-            {
-              "titolo": "Serie B: Avellino vs Juve Stabia",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Avellino vs Juve Stabia",
-              "inizio": "2026-12-26T17:15:00+01:00",
-              "data": "26/12/2026",
-              "ora": "17:15",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-26T17:15",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-26T17:15",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-26T17:15",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Modena vs Palermo",
               "categoria": "Calcio",
@@ -4547,7 +4494,105 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [],
+              "canali_mondo": [
+                {
+                  "paese": "Bielorussia",
+                  "canali": [
+                    "Sporttv"
+                  ]
+                },
+                {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Moja TV",
+                    "Arena Sport 2P",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Gran Bretagna",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Irlanda",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Israele",
+                  "canali": [
+                    "5 Live"
+                  ]
+                },
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Liechtenstein",
+                  "canali": [
+                    "Blue Sport",
+                    "Blue Sport 2 Live"
+                  ]
+                },
+                {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "MaxTV Go",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Russia",
+                  "canali": [
+                    "Телеканал Футбол"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Svizzera",
+                  "canali": [
+                    "Blue Sport",
+                    "Blue Sport 2 Live"
+                  ]
+                },
+                {
+                  "paese": "USA",
+                  "canali": [
+                    "Fox Soccer Plus",
+                    "fuboTV",
+                    "DCTV",
+                    "FOX One"
+                  ]
+                }
+              ],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -4576,7 +4621,99 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [],
+              "canali_mondo": [
+                {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Moja TV",
+                    "Arena Sport 2P",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Gran Bretagna",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Irlanda",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Israele",
+                  "canali": [
+                    "5Stars"
+                  ]
+                },
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Liechtenstein",
+                  "canali": [
+                    "Blue Sport 3 Live",
+                    "Blue Sport"
+                  ]
+                },
+                {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "MaxTV Go",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Russia",
+                  "canali": [
+                    "Телеканал Футбол"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Svizzera",
+                  "canali": [
+                    "Blue Sport 3 Live",
+                    "Blue Sport"
+                  ]
+                },
+                {
+                  "paese": "USA",
+                  "canali": [
+                    "Fox Soccer Plus",
+                    "fuboTV",
+                    "DCTV",
+                    "FOX One"
+                  ]
+                }
+              ],
               "fonte": "LiveSoccerTV"
             }
           ]
@@ -4809,57 +4946,8 @@
         },
         {
           "nome": "Premier League",
-          "totale": 10,
+          "totale": 8,
           "eventi": [
-            {
-              "titolo": "Premier League: Tottenham-Bournemouth",
-              "categoria": "Calcio",
-              "sottocartella": "Premier League",
-              "sport": "Calcio",
-              "competizione": "Premier League",
-              "evento": "Tottenham-Bournemouth",
-              "inizio": "2026-12-26T16:00:00+01:00",
-              "data": "26/12/2026",
-              "ora": "16:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Calcio",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-26T16:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Premier League: Hull City-Liverpool",
-              "categoria": "Calcio",
-              "sottocartella": "Premier League",
-              "sport": "Calcio",
-              "competizione": "Premier League",
-              "evento": "Hull City-Liverpool",
-              "inizio": "2026-12-26T18:30:00+01:00",
-              "data": "26/12/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Calcio",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-26T18:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-26T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Premier League: Newcastle-Manchester City",
               "categoria": "Calcio",
@@ -5532,33 +5620,12 @@
     },
     {
       "nome": "Volley",
-      "totale": 3,
+      "totale": 1,
       "sottocartelle": [
         {
           "nome": "Serie A1 femminile",
-          "totale": 2,
+          "totale": 1,
           "eventi": [
-            {
-              "titolo": "Serie A1: Macerata-San Giovanni in Marignano",
-              "categoria": "Volley",
-              "sottocartella": "Serie A1 femminile",
-              "sport": "Pallavolo femminile",
-              "competizione": "Serie A1",
-              "evento": "Macerata-San Giovanni in Marignano",
-              "inizio": "2026-12-26T16:00:00+01:00",
-              "data": "26/12/2026",
-              "ora": "16:00",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-26T16:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Serie A1: Firenze-Scandicci",
               "categoria": "Volley",
@@ -5575,33 +5642,6 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-27T15:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "SuperLega",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "SuperLega: Civitanova-Verona",
-              "categoria": "Volley",
-              "sottocartella": "SuperLega",
-              "sport": "Pallavolo maschile",
-              "competizione": "SuperLega",
-              "evento": "Civitanova-Verona",
-              "inizio": "2026-12-26T18:30:00+01:00",
-              "data": "26/12/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-26T18:30",
                   "fonte": "virgilio"
                 }
               ],
