@@ -1,314 +1,148 @@
 {
-  "aggiornato": "2026-12-27T20:51:53+01:00",
+  "aggiornato": "2026-12-28T00:20:18+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 69,
+  "totale": 89,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 4,
+      "totale": 5,
       "eventi": [
         {
-          "titolo": "[Calcio] Serie B: Sampdoria vs Verona",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Sampdoria vs Verona",
-          "inizio": "2026-12-27T19:30:00+01:00",
-          "data": "27/12/2026",
-          "ora": "19:30",
+          "titolo": "[Basket] NBA: Boston-Cleveland",
+          "categoria": "Basket",
+          "sottocartella": "NBA",
+          "sport": "Basket",
+          "competizione": "NBA",
+          "evento": "Boston-Cleveland",
+          "inizio": "2026-12-28T02:00:00+01:00",
+          "data": "28/12/2026",
+          "ora": "02:00",
           "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-27T19:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-27T19:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-27T19:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Bosnia ed Erzegovina",
-              "canali": [
-                "Moja TV",
-                "Arena Sport 2P",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Gran Bretagna",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Irlanda",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Israele",
-              "canali": [
-                "5Stars"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Liechtenstein",
-              "canali": [
-                "Blue Sport 3 Live",
-                "Blue Sport"
-              ]
-            },
-            {
-              "paese": "Macedonia",
-              "canali": [
-                "Arena Sport 2 Serbia",
-                "MaxTV Go",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Montenegro",
-              "canali": [
-                "Arena Sport 2 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Russia",
-              "canali": [
-                "Телеканал Футбол"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Serbia",
-              "canali": [
-                "Arena Sport 2 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Svizzera",
-              "canali": [
-                "Blue Sport 3 Live",
-                "Blue Sport"
-              ]
-            },
-            {
-              "paese": "USA",
-              "canali": [
-                "Fox Soccer Plus",
-                "fuboTV",
-                "DCTV",
-                "FOX One"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Calcio] Premier League: Crystal Palace-Arsenal",
-          "categoria": "Calcio",
-          "sottocartella": "Premier League",
-          "sport": "Calcio",
-          "competizione": "Premier League",
-          "evento": "Crystal Palace-Arsenal",
-          "inizio": "2026-12-27T20:00:00+01:00",
-          "data": "27/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Calcio",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-27T20:00",
-              "fonte": "virgilio"
-            },
             {
               "nome": "Sky Sport 1",
               "numero": "201",
               "tipo": "diretta",
-              "orario": "2026-12-27T20:00",
+              "orario": "2026-12-28T02:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Altri sport] United Rugby Championship: Munster-Leinster",
+          "titolo": "[Basket] NBA: Denver-Minnesota",
+          "categoria": "Basket",
+          "sottocartella": "NBA",
+          "sport": "Basket",
+          "competizione": "NBA",
+          "evento": "Denver-Minnesota",
+          "inizio": "2026-12-28T04:30:00+01:00",
+          "data": "28/12/2026",
+          "ora": "04:30",
+          "canali": [
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-12-28T04:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Coppa del Mondo – Gosau: Slalom Gigante F (1a manche): 1a manche",
           "categoria": "Altri sport",
-          "sottocartella": "Rugby",
-          "sport": "Rugby",
-          "competizione": "United Rugby Championship",
-          "evento": "Munster-Leinster",
-          "inizio": "2026-12-27T20:45:00+01:00",
-          "data": "27/12/2026",
-          "ora": "20:45",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo – Gosau",
+          "evento": "Slalom Gigante F (1a manche): 1a manche",
+          "inizio": "2026-12-28T10:00:00+01:00",
+          "data": "28/12/2026",
+          "ora": "10:00",
           "canali": [
             {
-              "nome": "Sky Sport Arena",
+              "nome": "Eurosport",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-27T20:45",
+              "orario": "2026-12-28T10:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "HBO Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-28T10:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Serie B: Modena vs Palermo",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Modena vs Palermo",
-          "inizio": "2026-12-27T23:30:00+01:00",
-          "data": "27/12/2026",
-          "ora": "23:30",
+          "titolo": "[Altri sport] Coppa del Mondo: Bormio. Discesa Libera M",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo",
+          "evento": "Bormio. Discesa Libera M",
+          "inizio": "2026-12-28T11:30:00+01:00",
+          "data": "28/12/2026",
+          "ora": "11:30",
           "canali": [
             {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-27T23:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
+              "nome": "Eurosport",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-27T23:30",
-              "fonte": "livesoccer"
+              "orario": "2026-12-28T11:30",
+              "fonte": "virgilio"
             },
             {
-              "nome": "DAZN",
+              "nome": "HBO Max",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-27T12:30",
+              "orario": "2026-12-28T11:30",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Rai 2",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-28T11:30",
               "fonte": "virgilio"
             }
           ],
-          "canali_mondo": [
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Coppa del Mondo – Gosau: Slalom Gigante F (2a manche): 2a manche",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo – Gosau",
+          "evento": "Slalom Gigante F (2a manche): 2a manche",
+          "inizio": "2026-12-28T13:00:00+01:00",
+          "data": "28/12/2026",
+          "ora": "13:00",
+          "canali": [
             {
-              "paese": "Bosnia ed Erzegovina",
-              "canali": [
-                "Moja TV",
-                "Arena Sport 2P",
-                "Arena Cloud"
-              ]
+              "nome": "Eurosport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-28T13:00",
+              "fonte": "virgilio"
             },
             {
-              "paese": "Gran Bretagna",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Irlanda",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Israele",
-              "canali": [
-                "5 Live"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Liechtenstein",
-              "canali": [
-                "Blue Sport",
-                "Blue Sport 1 Live"
-              ]
-            },
-            {
-              "paese": "Macedonia",
-              "canali": [
-                "Arena Sport 2 Serbia",
-                "MaxTV Go",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Montenegro",
-              "canali": [
-                "Arena Sport 2 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Serbia",
-              "canali": [
-                "Arena Sport 2 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Svizzera",
-              "canali": [
-                "Blue Sport",
-                "Blue Sport 1 Live"
-              ]
-            },
-            {
-              "paese": "USA",
-              "canali": [
-                "Fox Soccer Plus",
-                "fuboTV",
-                "DCTV",
-                "FOX One"
-              ]
+              "nome": "HBO Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-28T13:00",
+              "fonte": "virgilio"
             }
           ],
-          "fonte": "LiveSoccerTV"
+          "fonte": "Virgilio Sport"
         }
       ]
     },
@@ -416,11 +250,11 @@
     },
     {
       "nome": "Calcio",
-      "totale": 33,
+      "totale": 46,
       "sottocartelle": [
         {
           "nome": "Serie A",
-          "totale": 5,
+          "totale": 10,
           "eventi": [
             {
               "titolo": "Serie A: Cagliari vs Genoa",
@@ -943,6 +777,12 @@
                   ]
                 },
                 {
+                  "paese": "Paesi Bassi",
+                  "canali": [
+                    "Ziggo Sport 2"
+                  ]
+                },
+                {
                   "paese": "Nuova Zelanda",
                   "canali": [
                     "beIN Sports Connect New Zealand"
@@ -1031,6 +871,13 @@
                   ]
                 },
                 {
+                  "paese": "Russia",
+                  "canali": [
+                    "Матч! Футбол 1",
+                    "matchtv.ru"
+                  ]
+                },
+                {
                   "paese": "Saint Barthelemy",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -1074,6 +921,12 @@
                   "paese": "Slovacchia",
                   "canali": [
                     "Sport 1 SK"
+                  ]
+                },
+                {
+                  "paese": "Slovenia",
+                  "canali": [
+                    "Arena Sport 1 Premium"
                   ]
                 },
                 {
@@ -1133,7 +986,8 @@
                 {
                   "paese": "Svezia",
                   "canali": [
-                    "TV4 Play"
+                    "TV4 Play",
+                    "TV4 Fotball"
                   ]
                 },
                 {
@@ -1625,6 +1479,12 @@
                   ]
                 },
                 {
+                  "paese": "Israele",
+                  "canali": [
+                    "Sport 6"
+                  ]
+                },
+                {
                   "paese": "Italia",
                   "canali": [
                     "DAZN Italia",
@@ -1745,6 +1605,12 @@
                   ]
                 },
                 {
+                  "paese": "Paesi Bassi",
+                  "canali": [
+                    "Ziggo Sport 2"
+                  ]
+                },
+                {
                   "paese": "Nuova Zelanda",
                   "canali": [
                     "beIN Sports Connect New Zealand"
@@ -1833,6 +1699,13 @@
                   ]
                 },
                 {
+                  "paese": "Russia",
+                  "canali": [
+                    "Матч! Футбол 1",
+                    "matchtv.ru"
+                  ]
+                },
+                {
                   "paese": "Saint Barthelemy",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -1876,6 +1749,12 @@
                   "paese": "Slovacchia",
                   "canali": [
                     "Sport 1 SK"
+                  ]
+                },
+                {
+                  "paese": "Slovenia",
+                  "canali": [
+                    "Arena Sport 2 Slovenia"
                   ]
                 },
                 {
@@ -1928,7 +1807,8 @@
                 {
                   "paese": "Svezia",
                   "canali": [
-                    "TV4 Play"
+                    "TV4 Play",
+                    "TV4 Fotball"
                   ]
                 },
                 {
@@ -2183,6 +2063,7 @@
                 {
                   "paese": "Brasile",
                   "canali": [
+                    "ESPN2 Brazil",
                     "Disney+ Premium Brazil"
                   ]
                 },
@@ -2622,6 +2503,13 @@
                   ]
                 },
                 {
+                  "paese": "Russia",
+                  "canali": [
+                    "Матч! Футбол 3",
+                    "matchtv.ru"
+                  ]
+                },
+                {
                   "paese": "Saint Barthelemy",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -2714,7 +2602,8 @@
                 {
                   "paese": "Svezia",
                   "canali": [
-                    "TV4 Play"
+                    "TV4 Play",
+                    "TV4 Sportkanalen"
                   ]
                 },
                 {
@@ -3162,6 +3051,12 @@
                   ]
                 },
                 {
+                  "paese": "Ungheria",
+                  "canali": [
+                    "Match4"
+                  ]
+                },
+                {
                   "paese": "Islanda",
                   "canali": [
                     "Livey"
@@ -3198,6 +3093,12 @@
                   "paese": "Irlanda",
                   "canali": [
                     "DAZN UK"
+                  ]
+                },
+                {
+                  "paese": "Israele",
+                  "canali": [
+                    "Sport 2"
                   ]
                 },
                 {
@@ -3328,6 +3229,12 @@
                   ]
                 },
                 {
+                  "paese": "Paesi Bassi",
+                  "canali": [
+                    "Ziggo Sport"
+                  ]
+                },
+                {
                   "paese": "Nuova Zelanda",
                   "canali": [
                     "beIN Sports Connect New Zealand"
@@ -3416,6 +3323,13 @@
                   ]
                 },
                 {
+                  "paese": "Russia",
+                  "canali": [
+                    "Матч! Футбол 1",
+                    "matchtv.ru"
+                  ]
+                },
+                {
                   "paese": "Saint Barthelemy",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -3459,6 +3373,12 @@
                   "paese": "Slovacchia",
                   "canali": [
                     "Sport 1 SK"
+                  ]
+                },
+                {
+                  "paese": "Slovenia",
+                  "canali": [
+                    "Arena Sport 2 Slovenia"
                   ]
                 },
                 {
@@ -3518,7 +3438,8 @@
                 {
                   "paese": "Svezia",
                   "canali": [
-                    "TV4 Play"
+                    "TV4 Play",
+                    "TV4 Fotball"
                   ]
                 },
                 {
@@ -3992,6 +3913,12 @@
                   ]
                 },
                 {
+                  "paese": "Ungheria",
+                  "canali": [
+                    "Match4"
+                  ]
+                },
+                {
                   "paese": "Islanda",
                   "canali": [
                     "Livey"
@@ -4030,6 +3957,12 @@
                     "DAZN UK",
                     "TNT Sports 2",
                     "HBO Max"
+                  ]
+                },
+                {
+                  "paese": "Israele",
+                  "canali": [
+                    "Sport 2"
                   ]
                 },
                 {
@@ -4163,6 +4096,12 @@
                   ]
                 },
                 {
+                  "paese": "Paesi Bassi",
+                  "canali": [
+                    "Ziggo Sport 2"
+                  ]
+                },
+                {
                   "paese": "Nuova Zelanda",
                   "canali": [
                     "beIN Sports Connect New Zealand"
@@ -4253,6 +4192,13 @@
                   ]
                 },
                 {
+                  "paese": "Russia",
+                  "canali": [
+                    "Матч! Футбол 1",
+                    "matchtv.ru"
+                  ]
+                },
+                {
                   "paese": "Saint Barthelemy",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -4299,6 +4245,12 @@
                   "paese": "Slovacchia",
                   "canali": [
                     "Sport 1 SK"
+                  ]
+                },
+                {
+                  "paese": "Slovenia",
+                  "canali": [
+                    "Arena Sport 1 Premium"
                   ]
                 },
                 {
@@ -4359,7 +4311,8 @@
                 {
                   "paese": "Svezia",
                   "canali": [
-                    "TV4 Play"
+                    "TV4 Play",
+                    "TV4 Fotball"
                   ]
                 },
                 {
@@ -4449,141 +4402,132 @@
                 }
               ],
               "fonte": "LiveSoccerTV"
-            }
-          ]
-        },
-        {
-          "nome": "Serie B",
-          "totale": 7,
-          "eventi": [
+            },
             {
-              "titolo": "Serie B: Sampdoria vs Verona",
+              "titolo": "Serie A: Inter-Sassuolo",
               "categoria": "Calcio",
-              "sottocartella": "Serie B",
+              "sottocartella": "Serie A",
               "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Sampdoria vs Verona",
-              "inizio": "2026-12-27T19:30:00+01:00",
-              "data": "27/12/2026",
-              "ora": "19:30",
+              "competizione": "Serie A",
+              "evento": "Inter-Sassuolo",
+              "inizio": "2027-01-03T12:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "12:30",
               "canali": [
                 {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-27T19:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
+                  "nome": "DAZN",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-27T19:30",
-                  "fonte": "livesoccer"
+                  "orario": "2027-01-03T12:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Como-Lecce",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Como-Lecce",
+              "inizio": "2027-01-03T15:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Udinese-Atalanta",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Udinese-Atalanta",
+              "inizio": "2027-01-03T15:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Parma-Napoli",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Parma-Napoli",
+              "inizio": "2027-01-03T18:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "Sky",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T18:00",
+                  "fonte": "virgilio"
                 },
                 {
                   "nome": "DAZN",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-27T19:30",
+                  "orario": "2027-01-03T18:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T18:00",
                   "fonte": "virgilio"
                 }
               ],
-              "canali_mondo": [
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Bologna-Juventus",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Bologna-Juventus",
+              "inizio": "2027-01-03T20:45:00+01:00",
+              "data": "03/01/2027",
+              "ora": "20:45",
+              "canali": [
                 {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T20:45",
+                  "fonte": "virgilio"
                 }
               ],
-              "fonte": "LiveSoccerTV"
-            },
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Serie B",
+          "totale": 6,
+          "eventi": [
             {
               "titolo": "Serie B: Modena vs Palermo",
               "categoria": "Calcio",
@@ -4608,13 +4552,6 @@
                   "tipo": "diretta",
                   "orario": "2026-12-27T23:30",
                   "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-27T12:30",
-                  "fonte": "virgilio"
                 }
               ],
               "canali_mondo": [
@@ -4624,6 +4561,12 @@
                     "Moja TV",
                     "Arena Sport 2P",
                     "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Brasile",
+                  "canali": [
+                    "SportyNet"
                   ]
                 },
                 {
@@ -4948,7 +4891,7 @@
         },
         {
           "nome": "Serie C",
-          "totale": 7,
+          "totale": 15,
           "eventi": [
             {
               "titolo": "Serie C: Forlì vs Sambenedettese",
@@ -5211,41 +5154,181 @@
                 }
               ],
               "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Premier League",
-          "totale": 10,
-          "eventi": [
+            },
             {
-              "titolo": "Premier League: Crystal Palace-Arsenal",
+              "titolo": "Serie C: Cavese-Bari",
               "categoria": "Calcio",
-              "sottocartella": "Premier League",
+              "sottocartella": "Serie C",
               "sport": "Calcio",
-              "competizione": "Premier League",
-              "evento": "Crystal Palace-Arsenal",
-              "inizio": "2026-12-27T20:00:00+01:00",
-              "data": "27/12/2026",
-              "ora": "20:00",
+              "competizione": "Serie C",
+              "evento": "Cavese-Bari",
+              "inizio": "2027-01-03T12:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "12:30",
               "canali": [
                 {
                   "nome": "Sky Sport Calcio",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-27T20:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-27T20:00",
+                  "orario": "2027-01-03T12:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Serie C: Foggia-Crotone",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Foggia-Crotone",
+              "inizio": "2027-01-03T12:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "12:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T12:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Lumezzane-Ospitaletto F.",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Lumezzane-Ospitaletto F.",
+              "inizio": "2027-01-03T12:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "12:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T12:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Atalanta U23-Vado",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Atalanta U23-Vado",
+              "inizio": "2027-01-03T14:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "14:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T14:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Gubbio-Guidonia Montecelio",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Gubbio-Guidonia Montecelio",
+              "inizio": "2027-01-03T14:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "14:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T14:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Inter U23-Catania",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Inter U23-Catania",
+              "inizio": "2027-01-03T14:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "14:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T14:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Carpi-Union Brescia",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Carpi-Union Brescia",
+              "inizio": "2027-01-03T17:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Ravenna-Reggiana",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Ravenna-Reggiana",
+              "inizio": "2027-01-03T17:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Premier League",
+          "totale": 11,
+          "eventi": [
             {
               "titolo": "Premier League: Tottenham-Brighton",
               "categoria": "Calcio",
@@ -5441,6 +5524,48 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Chelsea-Newcastle",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Chelsea-Newcastle",
+              "inizio": "2027-01-03T15:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Manchester City-Tottenham",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Manchester City-Tottenham",
+              "inizio": "2027-01-03T17:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
@@ -5543,12 +5668,66 @@
       ]
     },
     {
+      "nome": "Tennis",
+      "totale": 2,
+      "sottocartelle": [
+        {
+          "nome": "ATP & WTA",
+          "totale": 2,
+          "eventi": [
+            {
+              "titolo": "ATP & WTA",
+              "categoria": "Tennis",
+              "sottocartella": "ATP & WTA",
+              "sport": "Tennis",
+              "competizione": "ATP & WTA",
+              "evento": "ATP & WTA",
+              "inizio": "2027-01-03T02:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "02:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Tennis",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T02:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "ATP & WTA",
+              "categoria": "Tennis",
+              "sottocartella": "ATP & WTA",
+              "sport": "Tennis",
+              "competizione": "ATP & WTA",
+              "evento": "ATP & WTA",
+              "inizio": "2027-01-03T23:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "23:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Tennis",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T23:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Basket",
-      "totale": 18,
+      "totale": 21,
       "sottocartelle": [
         {
           "nome": "NBA",
-          "totale": 9,
+          "totale": 10,
           "eventi": [
             {
               "titolo": "NBA: Boston-Cleveland",
@@ -5734,6 +5913,34 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2027-01-02T02:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Denver-Detroit",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Denver-Detroit",
+              "inizio": "2027-01-03T23:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "23:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T23:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T23:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -5948,85 +6155,118 @@
               "fonte": "Virgilio Sport"
             }
           ]
-        }
-      ]
-    },
-    {
-      "nome": "Altri sport",
-      "totale": 12,
-      "sottocartelle": [
+        },
         {
-          "nome": "Rugby",
-          "totale": 3,
+          "nome": "Serie A",
+          "totale": 2,
           "eventi": [
             {
-              "titolo": "United Rugby Championship: Munster-Leinster",
-              "categoria": "Altri sport",
-              "sottocartella": "Rugby",
-              "sport": "Rugby",
-              "competizione": "United Rugby Championship",
-              "evento": "Munster-Leinster",
-              "inizio": "2026-12-27T20:45:00+01:00",
-              "data": "27/12/2026",
-              "ora": "20:45",
+              "titolo": "Serie A: Napoli-Virtus Bologna",
+              "categoria": "Basket",
+              "sottocartella": "Serie A",
+              "sport": "Basket",
+              "competizione": "Serie A",
+              "evento": "Napoli-Virtus Bologna",
+              "inizio": "2027-01-03T12:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "12:00",
               "canali": [
                 {
-                  "nome": "Sky Sport Arena",
+                  "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-27T20:45",
+                  "orario": "2027-01-03T12:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Cielo",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T12:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T12:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "United Rugby Championship: Zebre-Glasgow Warriors",
-              "categoria": "Altri sport",
-              "sottocartella": "Rugby",
-              "sport": "Rugby",
-              "competizione": "United Rugby Championship",
-              "evento": "Zebre-Glasgow Warriors",
-              "inizio": "2027-01-02T16:00:00+01:00",
-              "data": "02/01/2027",
-              "ora": "16:00",
+              "titolo": "Serie A: Reggio Emilia-Roma Basketball",
+              "categoria": "Basket",
+              "sottocartella": "Serie A",
+              "sport": "Basket",
+              "competizione": "Serie A",
+              "evento": "Reggio Emilia-Roma Basketball",
+              "inizio": "2027-01-03T19:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "19:30",
               "canali": [
                 {
-                  "nome": "Sky Sport Arena",
+                  "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2027-01-02T16:00",
+                  "orario": "2027-01-03T19:30",
                   "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "United Rugby Championship: Edinburgh-Benetton Rugby",
-              "categoria": "Altri sport",
-              "sottocartella": "Rugby",
-              "sport": "Rugby",
-              "competizione": "United Rugby Championship",
-              "evento": "Edinburgh-Benetton Rugby",
-              "inizio": "2027-01-02T18:30:00+01:00",
-              "data": "02/01/2027",
-              "ora": "18:30",
-              "canali": [
+                },
                 {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
                   "tipo": "diretta",
-                  "orario": "2027-01-02T18:30",
+                  "orario": "2027-01-03T19:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "nome": "Volley",
+      "totale": 1,
+      "sottocartelle": [
+        {
+          "nome": "SuperLega",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "SuperLega: Trento-Verona",
+              "categoria": "Volley",
+              "sottocartella": "SuperLega",
+              "sport": "Pallavolo maschile",
+              "competizione": "SuperLega",
+              "evento": "Trento-Verona",
+              "inizio": "2027-01-03T18:30:00+01:00",
+              "data": "03/01/2027",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Altri sport",
+      "totale": 13,
+      "sottocartelle": [
         {
           "nome": "Sci alpino",
-          "totale": 8,
+          "totale": 10,
           "eventi": [
             {
               "titolo": "Coppa del Mondo – Gosau: Slalom Gigante F (1a manche): 1a manche",
@@ -6272,6 +6512,76 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Kranjska Gora: Slalom M (1a manche): 1a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Kranjska Gora",
+              "evento": "Slalom M (1a manche): 1a manche",
+              "inizio": "2027-01-03T10:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "10:00",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T10:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T10:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Rai 2",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T10:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Kranjska Gora: Slalom M (2a manche): 2a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Kranjska Gora",
+              "evento": "Slalom M (2a manche): 2a manche",
+              "inizio": "2027-01-03T13:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T13:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T13:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
@@ -6295,6 +6605,54 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-29T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Rugby",
+          "totale": 2,
+          "eventi": [
+            {
+              "titolo": "United Rugby Championship: Zebre-Glasgow Warriors",
+              "categoria": "Altri sport",
+              "sottocartella": "Rugby",
+              "sport": "Rugby",
+              "competizione": "United Rugby Championship",
+              "evento": "Zebre-Glasgow Warriors",
+              "inizio": "2027-01-02T16:00:00+01:00",
+              "data": "02/01/2027",
+              "ora": "16:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-02T16:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "United Rugby Championship: Edinburgh-Benetton Rugby",
+              "categoria": "Altri sport",
+              "sottocartella": "Rugby",
+              "sport": "Rugby",
+              "competizione": "United Rugby Championship",
+              "evento": "Edinburgh-Benetton Rugby",
+              "inizio": "2027-01-02T18:30:00+01:00",
+              "data": "02/01/2027",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-02T18:30",
                   "fonte": "virgilio"
                 }
               ],
