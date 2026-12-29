@@ -1,58 +1,16 @@
 {
-  "aggiornato": "2026-12-29T18:23:24+01:00",
+  "aggiornato": "2026-12-29T22:37:03+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 94,
+  "totale": 92,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 8,
+      "totale": 6,
       "eventi": [
-        {
-          "titolo": "[Basket] Eurolega: Fenerbahce-Panathinaikos",
-          "categoria": "Basket",
-          "sottocartella": "Eurolega",
-          "sport": "Basket",
-          "competizione": "Eurolega",
-          "evento": "Fenerbahce-Panathinaikos",
-          "inizio": "2026-12-29T18:45:00+01:00",
-          "data": "29/12/2026",
-          "ora": "18:45",
-          "canali": [
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-29T18:45",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] Eurocup: Buducnost-Aquila Trento",
-          "categoria": "Basket",
-          "sottocartella": "Eurocup",
-          "sport": "Basket",
-          "competizione": "Eurocup",
-          "evento": "Buducnost-Aquila Trento",
-          "inizio": "2026-12-29T19:00:00+01:00",
-          "data": "29/12/2026",
-          "ora": "19:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-29T19:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Basket] Eurocup: Reyer Venezia-Tenerife",
           "categoria": "Basket",
@@ -552,6 +510,13 @@
                   "paese": "Cuba",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
                   ]
                 },
                 {
@@ -1225,7 +1190,9 @@
                     "Paramount+",
                     "fuboTV",
                     "Peacock",
-                    "UNIVERSO"
+                    "Telemundo Deportes En Vivo",
+                    "UNIVERSO",
+                    "UNIVERSO NOW"
                   ]
                 },
                 {
@@ -1511,6 +1478,13 @@
                   "paese": "Cuba",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
                   ]
                 },
                 {
@@ -2154,7 +2128,9 @@
                     "Paramount+",
                     "fuboTV",
                     "Peacock",
-                    "UNIVERSO"
+                    "Telemundo Deportes En Vivo",
+                    "UNIVERSO",
+                    "UNIVERSO NOW"
                   ]
                 },
                 {
@@ -2725,6 +2701,12 @@
                   ]
                 },
                 {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena Sport 3 Serbia"
+                  ]
+                },
+                {
                   "paese": "Malesia",
                   "canali": [
                     "Astro Go",
@@ -2780,6 +2762,12 @@
                   "paese": "Monaco",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena Sport 3 Serbia"
                   ]
                 },
                 {
@@ -2945,6 +2933,12 @@
                     "Shasha",
                     "STC TV",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena Sport 3 Serbia"
                   ]
                 },
                 {
@@ -3379,6 +3373,13 @@
                   ]
                 },
                 {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
+                  ]
+                },
+                {
                   "paese": "Repubblica Ceca",
                   "canali": [
                     "Sport 1 CZ",
@@ -3624,6 +3625,7 @@
                   "paese": "Kosovo",
                   "canali": [
                     "Tring Sport 1",
+                    "Arena 2 Premium",
                     "TV Vala Kosovo Telecom"
                   ]
                 },
@@ -3689,6 +3691,12 @@
                   ]
                 },
                 {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena 2 Premium"
+                  ]
+                },
+                {
                   "paese": "Malesia",
                   "canali": [
                     "Astro Go",
@@ -3745,6 +3753,12 @@
                   "paese": "Monaco",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena 2 Premium"
                   ]
                 },
                 {
@@ -3919,6 +3933,12 @@
                   ]
                 },
                 {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena 2 Premium"
+                  ]
+                },
+                {
                   "paese": "Slovacchia",
                   "canali": [
                     "Sport 1 SK"
@@ -4036,7 +4056,8 @@
                 {
                   "paese": "Turchia",
                   "canali": [
-                    "S Sport+"
+                    "S Sport+",
+                    "S Sport 2"
                   ]
                 },
                 {
@@ -4401,6 +4422,13 @@
                   ]
                 },
                 {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
+                  ]
+                },
+                {
                   "paese": "Repubblica Ceca",
                   "canali": [
                     "Sport 1 CZ",
@@ -4562,6 +4590,7 @@
                 {
                   "paese": "Indonesia",
                   "canali": [
+                    "ANTV",
                     "Vidio"
                   ]
                 },
@@ -4647,6 +4676,7 @@
                   "paese": "Kosovo",
                   "canali": [
                     "Tring Sport 1",
+                    "Arena 2 Premium",
                     "TV Vala Kosovo Telecom"
                   ]
                 },
@@ -4712,6 +4742,12 @@
                   ]
                 },
                 {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena 2 Premium"
+                  ]
+                },
+                {
                   "paese": "Malesia",
                   "canali": [
                     "Astro Go",
@@ -4768,6 +4804,12 @@
                   "paese": "Monaco",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena 2 Premium"
                   ]
                 },
                 {
@@ -4946,6 +4988,12 @@
                   ]
                 },
                 {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena 2 Premium"
+                  ]
+                },
+                {
                   "paese": "Slovacchia",
                   "canali": [
                     "Sport 1 SK"
@@ -5065,7 +5113,8 @@
                 {
                   "paese": "Turchia",
                   "canali": [
-                    "S Sport+"
+                    "S Sport+",
+                    "S Sport 2"
                   ]
                 },
                 {
@@ -5268,8 +5317,115 @@
               "inizio": "2026-12-30T22:00:00+01:00",
               "data": "30/12/2026",
               "ora": "22:00",
-              "canali": [],
-              "canali_mondo": [],
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-30T22:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-30T22:00",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [
+                {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Moja TV",
+                    "Arena Sport 2P",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Brasile",
+                  "canali": [
+                    "SportyNet"
+                  ]
+                },
+                {
+                  "paese": "Gran Bretagna",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Irlanda",
+                  "canali": [
+                    "DCTV"
+                  ]
+                },
+                {
+                  "paese": "Israele",
+                  "canali": [
+                    "5 Live"
+                  ]
+                },
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Liechtenstein",
+                  "canali": [
+                    "Blue Sport",
+                    "Blue Sport 1 Live"
+                  ]
+                },
+                {
+                  "paese": "Macedonia",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "MaxTV Go",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Montenegro",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "Serbia",
+                  "canali": [
+                    "Arena Sport 2 Serbia",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Svizzera",
+                  "canali": [
+                    "Blue Sport",
+                    "Blue Sport 1 Live"
+                  ]
+                },
+                {
+                  "paese": "USA",
+                  "canali": [
+                    "Fox Soccer Plus",
+                    "fuboTV",
+                    "DCTV",
+                    "FOX One"
+                  ]
+                }
+              ],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -13552,130 +13708,12 @@
     },
     {
       "nome": "Basket",
-      "totale": 13,
+      "totale": 11,
       "sottocartelle": [
         {
-          "nome": "Eurolega",
+          "nome": "Eurocup",
           "totale": 4,
           "eventi": [
-            {
-              "titolo": "Eurolega: Fenerbahce-Panathinaikos",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Fenerbahce-Panathinaikos",
-              "inizio": "2026-12-29T18:45:00+01:00",
-              "data": "29/12/2026",
-              "ora": "18:45",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T18:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Real Madrid-Dubai Basketball",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Real Madrid-Dubai Basketball",
-              "inizio": "2026-12-29T21:00:00+01:00",
-              "data": "29/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Efes-Barcellona",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Efes-Barcellona",
-              "inizio": "2026-12-30T18:30:00+01:00",
-              "data": "30/12/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-30T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Virtus Bologna-Olimpia Milano",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Virtus Bologna-Olimpia Milano",
-              "inizio": "2026-12-30T20:30:00+01:00",
-              "data": "30/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-30T20:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-30T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Eurocup",
-          "totale": 5,
-          "eventi": [
-            {
-              "titolo": "Eurocup: Buducnost-Aquila Trento",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Buducnost-Aquila Trento",
-              "inizio": "2026-12-29T19:00:00+01:00",
-              "data": "29/12/2026",
-              "ora": "19:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T19:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Eurocup: Reyer Venezia-Tenerife",
               "categoria": "Basket",
@@ -13755,6 +13793,82 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-30T20:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Eurolega",
+          "totale": 3,
+          "eventi": [
+            {
+              "titolo": "Eurolega: Real Madrid-Dubai Basketball",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Real Madrid-Dubai Basketball",
+              "inizio": "2026-12-29T21:00:00+01:00",
+              "data": "29/12/2026",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Efes-Barcellona",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Efes-Barcellona",
+              "inizio": "2026-12-30T18:30:00+01:00",
+              "data": "30/12/2026",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-30T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Virtus Bologna-Olimpia Milano",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Virtus Bologna-Olimpia Milano",
+              "inizio": "2026-12-30T20:30:00+01:00",
+              "data": "30/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-30T20:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-30T20:30",
                   "fonte": "virgilio"
                 }
               ],
