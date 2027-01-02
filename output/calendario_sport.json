@@ -1,37 +1,16 @@
 {
-  "aggiornato": "2027-01-02T02:47:46+01:00",
+  "aggiornato": "2027-01-02T07:44:12+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/aandroide/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 151,
+  "totale": 150,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 26,
+      "totale": 25,
       "eventi": [
-        {
-          "titolo": "[Basket] NBA: Houston Rockets-Dallas Mavericks",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Houston Rockets-Dallas Mavericks",
-          "inizio": "2027-01-02T02:30:00+01:00",
-          "data": "02/01/2027",
-          "ora": "02:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2027-01-02T02:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Altri sport] Coppa del Mondo – Kranjska Gora: Slalom Gigante M (1a manche): 1a manche",
           "categoria": "Altri sport",
@@ -28495,33 +28474,74 @@
     },
     {
       "nome": "Basket",
-      "totale": 16,
+      "totale": 15,
       "sottocartelle": [
         {
-          "nome": "NBA",
-          "totale": 6,
+          "nome": "Serie A",
+          "totale": 2,
           "eventi": [
             {
-              "titolo": "NBA: Houston Rockets-Dallas Mavericks",
+              "titolo": "Serie A: Reggio Emilia-Roma Basketball",
               "categoria": "Basket",
-              "sottocartella": "NBA",
+              "sottocartella": "Serie A",
               "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Houston Rockets-Dallas Mavericks",
-              "inizio": "2027-01-02T02:30:00+01:00",
+              "competizione": "Serie A",
+              "evento": "Reggio Emilia-Roma Basketball",
+              "inizio": "2027-01-02T20:00:00+01:00",
               "data": "02/01/2027",
-              "ora": "02:30",
+              "ora": "20:00",
               "canali": [
                 {
                   "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2027-01-02T02:30",
+                  "orario": "2027-01-02T20:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Serie A: Napoli-Virtus Bologna",
+              "categoria": "Basket",
+              "sottocartella": "Serie A",
+              "sport": "Basket",
+              "competizione": "Serie A",
+              "evento": "Napoli-Virtus Bologna",
+              "inizio": "2027-01-03T12:00:00+01:00",
+              "data": "03/01/2027",
+              "ora": "12:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T12:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Cielo",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T12:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2027-01-03T12:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "NBA",
+          "totale": 5,
+          "eventi": [
             {
               "titolo": "NBA: Denver Nuggets-Detroit Pistons",
               "categoria": "Basket",
@@ -28636,68 +28656,6 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2027-01-07T04:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Serie A",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "Serie A: Reggio Emilia-Roma Basketball",
-              "categoria": "Basket",
-              "sottocartella": "Serie A",
-              "sport": "Basket",
-              "competizione": "Serie A",
-              "evento": "Reggio Emilia-Roma Basketball",
-              "inizio": "2027-01-02T20:00:00+01:00",
-              "data": "02/01/2027",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2027-01-02T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie A: Napoli-Virtus Bologna",
-              "categoria": "Basket",
-              "sottocartella": "Serie A",
-              "sport": "Basket",
-              "competizione": "Serie A",
-              "evento": "Napoli-Virtus Bologna",
-              "inizio": "2027-01-03T12:00:00+01:00",
-              "data": "03/01/2027",
-              "ora": "12:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2027-01-03T12:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Cielo",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2027-01-03T12:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2027-01-03T12:00",
                   "fonte": "virgilio"
                 }
               ],
